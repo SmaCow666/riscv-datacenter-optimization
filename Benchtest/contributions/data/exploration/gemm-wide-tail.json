@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "vlen": 512,
+  "scope": "api",
+  "timing": false,
+  "hardware": false,
+  "cases": [
+    {
+      "name": "C-api",
+      "exit_code": 0,
+      "groups": [
+        {
+          "api": "SGEMM",
+          "cases": 1920,
+          "failures": 0
+        },
+        {
+          "api": "DGEMM",
+          "cases": 1920,
+          "failures": 0
+        },
+        {
+          "api": "SSYMM",
+          "cases": 168,
+          "failures": 0
+        },
+        {
+          "api": "DSYMM",
+          "cases": 168,
+          "failures": 0
+        }
+      ]
+    }
+  ],
+  "payload_sha256": {
+    "B-openblas_utest_ext": "816e33cfe974a8fd0a1c6bb4cd3ee96af68242486fe471371dbf2e3e31ed46a4",
+    "din3": "0e95ce7af1e5dcb3e9f5c275b034062c4a6aa6bc7b2db993383a56dc82685ada",
+    "C.so": "faa359358371a98b25b0744837b2a33c5995746ea59641bb5eb967927b8b3afa",
+    "B.so": "fa123615e90517a2b2387ca6a168e7c695663a7a83ec01cec4a144d822be9516",
+    "B-openblas_utest": "0fe289327466b9f4e12dc92bb366e5391e01bb8a6548beb5c0a7d22186a24610",
+    "api_check": "5d6b8fea9d37b489fa6c09c7ec806571de6499cace82952da8f3f450ad50f0a2",
+    "B-xdcblat3": "9e8162faca58cb2f539978077ae9769bbcb0455bc68f0e829aa87c6a30bc5183",
+    "C-openblas_utest_ext": "c6ae97fc260080be0b2c997edcefa8b0bd57241eb9051814518b17972f6a2922",
+    "C-openblas_utest": "bb7ecf911b26c3cf780eb323ce2201a5e36e94e60c8e09eb16b4788b28547e58",
+    "C-xdcblat3": "87997c5fec86ef1c820ccf83bbcd444bf21660b9a97069906326148dc48b6ad1",
+    "sin3": "32b85ea08215f01e6ba5c35230d69bf852d0115b735bfdb4983582a26de06779",
+    "B-xscblat3": "ea7187d0583ba445c25e94cb5eeb82d3a2f90984aeef0ebc6453db449e28199b",
+    "C-xscblat3": "1f2ea7b18e6c9108f7fce0d1e273e19319c8dfe60ac6d6d4f90e17bea50f0ade"
+  }
+}

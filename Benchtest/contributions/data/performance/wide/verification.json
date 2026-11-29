@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "previous_and_final_abi_match": true,
+  "no_old_width_stack_frame": true,
+  "no_vector_register_spill": true,
+  "common_strumpack_p4_batch": true,
+  "retained_previous_companion_identity": true,
+  "kernel_cases": 8238,
+  "replay_rounds_reparsed": 64,
+  "app_workflows_reparsed": 128,
+  "paired_statistics_recomputed": true,
+  "admitted": [
+    "wall_ns",
+    "ksp_ns",
+    "reuse_ns"
+  ],
+  "logical_y_load_store_operand_bytes": {
+    "previous": 58518400,
+    "refined": 23713600
+  },
+  "evidence_sha256": {
+    "front-refined.c": "4b6c1e81c7d69ed2d0f938207590757a0a4ee176dd085a1b7331070fc46373ea",
+    "experiment.py": "a15404d51a3262e5717b8d7f9c7c0a4fbc5e0d530b150a73e5323c9f8bc9c729",
+    "measure.py": "4b39569dd8a11b986bf602397cd346917b5593aa84fe3fab1b9d1c3f3dfc4ec5",
+    "screening.json": "40a69cba90c59457718c34b235776dec6406d9921f582def79eea84056fc985c",
+    "decision.json": "a8400a8a3a49a54f3783e204bc7eb490fcb7fa5e37ea5ec014e3fab54fcdc632",
+    "results/build-r2/status.json": "3b8e22aec3d73344b2b349dd5baf9c119fc7a3f2d3365d7a170072be80beff27",
+    "results/build-r2/companion-disassembly.log": "23983ff422dc57bf0b776ebef12059a6b931cb0b298ece5806697b1fd033bbe1",
+    "results/census-r1/protocol.json": "bba3076e0811a4b4c5804e00da533572470cfb37c45d958a05094d716b97df6a",
+    "results/census-r1/status.json": "93c1c6232e9153948813471472c0ac8add38e31bb91e5037c683d44e2ec460d1",
+    "results/validate-r2/protocol.json": "1c4d1df3f057bdc4f676a76972c576662cd715cfcaf63e7d7d84a37e63bbc77e",
+    "results/validate-r2/status.json": "aa85aaac869bfa3a639690e51e3aab5b064fb8067b2b1832f3868dbae540a112",
+    "results/replay-r1/protocol.json": "5c4bc7fe141e29f99b41e21dd883b5f60fac4794363896c5f609595ffcc53702",
+    "results/replay-r1/status.json": "697f51209266338eaa3428944f8c3542bc19fb8136074dec5ccd812718b1c5a0",
+    "results/application-r1/protocol.json": "f094bc86b316b7ae2f9424dd466e6fb269a726bbd374742fe1c484d1af20aa04",
+    "results/application-r1/status.json": "24c054efeb0f9e9bc3a552f9cdb3f33cdde3c39d728d6a1313fe833ab53aa892",
+    "results/census-r1/shapes.json": "3dbeb155f2d4ac38e28ce3f6d8a876adb67d3bbadfb86f2e3ffc1ebc50acc8d9",
+    "results/replay-r1/analysis.json": "99df88c7348ce5a5e1d15304dabf4baec843fda713a2716686894fd0f9caecf3",
+    "results/application-r1/analysis.json": "5b62cc435bd3b40bc29165bfc2fc4be7b39b8a9a7529109a7f57bc01bfdd252a",
+    "results/application-r1/rounds.json": "abfdbe8c32e8b86d5a9626934557476075d2a40092d82567012fc9e8227533c4",
+    "results/census-r1/qemu/console.log": "b0da35912c1016a520c722411cf1a1ff2fda6a8948b1cae0e3b6f206e3e4e184",
+    "results/validate-r2/consumer/console.log": "9fbcc0a6d6668900780451fbdb2ece4ffbd2115fc4b7829ef8b65139a1d38c77",
+    "results/validate-r2/vlen256/console.log": "eb7f01145df48f5a5704156cea8934b837b9ae57a99e9b9bb43634bf0af2c9cb",
+    "results/validate-r2/vlen512/console.log": "c5959bd5d6c465ab39a5ccaa640b94b7fba9ea8920c61a002401b58b2f2cfe90",
+    "results/replay-r1/qemu/console.log": "bb4c47d75717224a5725151612fad4c97bcb905ad6fe61b8c3a60a4fbddcd49c",
+    "results/application-r1/calibration/console.log": "41e9eba8517986be0e4c62d674499ac4c67aa7aa2420ab244ac3db650936060d",
+    "results/application-r1/comparison/console.log": "566b855819a73d1afe371ef4515217e2e71b36e106b8cd1c9f5bd64ee9a4a1be"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "role": "extrema",
+      "status": "PASS",
+      "original_patch_frozen": true,
+      "original_plus_followup_matches_worktree": true,
+      "changed_paths": [
+        "utest/test_amin.c",
+        "utest/test_min.c"
+      ],
+      "head_unchanged": "f19651ad773ddcb7027e8930d749f49c41c918d9"
+    },
+    {
+      "role": "nrm2",
+      "status": "PASS",
+      "original_patch_frozen": true,
+      "original_plus_followup_matches_worktree": true,
+      "changed_paths": [
+        "utest/test_dnrm2.c"
+      ],
+      "head_unchanged": "4b16981c6cc47ce25e601bce9e98ef295635c3a6"
+    }
+  ]
+}

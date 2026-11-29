@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "correctness_only": true,
+  "hardware_execution": false,
+  "compile": {
+    "argv": [
+      "/home/uiniu/CodeData/riscv-ai-platform/output/clang21-audit-r1/bin/clang",
+      "--target=riscv64-linux-gnu",
+      "--gcc-toolchain=/usr",
+      "--sysroot=/",
+      "-isystem",
+      "/usr/riscv64-linux-gnu/include",
+      "-O2",
+      "-gdwarf-4",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-march=rv64gc",
+      "-mabi=lp64d",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/check.c",
+      "-ldl",
+      "-lm",
+      "-o",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/results/check-r1/payload/check"
+    ],
+    "exit_code": 0
+  },
+  "payload_sha256": {
+    "scalar.so": "3e9b80221ff397271c82f7482093c79db0a175048481c29571643a4e13bad503",
+    "after.so": "3f309dd77c5deb9c352167a5de42490316a0f9a7be89b84511a33d6529ce3a63",
+    "production-after.so": "e1c32eb81dd8a03b52f455c7ef0772660760d6bd127ea0a4a88c291c8cbdc52e",
+    "before.so": "dc457fbe6e5c17f65a6039bf1cd2f96feee88a592238e8383ade2a138288abfa",
+    "check": "35a5c94b496d6434a6033a93ed6ef41b2ba3c1c97bbf82f9f63635b8662bc933",
+    "production-before.so": "ff423dbade8b51741f92f0349f5846f30346c1a2b2db4381dec3cb4bdf2b8b66"
+  },
+  "results": {
+    "256": [
+      "before,cases=1872,failures=80,sparse_failures=80,mutations=0,maxrss_kib=1580",
+      "after,cases=1872,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1548",
+      "production-before,cases=936,failures=40,sparse_failures=40,mutations=0,maxrss_kib=1456",
+      "production-after,cases=936,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1496",
+      "scalar,cases=936,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1368"
+    ],
+    "512": [
+      "before,cases=1872,failures=80,sparse_failures=80,mutations=0,maxrss_kib=1460",
+      "after,cases=1872,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1616",
+      "production-before,cases=936,failures=40,sparse_failures=40,mutations=0,maxrss_kib=1432",
+      "production-after,cases=936,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1496",
+      "scalar,cases=936,failures=0,sparse_failures=0,mutations=0,maxrss_kib=1492"
+    ]
+  }
+}

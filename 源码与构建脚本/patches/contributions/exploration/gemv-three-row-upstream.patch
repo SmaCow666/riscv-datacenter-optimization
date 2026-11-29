@@ -1,0 +1,33 @@
+--- a/kernel/riscv64/gemv_n_vector.c
++++ b/kernel/riscv64/gemv_n_vector.c
+@@ -58,6 +58,30 @@
+ {
+     if (n < 0) return(0);
+ 
++#if defined(DOUBLE) && defined(RISCV64_ZVL256B)
++    /* Three independent scalar recurrences avoid vector setup for this
++       short row shape. Keep alpha*x rounding and each row's FMA order. */
++    if (m == 3 && n > 0 && inc_y == 1) {
++        FLOAT y0 = y[0], y1 = y[1], y2 = y[2];
++        BLASLONG col;
++#ifdef __clang__
++#pragma clang loop vectorize(disable) interleave(disable)
++#endif
++        for (col = 0; col < n; ++col) {
++            FLOAT scaled_x = alpha * x[col * inc_x];
++            const FLOAT *column = a + col * lda;
++            y0 = __builtin_fma(scaled_x, column[0], y0);
++            y1 = __builtin_fma(scaled_x, column[1], y1);
++            y2 = __builtin_fma(scaled_x, column[2], y2);
++        }
++        y[0] = y0;
++        y[1] = y1;
++        y[2] = y2;
++        return 0;
++    }
++#endif
++
++
+     FLOAT *a_ptr, *y_ptr, *a2_ptr, temp, temp2;
+     BLASLONG i, j, vl;
+     FLOAT_V_T va, vy, va2;

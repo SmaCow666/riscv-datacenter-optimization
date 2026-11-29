@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "native_execution": false,
+  "timing": false,
+  "kernel": [
+    {
+      "vlenb": 32,
+      "accepted": 1515,
+      "declined": 480,
+      "extreme_cases": 75,
+      "invalid_controls": 8,
+      "rounding_modes": 5,
+      "failures": 0
+    },
+    {
+      "vlenb": 64,
+      "accepted": 1995,
+      "declined": 0,
+      "extreme_cases": 75,
+      "invalid_controls": 8,
+      "rounding_modes": 5,
+      "failures": 0
+    }
+  ],
+  "kernel_cases": 4006,
+  "workflows": 2,
+  "field_values": 8192,
+  "exact_field_decimal_match": true,
+  "attempted": 86900,
+  "accepted": 64400,
+  "shape_count": 31
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_SCREEN",
+  "native_execution": false,
+  "application_gain_claim": false,
+  "api_cases": 20784,
+  "summaries": [
+    {
+      "profile": "p4",
+      "paired_median_reduction_percent": 41.37128209450299,
+      "order_group_medians_percent": [
+        41.3718546194451,
+        40.792108511213456
+      ],
+      "paired_effects_percent": [
+        41.412804352954716,
+        41.33090488593548,
+        41.41165930307049,
+        40.172557719356426
+      ],
+      "advance_to_application": true
+    },
+    {
+      "profile": "upstream",
+      "paired_median_reduction_percent": 98.22808061554493,
+      "order_group_medians_percent": [
+        98.2045247871757,
+        98.23339025399424
+      ],
+      "paired_effects_percent": [
+        98.17975681382617,
+        98.22929276052521,
+        98.22686847056464,
+        98.23991203742385
+      ],
+      "advance_to_application": true
+    }
+  ],
+  "advance_to_application": true
+}

@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE_DIAGNOSTIC",
+  "baseline_sha256": "fa123615e90517a2b2387ca6a168e7c695663a7a83ec01cec4a144d822be9516",
+  "vlen": 256,
+  "hardware": false,
+  "timing": false,
+  "command": [
+    "riscv64-linux-gnu-gcc",
+    "-O2",
+    "-std=c99",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-rvv-real-complex-scal/probe.c",
+    "-ldl",
+    "-lm",
+    "-o",
+    "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-rvv-real-complex-scal/results/probe-r1/payload/probe"
+  ],
+  "summary": [
+    "SCAL_PROBE,api=0,inc=1,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=0,inc=2,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=0,inc=3,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=1,inc=1,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=1,inc=2,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=1,inc=3,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=2,inc=1,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=2,inc=2,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=2,inc=3,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=3,inc=1,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=3,inc=2,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE,api=3,inc=3,first=(nan,inf),expected=(6,inf),bad_components=4",
+    "SCAL_PROBE_SUMMARY,cases=12,failures=12",
+    "SCAL_PROBE_EXIT=0"
+  ],
+  "boot_clean": true
+}

@@ -146,3 +146,7 @@ RISCV_GCC=gcc bash qemu/guest/build.sh
 | `Benchtest/normalized/` | 归一化跨架构数据及图表 |
 
 原始结果记录当时的版本、环境与命令。
+
+## 增量优化与测试
+
+新增 RVV 前向三角求解与矩形更新融合、尺寸扩展及 STRUMPACK 调用点，补充 OpenBLAS 正确性修补与 LLVM OpenMP 评审回归。构建和定向测试见 [贡献 Benchtest](Benchtest/contributions/README.md)。同一验证入口可在 x86 或 RISC-V Linux 上复核原生业务、系统仿真和局部形状重放记录。

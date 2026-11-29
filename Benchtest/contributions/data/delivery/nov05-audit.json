@@ -1,0 +1,21 @@
+{
+  "01_源码与构建脚本": {
+    "changed": [
+      "优化配置说明.md",
+      "使用说明.md",
+      "components/openblas/profiles.json",
+      "scripts/verify_source.py"
+    ],
+    "missing": []
+  },
+  "02_Benchtest": {
+    "changed": [
+      "使用说明.md",
+      "测试方法.md",
+      "configs/cases.json",
+      "scripts/run.py",
+      "scripts/verify_results.py"
+    ],
+    "missing": []
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "date": "2026-11-29",
+  "workload": "PETSc / STRUMPACK · 64×64 热传导 · 100 步 · 双精度 · 单右端项",
+  "comparative": [
+    {
+      "id": "native",
+      "label": "Jupiter 原生",
+      "scope": "X60 原生 Linux · RVV VLEN 256 · 16 个平衡区组 · 每配置 48 次正式流程",
+      "contrasts": [
+        {
+          "id": "P0->wide",
+          "label": "P0 原始基线 → P4＋宽块融合",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 11.712476313937925,
+              "interval": [
+                10.548866705340632,
+                12.454066064760239
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 15.619563479145354,
+              "interval": [
+                14.459705737748752,
+                16.72776857819393
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 16.70382667635493,
+              "interval": [
+                15.7103178483203,
+                17.689480477317552
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 11.999363529687146,
+              "interval": [
+                10.675498576626586,
+                12.677891850830274
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "P4->wide",
+          "label": "P4 原报告联合库 → P4＋宽块融合",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 8.358589709731884,
+              "interval": [
+                7.639957236141215,
+                8.88466442567102
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 11.35116638571313,
+              "interval": [
+                10.558313037088086,
+                12.093056490876751
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 12.146376085176625,
+              "interval": [
+                11.025200419422653,
+                13.101825450773896
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 8.495660667228872,
+              "interval": [
+                7.890598211120348,
+                9.055995008955332
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "m4->wide",
+          "label": "P4＋m4 融合 → P4＋宽块融合",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 2.2464532178710583,
+              "interval": [
+                1.6878924669584183,
+                2.6974970024846168
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 3.2549684296025005,
+              "interval": [
+                2.4781929716875317,
+                3.7117017139809194
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 3.6438407643887616,
+              "interval": [
+                2.7916545997752507,
+                3.9707777988239212
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 2.2645438485153546,
+              "interval": [
+                1.7207130188143127,
+                2.7286852178283194
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "P0->P4",
+          "label": "P0 原始基线 → P4 原报告联合库",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 3.6704003401104304,
+              "interval": [
+                2.66781423261101,
+                4.6832536682398445
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 4.826712510530074,
+              "interval": [
+                3.791969763041647,
+                6.173051118689471
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 5.261210061812765,
+              "interval": [
+                4.011561505964267,
+                6.554532181968042
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 3.7383899209516125,
+              "interval": [
+                2.742137547259882,
+                4.807777436994576
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "P4->m4",
+          "label": "P4 原报告联合库 → P4＋m4 融合",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 6.219687504086774,
+              "interval": [
+                5.8832097011836115,
+                6.570945783128796
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 8.44135151204684,
+              "interval": [
+                8.127965355968659,
+                8.744227566090213
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 9.05966695090456,
+              "interval": [
+                8.679165668711619,
+                9.248811564677322
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 6.2829930108013246,
+              "interval": [
+                6.017575218229421,
+                6.710453917922349
+              ],
+              "pair_range": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "qemu",
+      "label": "Jupiter 系统仿真",
+      "scope": "X60 宿主 · MTTCG · 2 vCPU · 客体 VLEN 256 · 8 个平衡区组 · 每配置 24 次正式流程",
+      "contrasts": [
+        {
+          "id": "A->H",
+          "label": "官方 QEMU＋P0 → 优化 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 14.011300585692965,
+              "interval": [
+                12.964736236827711,
+                17.33811089327957
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 17.15991445516031,
+              "interval": [
+                14.9983060758486,
+                21.424948667188648
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 20.06703226518139,
+              "interval": [
+                16.814000628931414,
+                24.26137586298639
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 14.778263135310205,
+              "interval": [
+                13.6994999682031,
+                18.320417848473102
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "D->H",
+          "label": "优化 QEMU＋P4 → 优化 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 7.235257475537887,
+              "interval": [
+                5.311523875386371,
+                8.36690898107777
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 8.81134029994853,
+              "interval": [
+                5.998145909185459,
+                11.111298252986456
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 10.369576143030507,
+              "interval": [
+                7.380668515244149,
+                13.179307319344291
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 7.580577970590663,
+              "interval": [
+                4.784908026511603,
+                8.992229527169837
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "F->H",
+          "label": "优化 QEMU＋P4 m4 → 优化 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 5.9158972724189685,
+              "interval": [
+                3.9067925854060492,
+                7.006508083640773
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 7.163431397347786,
+              "interval": [
+                5.303616284065749,
+                8.280588339206874
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 8.217039386321272,
+              "interval": [
+                6.226903853467592,
+                9.598292017418132
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 6.1818424806025725,
+              "interval": [
+                4.512549017838008,
+                6.7839299721134
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "B->G",
+          "label": "官方 QEMU＋P4 → 官方 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 8.835054560510963,
+              "interval": [
+                6.96311094131703,
+                9.229073526369513
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 9.610056060767008,
+              "interval": [
+                7.524959608786763,
+                11.033485005098898
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 10.521157568487356,
+              "interval": [
+                9.582098407070117,
+                12.76000565643548
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 8.712369568934363,
+              "interval": [
+                6.397260917482095,
+                9.57536320853366
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "E->G",
+          "label": "官方 QEMU＋P4 m4 → 官方 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 7.234112904570855,
+              "interval": [
+                5.799800377196929,
+                10.039411996632952
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 9.218381222913656,
+              "interval": [
+                8.21293546193077,
+                10.965914356359773
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 10.538803880288029,
+              "interval": [
+                9.614952584201808,
+                13.222306659283456
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 7.898111642952843,
+              "interval": [
+                6.537618223934527,
+                9.02222054511278
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "A->D",
+          "label": "官方 QEMU＋P0 → 优化 QEMU＋P4",
+          "metrics": {
+            "wall_ns": {
+              "reduction": 8.212741653248617,
+              "interval": [
+                6.699700664965036,
+                9.21176255945058
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": 10.669155409022652,
+              "interval": [
+                8.20866922972171,
+                11.694377912611753
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": 12.727507450552945,
+              "interval": [
+                8.713421535171761,
+                13.530471328721983
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": 8.775922008263581,
+              "interval": [
+                7.238899976566815,
+                9.806232042552143
+              ],
+              "pair_range": null
+            }
+          }
+        },
+        {
+          "id": "G->H",
+          "label": "官方 QEMU＋P4 宽块 → 优化 QEMU＋P4 宽块",
+          "metrics": {
+            "wall_ns": {
+              "reduction": -0.9543137463842721,
+              "interval": [
+                -2.7745881987717658,
+                1.4209636480924548
+              ],
+              "pair_range": null
+            },
+            "ksp_ns": {
+              "reduction": -1.8296770757823433,
+              "interval": [
+                -4.329497277447847,
+                0.9084300205892348
+              ],
+              "pair_range": null
+            },
+            "reuse_ns": {
+              "reduction": -0.8000309087663582,
+              "interval": [
+                -4.516949203470499,
+                -0.03566232681762038
+              ],
+              "pair_range": null
+            },
+            "child_cpu_ns": {
+              "reduction": -1.2633972738154364,
+              "interval": [
+                -3.1074830995624803,
+                1.3650743257514142
+              ],
+              "pair_range": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "replay": {
+    "windows": [
+      {
+        "label": "78 种形状合计",
+        "key": "wall_ns",
+        "shapes": 78,
+        "calls": 86900,
+        "native": {
+          "reduction": 34.07543400590339,
+          "interval": [
+            32.368546778731385,
+            34.763271398377235
+          ],
+          "pair_range": null
+        },
+        "qemu": {
+          "reduction": 26.819824597419334,
+          "interval": null,
+          "pair_range": [
+            26.11324512466352,
+            29.766830178789306
+          ]
+        }
+      },
+      {
+        "label": "原 m4 窗口 · ≤16 行",
+        "key": "original_ns",
+        "shapes": 31,
+        "calls": 64400,
+        "native": {
+          "reduction": -1.1292545206530114,
+          "interval": [
+            -2.227902030422002,
+            -0.9509867388552751
+          ],
+          "pair_range": null
+        },
+        "qemu": {
+          "reduction": 1.3392915171777486,
+          "interval": null,
+          "pair_range": [
+            0.7648496703571372,
+            3.7997897461718
+          ]
+        }
+      },
+      {
+        "label": "单 m8 窗口 · 17–32 行",
+        "key": "m8_ns",
+        "shapes": 28,
+        "calls": 17700,
+        "native": {
+          "reduction": 61.31501944379569,
+          "interval": [
+            60.94023162449476,
+            62.54892579861349
+          ],
+          "pair_range": null
+        },
+        "qemu": {
+          "reduction": 42.34255803538018,
+          "interval": null,
+          "pair_range": [
+            40.91624678258399,
+            44.971125839302104
+          ]
+        }
+      },
+      {
+        "label": "双 m8 窗口 · 33–64 行",
+        "key": "two_m8_ns",
+        "shapes": 17,
+        "calls": 4400,
+        "native": {
+          "reduction": 42.956921424760985,
+          "interval": [
+            39.488245691330214,
+            43.40318546772319
+          ],
+          "pair_range": null
+        },
+        "qemu": {
+          "reduction": 37.66753835935715,
+          "interval": null,
+          "pair_range": [
+            36.368940233788194,
+            40.89621585574626
+          ]
+        }
+      },
+      {
+        "label": "两版均回退",
+        "key": "fallback_ns",
+        "shapes": 2,
+        "calls": 400,
+        "native": {
+          "reduction": 7.803963019570653,
+          "interval": [
+            -15.137936288589726,
+            14.498827868781472
+          ],
+          "pair_range": null
+        },
+        "qemu": {
+          "reduction": 5.314747979644413,
+          "interval": null,
+          "pair_range": [
+            -3.1863119036477983,
+            7.059585881601194
+          ]
+        }
+      }
+    ],
+    "attempts": 86900,
+    "hits": {
+      "m4": 64400,
+      "wide": 86500
+    },
+    "share_range": [
+      95.16631400004212,
+      99.03407782164957
+    ],
+    "qemu_pairs": 4,
+    "qemu_seconds": 219.524
+  },
+  "correctness": {
+    "native_workflows": 326,
+    "qemu_workflows": 328,
+    "qemu_fields": 1343488,
+    "qemu_kernel_cases": 12244,
+    "stride": {
+      "calls": 2808,
+      "failures": 0,
+      "cblas": 22
+    }
+  },
+  "pulls": [
+    {
+      "number": 237068,
+      "key": "H26",
+      "component": "LLVM OpenMP",
+      "title": "RV64 微任务调用帧",
+      "detail": "逐指令边界修复 CFI，按评审意见将回归收敛至 ELF/FileCheck。",
+      "status": "已获评审反馈",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237068",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237068",
+      "head_sha": "4cff7f1574e5713d39272166901eb6faa142759f",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [
+        {
+          "url": "https://github.com/llvm/llvm-project/pull/237068#pullrequestreview-5924472624",
+          "state": "CHANGES_REQUESTED",
+          "submitted_at": "2026-11-16T17:35:12Z"
+        }
+      ],
+      "updated_at": "2026-11-18T04:27:21Z",
+      "merged_at": null
+    },
+    {
+      "number": 237077,
+      "key": "H29",
+      "component": "LLVM OpenMP",
+      "title": "复用工作线程舍入继承",
+      "detail": "同步 frm，保留线程自身 fflags，改进 RV64 功能探测。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237077",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237077",
+      "head_sha": "181666509a2205425a2fe81ab302377f4d6eb15f",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-17T15:07:32Z",
+      "merged_at": null
+    },
+    {
+      "number": 237081,
+      "key": "H36",
+      "component": "LLVM OpenMP",
+      "title": "ticket try-lock 发布获取",
+      "detail": "从 now_serving 建立获取顺序，C11 回归覆盖普通和检查路径。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237081",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237081",
+      "head_sha": "a5d5d5cb34c5fe88093933faa324843700312b79",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-17T15:08:48Z",
+      "merged_at": null
+    },
+    {
+      "number": 237136,
+      "key": "H12",
+      "component": "LLVM OpenMP",
+      "title": "GNU 不延迟任务数据复制",
+      "detail": "纠正任务上下文中的复制时机，保留布局、对齐和析构回归。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237136",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237136",
+      "head_sha": "025f2964c9a73239a9b32a18c26ab83ddaec612e",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-17T15:09:26Z",
+      "merged_at": null
+    },
+    {
+      "number": 237556,
+      "key": "H14",
+      "component": "LLVM OpenMP",
+      "title": "GNU taskloop strict",
+      "detail": "转发严格分块标志，代表用例覆盖两种 GNU ABI 和一／二线程。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237556",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237556",
+      "head_sha": "7b94d45e7f91e44ddfe0466562afb2dc4a994d53",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-17T15:09:58Z",
+      "merged_at": null
+    },
+    {
+      "number": 237557,
+      "key": "H15",
+      "component": "LLVM OpenMP",
+      "title": "taskloop 逻辑迭代边界",
+      "detail": "处理倒序、跨零和非单位步长，在迭代空间计算边界。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/llvm/llvm-project/pull/237557",
+      "verification_url": "https://api.github.com/repos/llvm/llvm-project/pulls/237557",
+      "head_sha": "05df82afe911c4efef2090852b279abcb5652d21",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-17T15:12:41Z",
+      "merged_at": null
+    },
+    {
+      "number": 6196,
+      "key": null,
+      "component": "OpenBLAS",
+      "title": "零输出步长 AXPY",
+      "detail": "维护者确认边界语义。修复同一输出地址的顺序累加。",
+      "status": "已合入",
+      "state": "merged",
+      "url": "https://github.com/OpenMathLib/OpenBLAS/pull/6196",
+      "verification_url": "https://api.github.com/repos/OpenMathLib/OpenBLAS/pulls/6196",
+      "head_sha": "05c95ca5da0400b86e1bd7018dcd6880d37a11ee",
+      "merge_commit_sha": "9a28c46ad00312029b1bfe4b2d536f876a57527a",
+      "milestone": "0.3.35",
+      "reviews": [],
+      "updated_at": "2026-11-11T08:57:13Z",
+      "merged_at": "2026-11-11T08:57:13Z"
+    },
+    {
+      "number": 6225,
+      "key": null,
+      "component": "OpenBLAS",
+      "title": "RVV 最值归约初值",
+      "detail": "首个有效输入作归约初值，保留有限极值与无穷输入。",
+      "status": "已合入",
+      "state": "merged",
+      "url": "https://github.com/OpenMathLib/OpenBLAS/pull/6225",
+      "verification_url": "https://github.com/OpenMathLib/OpenBLAS/pull/6225",
+      "head_sha": "dbeeea4fbd36fd90a151c08a7b94d4b99537e095",
+      "merge_commit_sha": "0186262eeb318606ca124dea5a84621790b88e2a",
+      "milestone": "0.3.35",
+      "reviews": [],
+      "updated_at": "2026-11-13T22:33:04Z",
+      "merged_at": "2026-11-13T22:33:03Z"
+    },
+    {
+      "number": 6226,
+      "key": null,
+      "component": "OpenBLAS",
+      "title": "RVV 复数 NRM2 负步长",
+      "detail": "字节步长改为有符号 BLASLONG，公开分支包含 GNU89 与 LoongArch 跟进。",
+      "status": "公开待审",
+      "state": "open",
+      "url": "https://github.com/OpenMathLib/OpenBLAS/pull/6226",
+      "verification_url": "https://github.com/OpenMathLib/OpenBLAS/pull/6226",
+      "head_sha": "2283c1a0fea8fb2df8a6baebe4428419b50b6449",
+      "merge_commit_sha": null,
+      "milestone": null,
+      "reviews": [],
+      "updated_at": "2026-11-16T14:39:21Z",
+      "merged_at": null
+    }
+  ],
+  "provenance": {
+    "competition/submission/2026-11-28-native-supplement/results/2026-11-28-jupiter-r1/review.json": "c07464186aea19600dcc6d87ecb731e29e454dfbbfff7c07cc83b67c8d76f5d3",
+    "competition/submission/2026-11-28-qemu-alignment/results/2026-11-29-jupiter-r7/analysis.json": "88d5670991207da6401bb2d34101837f1d25297a82a99d7a52a14e12d3c2dc3b",
+    "competition/submission/2026-11-29-qemu-wide-short/results/2026-11-29-jupiter/analysis.json": "7e7647e6ec771904562465f32fc39dae3e8b5fee9f24aa4d0183d8b6d85efcd7",
+    "competition/submission/2026-11-29-qemu-wide-short/results/2026-11-29-jupiter/verification.json": "984fb2102243e1a19e58ff742425998a70cebdf41202d6f8ee64e345fbe4796e",
+    "competition/contributions/2026-11-29-summary/upstream.json": "9d706be401dabc9c40e9b1423c3b1ee4b60b26c9ebd18a1962c033f9cc3e5ea4"
+  }
+}

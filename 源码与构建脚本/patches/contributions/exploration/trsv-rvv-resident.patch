@@ -1,0 +1,110 @@
+--- a/driver/level2/trsv_L.c
++++ b/driver/level2/trsv_L.c
+@@ -39,6 +39,7 @@
+ #include <stdio.h>
+ #include <ctype.h>
+ #include "common.h"
++#include "trsv_small_rvv.h"
+ #include "trsv_rvv_update.h"
+ 
+ const static FLOAT dm1 = -1.;
+@@ -57,6 +58,14 @@
+     gemvbuffer = (FLOAT *)(((BLASLONG)buffer + m * sizeof(FLOAT) + 4095) & ~4095);
+     COPY_K(m, b, incb, buffer, 1);
+   }
++
++#ifdef TRSV_SMALL_RVV
++  if (m >= 2 && m <= 8) {
++    trsv_small_lower(m, a, lda, B);
++    if (incb != 1) COPY_K(m, buffer, 1, b, incb);
++    return 0;
++  }
++#endif
+ 
+   for (is = 0; is < m; is += GEMV_UNROLL){
+ 
+--- a/driver/level2/trsv_U.c
++++ b/driver/level2/trsv_U.c
+@@ -39,6 +39,7 @@
+ #include <stdio.h>
+ #include <ctype.h>
+ #include "common.h"
++#include "trsv_small_rvv.h"
+ #include "trsv_rvv_update.h"
+ 
+ const static FLOAT dm1 = -1.;
+@@ -54,6 +55,14 @@
+     gemvbuffer = (FLOAT *)(((BLASLONG)buffer + m * sizeof(FLOAT) + 4095) & ~4095);
+     COPY_K(m, b, incb, buffer, 1);
+   }
++
++#ifdef TRSV_SMALL_RVV
++  if (m >= 2 && m <= 8) {
++    trsv_small_upper(m, a, lda, B);
++    if (incb != 1) COPY_K(m, buffer, 1, b, incb);
++    return 0;
++  }
++#endif
+ 
+   for (is = m; is > 0; is -= DTB_ENTRIES){
+ 
+--- /dev/null
++++ b/driver/level2/trsv_small_rvv.h
+@@ -0,0 +1,57 @@
++/* Private RVV 1.0 experiment: retain the remaining RHS across columns.
++ * The caller bounds n to 2..8 on ZVL256B; m2 holds at least eight FP64 lanes. */
++#if defined(RISCV64_ZVL256B) && defined(__riscv_vector) && !defined(TRANSA) && !defined(COMPLEX)
++#include <riscv_vector.h>
++#ifdef DOUBLE
++#define SMALL_VEC vfloat64m2_t
++#define SMALL_LOAD __riscv_vle64_v_f64m2
++#define SMALL_SLIDE __riscv_vslidedown_vx_f64m2
++#define SMALL_FIRST __riscv_vfmv_f_s_f64m2_f64
++#define SMALL_FMA __riscv_vfmacc_vf_f64m2
++#else
++#define SMALL_VEC vfloat32m2_t
++#define SMALL_LOAD __riscv_vle32_v_f32m2
++#define SMALL_SLIDE __riscv_vslidedown_vx_f32m2
++#define SMALL_FIRST __riscv_vfmv_f_s_f32m2_f32
++#define SMALL_FMA __riscv_vfmacc_vf_f32m2
++#endif
++
++static __inline__ __attribute__((__always_inline__)) void
++trsv_small_lower(BLASLONG n, const FLOAT *a, BLASLONG lda, FLOAT *b) {
++  SMALL_VEC rhs = SMALL_LOAD(b, n);
++  for (BLASLONG i = 0; i < n; ++i) {
++    FLOAT solved = SMALL_FIRST(rhs);
++#ifndef UNIT
++    solved /= a[i + i * lda];
++#endif
++    b[i] = solved;
++    BLASLONG remaining = n - i - 1;
++    if (remaining) {
++      rhs = SMALL_SLIDE(rhs, 1, remaining);
++      /* Match the parent's alpha-zero skip, including untouched NaN entries. */
++      if (solved != 0) {
++        SMALL_VEC column = SMALL_LOAD(a + i * lda + i + 1, remaining);
++        rhs = SMALL_FMA(rhs, -solved, column, remaining);
++      }
++    }
++  }
++}
++
++static __inline__ __attribute__((__always_inline__)) void
++trsv_small_upper(BLASLONG n, const FLOAT *a, BLASLONG lda, FLOAT *b) {
++  SMALL_VEC rhs = SMALL_LOAD(b, n);
++  for (BLASLONG remaining = n - 1; remaining >= 0; --remaining) {
++    SMALL_VEC last = SMALL_SLIDE(rhs, remaining, 1);
++    FLOAT solved = SMALL_FIRST(last);
++#ifndef UNIT
++    solved /= a[remaining + remaining * lda];
++#endif
++    b[remaining] = solved;
++    if (remaining && solved != 0) {
++      SMALL_VEC column = SMALL_LOAD(a + remaining * lda, remaining);
++      rhs = SMALL_FMA(rhs, -solved, column, remaining);
++    }
++  }
++}
++#define TRSV_SMALL_RVV 1
++#endif

@@ -1,0 +1,22 @@
+--- a/kernel/riscv64/asum_vector.c
++++ b/kernel/riscv64/asum_vector.c
+@@ -99,7 +99,7 @@
+                 }
+         }else{
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT);
++                BLASLONG stride_x = inc_x * sizeof(FLOAT);
+                 if(gvl <= n/2){
+                         v_sum = VFMVVF_FLOAT(0, gvl);
+                         for(i=0,j=0; i<n/(gvl*2); i++){
+--- a/kernel/riscv64/zasum_vector.c
++++ b/kernel/riscv64/zasum_vector.c
+@@ -106,7 +106,7 @@
+                 }
+         }else{
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT) * 2;
++                BLASLONG stride_x = inc_x * sizeof(FLOAT) * 2;
+ 
+                 BLASLONG inc_xv = inc_x * 2 * gvl;
+                 v_sum = VFMVVF_FLOAT(0, gvl);

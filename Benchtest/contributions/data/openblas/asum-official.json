@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "commands": [
+    {
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/output/clang21-audit-r1/bin/clang",
+        "--target=riscv64-linux-gnu",
+        "--gcc-toolchain=/usr",
+        "--sysroot=/",
+        "/home/uiniu/CodeData/riscv-ai-platform/output/openblas-baselines-r1/B256/source/ctest/c_sblat1c.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/output/openblas-baselines-r1/B256/source/ctest/c_sblas1.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/results/build-r1/production/libprivate.a",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/results/official-r2/payload/xscblat1"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/output/clang21-audit-r1/bin/clang",
+        "--target=riscv64-linux-gnu",
+        "--gcc-toolchain=/usr",
+        "--sysroot=/",
+        "/home/uiniu/CodeData/riscv-ai-platform/output/openblas-baselines-r1/B256/source/ctest/c_dblat1c.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/output/openblas-baselines-r1/B256/source/ctest/c_dblas1.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/results/build-r1/production/libprivate.a",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-04-rvv-asum-stride/results/official-r2/payload/xdcblat1"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "archive_sha256": "56fd79bbe09ef3ebfb87a37b30d6cfc0b9ce2be6e57c503752286bed13dd28c0",
+  "official_objects_sha256": {
+    "output/openblas-baselines-r1/B256/source/ctest/c_sblat1c.o": "b937810049c54ef1b19ba0605afcbaf61cb14b590744d7652236aea79aa65dbd",
+    "output/openblas-baselines-r1/B256/source/ctest/c_sblas1.o": "341d06670c0d69b19976ba71238fad866a664cd3ac8b5356bcc1ab210278ee56",
+    "output/openblas-baselines-r1/B256/source/ctest/c_dblat1c.o": "4b197d97a43032dd5c5adb93e00974345efd6979175a207c924e46584a133724",
+    "output/openblas-baselines-r1/B256/source/ctest/c_dblas1.o": "715d70eea78cabaab34e049701585b5f4b687b9b65250b822814a1588197c3b4"
+  },
+  "payload_sha256": {
+    "xdcblat1": "46ad31ca7f48544c94b799f06b6b387ed8fb36881aafb4c0827158170227b5bf",
+    "xscblat1": "c4c2434021ee0bdaa5b6144b4e385ffb4ee689d624a54cfc88558615beea94b5"
+  },
+  "results": {
+    "256": {
+      "programs": 2,
+      "passed_test_cases": 22,
+      "record": "competition/optimization/2026-11-04-rvv-asum-stride/results/official-r1/vlen256",
+      "reused": true
+    },
+    "512": {
+      "programs": 2,
+      "passed_test_cases": 22,
+      "record": "competition/optimization/2026-11-04-rvv-asum-stride/results/official-r2/vlen512",
+      "reused": false
+    }
+  }
+}

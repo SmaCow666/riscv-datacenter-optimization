@@ -1,0 +1,98 @@
+diff --git a/kernel/riscv64/znrm2_rvv.c b/kernel/riscv64/znrm2_rvv.c
+index 7b89befc..23d19bc9 100644
+--- a/kernel/riscv64/znrm2_rvv.c
++++ b/kernel/riscv64/znrm2_rvv.c
+@@ -151,7 +151,7 @@ FLOAT CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+         gvl = VSETVL(n);
+         vr = VFMVVF_FLOAT(0, gvl);
+         v_zero = VFMVVF_FLOAT(0, gvl);
+-        unsigned int stride_x = inc_x * sizeof(FLOAT) * 2;
++        BLASLONG stride_x = inc_x * sizeof(FLOAT) * 2;
+         int idx = 0, inc_v = inc_x * gvl * 2;
+         for (i=0,j=0; i<n/gvl; i++) {
+             v0 = VLSEV_FLOAT(&x[idx], stride_x, gvl);
+diff --git a/kernel/riscv64/znrm2_vector.c b/kernel/riscv64/znrm2_vector.c
+index cace3889..7e383657 100644
+--- a/kernel/riscv64/znrm2_vector.c
++++ b/kernel/riscv64/znrm2_vector.c
+@@ -110,7 +110,7 @@ FLOAT CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+         v_scale = VFMVVF_FLOAT(0, gvl);
+         v_zero = VFMVVF_FLOAT(0, gvl);
+ 
+-        unsigned int stride_x = inc_x * sizeof(FLOAT) * 2;
++        BLASLONG stride_x = inc_x * sizeof(FLOAT) * 2;
+         int idx = 0;
+ 
+         for(i=0; i<n/gvl; i++){
+diff --git a/utest/test_dnrm2.c b/utest/test_dnrm2.c
+index 14567604..084b8178 100644
+--- a/utest/test_dnrm2.c
++++ b/utest/test_dnrm2.c
+@@ -30,6 +30,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
+ USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ 
+ **********************************************************************************/
++#include <float.h>
+ #include <math.h>
+ #include "openblas_utest.h"
+ #if defined(BUILD_DOUBLE)
+@@ -78,3 +79,59 @@ CTEST(dnrm2,dnrm2_neg_incx)
+ 	ASSERT_DBL_NEAR_TOL(res2, res1, DOUBLE_EPS);
+ }
+ #endif
++
++/* Negative increments are supported by the public NRM2 interfaces. Keep
++   complex RVV byte strides signed when the wrapper starts at the last item. */
++#if !defined(NO_CBLAS) && (defined(BUILD_COMPLEX) || defined(BUILD_COMPLEX16))
++#include "cblas.h"
++#endif
++
++#if defined(BUILD_COMPLEX)
++static void check_cnrm2_stride(int c_api, blasint increment) {
++    blasint n = 3;
++    float x[10] = {3.0f, 4.0f, 0.0f, 0.0f, 0.0f,
++                   0.0f, 0.0f, 0.0f, 0.0f, 0.0f};
++    float result;
++    (void)c_api;
++#ifndef NO_CBLAS
++    if (c_api) result = cblas_scnrm2(n, x, increment);
++    else
++#endif
++    result = BLASFUNC(scnrm2)(&n, x, &increment);
++    ASSERT_TRUE(result >= -FLT_MAX && result <= FLT_MAX);
++    ASSERT_DBL_NEAR_TOL(5.0, result, SINGLE_EPS);
++}
++CTEST(cnrm2, negative_unit_fortran) { check_cnrm2_stride(0, -1); }
++CTEST(cnrm2, negative_nonunit_fortran) { check_cnrm2_stride(0, -2); }
++CTEST(cnrm2, positive_nonunit_fortran) { check_cnrm2_stride(0, 2); }
++#ifndef NO_CBLAS
++CTEST(cnrm2, negative_unit_cblas) { check_cnrm2_stride(1, -1); }
++CTEST(cnrm2, negative_nonunit_cblas) { check_cnrm2_stride(1, -2); }
++CTEST(cnrm2, positive_nonunit_cblas) { check_cnrm2_stride(1, 2); }
++#endif
++#endif
++
++#if defined(BUILD_COMPLEX16)
++static void check_znrm2_stride(int c_api, blasint increment) {
++    blasint n = 3;
++    double x[10] = {3.0, 4.0, 0.0, 0.0, 0.0,
++                    0.0, 0.0, 0.0, 0.0, 0.0};
++    double result;
++    (void)c_api;
++#ifndef NO_CBLAS
++    if (c_api) result = cblas_dznrm2(n, x, increment);
++    else
++#endif
++    result = BLASFUNC(dznrm2)(&n, x, &increment);
++    ASSERT_TRUE(result >= -DBL_MAX && result <= DBL_MAX);
++    ASSERT_DBL_NEAR_TOL(5.0, result, DOUBLE_EPS);
++}
++CTEST(znrm2, negative_unit_fortran) { check_znrm2_stride(0, -1); }
++CTEST(znrm2, negative_nonunit_fortran) { check_znrm2_stride(0, -2); }
++CTEST(znrm2, positive_nonunit_fortran) { check_znrm2_stride(0, 2); }
++#ifndef NO_CBLAS
++CTEST(znrm2, negative_unit_cblas) { check_znrm2_stride(1, -1); }
++CTEST(znrm2, negative_nonunit_cblas) { check_znrm2_stride(1, -2); }
++CTEST(znrm2, positive_nonunit_cblas) { check_znrm2_stride(1, 2); }
++#endif
++#endif

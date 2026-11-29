@@ -1,0 +1,31 @@
+{
+  "head": "025f2964c9a73239a9b32a18c26ab83ddaec612e",
+  "changed_files": [
+    "openmp/runtime/src/kmp_gsupport.cpp",
+    "openmp/runtime/test/tasking/gomp_task_if0_copy.cpp"
+  ],
+  "mapping": {
+    "Linux": {
+      "projects_to_build": "clang;lld",
+      "project_check_targets": "",
+      "runtimes_to_build": "openmp",
+      "runtimes_check_targets": "openmp",
+      "runtimes_check_targets_needs_reconfig": ""
+    },
+    "Windows": {
+      "projects_to_build": "",
+      "project_check_targets": "",
+      "runtimes_to_build": "",
+      "runtimes_check_targets": "",
+      "runtimes_check_targets_needs_reconfig": ""
+    },
+    "Darwin": {
+      "projects_to_build": "",
+      "project_check_targets": "",
+      "runtimes_to_build": "",
+      "runtimes_check_targets": "",
+      "runtimes_check_targets_needs_reconfig": ""
+    }
+  },
+  "conclusion": "Pinned upstream premerge maps OpenMP to the build target openmp, not check-openmp/check-libomp; Windows and Darwin exclude OpenMP"
+}

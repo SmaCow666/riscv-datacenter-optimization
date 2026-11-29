@@ -1,0 +1,29 @@
+--- a/src/sparse/fronts/FrontDense.cpp
++++ b/src/sparse/fronts/FrontDense.cpp
+@@ -28,6 +28,8 @@
+  */
+ 
+ #include "FrontDense.hpp"
++#include "front-update.h"
++#include <type_traits>
+ #if defined(STRUMPACK_USE_MPI)
+ #include "ExtendAdd.hpp"
+ #include "FrontMPI.hpp"
+@@ -290,6 +292,17 @@
+       DenseMW_t bloc(dim_sep(), b.cols(), b, this->sep_begin_, 0);
+       bloc.laswp(piv_, true);
+       if (b.cols() == 1) {
++#if !defined(STRUMPACK_COUNT_FLOPS)
++        // The private RVV routine accepts only shapes that are serial BLAS leaves.
++        if constexpr (std::is_same_v<scalar_t, double> &&
++                      std::is_same_v<integer_t, int>) {
++          if (dim_upd() &&
++              openblas_rvv_front_dtrsv_update(
++                  dim_sep(), dim_upd(), F11_.data(), F11_.ld(),
++                  F21_.data(), F21_.ld(), bloc.data(), bupd.data()))
++            return;
++        }
++#endif
+         trsv(UpLo::L, Trans::N, Diag::U, F11_, bloc, task_depth);
+         if (dim_upd())
+           gemv(Trans::N, scalar_t(-1.), F21_, bloc,

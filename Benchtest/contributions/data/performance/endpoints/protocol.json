@@ -1,0 +1,310 @@
+{
+  "hashes": {
+    "B/libopenblas.so.0": "4030b926ed19cf5b31dce1287188d1f71a0690dd444b80eddcf37b7dc910b824",
+    "C/libopenblas-front-update.so.1": "7806123bdb6c55b6cf9d088df59c2f98a8da74d73fe1dc1068674df73682f51f",
+    "C/libopenblas.so.0": "4030b926ed19cf5b31dce1287188d1f71a0690dd444b80eddcf37b7dc910b824",
+    "C/libstrumpack.so.8.0": "032ad41be2398ba87da552b908b2f03f59bb7ca89b397cbc0670514b552bf77c",
+    "S/libopenblas.so.0": "ff423dbade8b51741f92f0349f5846f30346c1a2b2db4381dec3cb4bdf2b8b66",
+    "app-launch": "96d0c02a84ede8094217cda56bde787764bde20c849078d9231445b4e49c6a16",
+    "axpy-identity.so": "33030ee42c3c2363ee11657c78570f5fbd41a2fec3145957cfbef36ded779253",
+    "batch/libomp.so": "bcd0bc88b78cb3b0dc0bb584a8017bfc232c1a55a7e036f37fd8d3ec3f3242d3",
+    "core/libomp.so": "95cfcb22cd7e74864e913f40233e840fef9c99c237a9cd2a539850aa1f723262",
+    "hotspot-phase.so": "ef9a3ca139704f2783623a8f968b5896d3fa97e226f83f8607bd25a46360c18c",
+    "libgcc_s.so.1": "d5c9791ca8b75d2cfaf3861f162e8406c243c192db51add9b583bae7662b108f",
+    "libgfortran.so.5": "5b356b4b012f6394343cce0089e1512ba669b5b5c32cd7a7eb01b6b397e73359",
+    "libopenblas_r201_q1_full.so.0": "7c2f5d8c841186fe12f32730a5fa798546614995979dd2117b5be1731d6ff05d",
+    "libpetsc.so.3.26": "7a2655a7a433782c415a10ef8124a1e92c789e433ccb19c9646f2885fa3c1be6",
+    "libstdc++.so.6": "d8dc2c03baadaee5e83f4befcb547c23a99d230cd931fa6cf9d1d70906d11e4d",
+    "libstrumpack.so.8.0": "1ef7f142780c2464875005eac02a59f01af6d3049115fbcf490f6eef729fa153",
+    "petsc-heat": "7c3b09453dcec4381cfa42ce92758ac0cc7eacbe9872bf1b70bb8db11d7b6649"
+  },
+  "source_hashes": {
+    "LICENSE.OpenBLAS": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff",
+    "analysis.py": "47180e2ad59a08a928f750bfab95b96d8feae331a7f91a262643142fe8c9ce24",
+    "application.py": "3353546a4b697749059b9fdcc509e6cbe05173a0c6ef1b50cf7ab38e2c6727dc",
+    "build.py": "fd19a9cd0715ab7c97a9506e9ceb921ec766f0307862dcb21e7d50942fa2a0a7",
+    "competition/experiments/legacy/component-consumers/results/2026-10-28_strumpack-qemu-functional-r1/protocol.json": "1a5c172b11373c04eaf682d93ae80ea85e5c893ac027694a4dd56dd9cd3133c9",
+    "competition/experiments/legacy/final-acceptance/analysis.py": "47180e2ad59a08a928f750bfab95b96d8feae331a7f91a262643142fe8c9ce24",
+    "competition/experiments/legacy/openmp-audit/research/qemu.py": "9068868e954be10599326a71e3c2139c83877bfadd057a4b4114da1206600d75",
+    "competition/optimization/2026-11-15-rvv-packing-contract/vm.py": "d8adec76640695bc8d477fbf01df222e84ecec20756c0b5d665379d59b186d2e",
+    "competition/optimization/2026-11-28-rvv-front-update-refinement/endpoints.py": "03392d5e9024438c6af2ed9e15d1f41e16f940564778fd4c7c8ae091e09ad320",
+    "competition/optimization/2026-11-28-rvv-front-update-refinement/verify.py": "f90b21beb7a7283a5bec1dd38b1101232e443f1a1f631609103b54a694b573b8",
+    "experiment.py": "a15404d51a3262e5717b8d7f9c7c0a4fbc5e0d530b150a73e5323c9f8bc9c729",
+    "front-update.c": "55b31dcbb09442549ced0d3f32f44c95375fa975e7de1781d8a900ab771c304b",
+    "front-update.h": "a5ded96da0569f4983b2e42a71c29519f7697f376526d25dd89de6741d0a6b70",
+    "harness.py": "ea882c2cda3428c7cbfea978f2525c1c7a05350732aa14131abf50653d1d7ea4",
+    "measure.py": "4b39569dd8a11b986bf602397cd346917b5593aa84fe3fab1b9d1c3f3dfc4ec5",
+    "status.json": "304c223280783966358e5b8e891207147e7cea50cddc8fe159d46a5b0b6511c1",
+    "tools/configs/relocations-v1.json": "78c3df518d6e8108d4b3d07c470894ad4259052e34ad55c25df8034c93e82a44",
+    "tools/configs/system-stack-native-result-v1.json": "d1657e1b0b35ee35566940759bc9d10683c72da6439d01ce175196733a9090ac",
+    "tools/project_paths.py": "d3de74ee227a3fd6efa559a222393e46c2346a0685162cc4c18ad32c359ceee0",
+    "trsv_rvv_update.h": "eee2c092ebb81a07f68fdf6ecf180dade25027adef57ddff4ac0639ce815fc1d"
+  },
+  "qemu_sha256": "0fafa60f1fc9fbe6daffb1b2cd78627ee941fc48d41406003a51c9f3af9b8980",
+  "profiles": {
+    "S": [
+      "P0",
+      "core"
+    ],
+    "B": [
+      "P4",
+      "batch"
+    ],
+    "C": [
+      "P4+wide",
+      "batch"
+    ]
+  },
+  "orders": [
+    [
+      "SBC",
+      "BCS",
+      "CSB",
+      "CBS",
+      "SCB",
+      "BSC"
+    ],
+    [
+      "SCB",
+      "CBS",
+      "BSC",
+      "BCS",
+      "SBC",
+      "CSB"
+    ]
+  ],
+  "plans": [
+    [
+      {
+        "role": "B",
+        "calibration_slot": 0
+      },
+      {
+        "role": "B",
+        "calibration_slot": 1
+      },
+      {
+        "role": "S",
+        "block": 0,
+        "position": 0
+      },
+      {
+        "role": "B",
+        "block": 0,
+        "position": 1
+      },
+      {
+        "role": "C",
+        "block": 0,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "block": 1,
+        "position": 0
+      },
+      {
+        "role": "C",
+        "block": 1,
+        "position": 1
+      },
+      {
+        "role": "S",
+        "block": 1,
+        "position": 2
+      },
+      {
+        "role": "C",
+        "block": 2,
+        "position": 0
+      },
+      {
+        "role": "S",
+        "block": 2,
+        "position": 1
+      },
+      {
+        "role": "B",
+        "block": 2,
+        "position": 2
+      },
+      {
+        "role": "C",
+        "block": 3,
+        "position": 0
+      },
+      {
+        "role": "B",
+        "block": 3,
+        "position": 1
+      },
+      {
+        "role": "S",
+        "block": 3,
+        "position": 2
+      },
+      {
+        "role": "S",
+        "block": 4,
+        "position": 0
+      },
+      {
+        "role": "C",
+        "block": 4,
+        "position": 1
+      },
+      {
+        "role": "B",
+        "block": 4,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "block": 5,
+        "position": 0
+      },
+      {
+        "role": "S",
+        "block": 5,
+        "position": 1
+      },
+      {
+        "role": "C",
+        "block": 5,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "calibration_slot": 2
+      },
+      {
+        "role": "B",
+        "calibration_slot": 3
+      }
+    ],
+    [
+      {
+        "role": "B",
+        "calibration_slot": 4
+      },
+      {
+        "role": "B",
+        "calibration_slot": 5
+      },
+      {
+        "role": "S",
+        "block": 6,
+        "position": 0
+      },
+      {
+        "role": "C",
+        "block": 6,
+        "position": 1
+      },
+      {
+        "role": "B",
+        "block": 6,
+        "position": 2
+      },
+      {
+        "role": "C",
+        "block": 7,
+        "position": 0
+      },
+      {
+        "role": "B",
+        "block": 7,
+        "position": 1
+      },
+      {
+        "role": "S",
+        "block": 7,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "block": 8,
+        "position": 0
+      },
+      {
+        "role": "S",
+        "block": 8,
+        "position": 1
+      },
+      {
+        "role": "C",
+        "block": 8,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "block": 9,
+        "position": 0
+      },
+      {
+        "role": "C",
+        "block": 9,
+        "position": 1
+      },
+      {
+        "role": "S",
+        "block": 9,
+        "position": 2
+      },
+      {
+        "role": "S",
+        "block": 10,
+        "position": 0
+      },
+      {
+        "role": "B",
+        "block": 10,
+        "position": 1
+      },
+      {
+        "role": "C",
+        "block": 10,
+        "position": 2
+      },
+      {
+        "role": "C",
+        "block": 11,
+        "position": 0
+      },
+      {
+        "role": "S",
+        "block": 11,
+        "position": 1
+      },
+      {
+        "role": "B",
+        "block": 11,
+        "position": 2
+      },
+      {
+        "role": "B",
+        "calibration_slot": 6
+      },
+      {
+        "role": "B",
+        "calibration_slot": 7
+      }
+    ]
+  ],
+  "calibration_order": "ABBABAAB",
+  "host_cpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "grid": 64,
+  "steps": 100,
+  "vlen": 256,
+  "omp_threads": 2,
+  "blas_threads": 1,
+  "warmups_per_slot": 1,
+  "formal_per_slot": 3,
+  "statistic": "Paired relative reduction using slot medians and 10,000 bootstrap resamples of triplets",
+  "admission": "Positive lower 95% endpoint and positive median with each profile running first"
+}

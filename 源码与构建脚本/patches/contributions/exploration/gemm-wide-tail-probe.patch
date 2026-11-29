@@ -1,0 +1,132 @@
+--- /dev/null
++++ b/kernel/riscv64/gemm_tail_vla.h
+@@ -0,0 +1,54 @@
++/* Fixed packed-panel dimensions are independent of the physical VLEN.
++ * The ZVL256B chunked tails split register groups as if VLEN were 256.
++ * Use logical panel offsets for wider-vector tails; leave aligned tiles on
++ * the existing kernel. Packed A panels are 16/8, ... , 1 rows and B panels
++ * are 8, ... , 1 columns, with each panel traversed in ascending K order.
++ */
++#ifdef DOUBLE
++#define VLA_PANEL_M 8
++#define VLA_VECTOR vfloat64m2_t
++#define VLA_LOAD __riscv_vle64_v_f64m2
++#define VLA_STORE __riscv_vse64_v_f64m2
++#define VLA_MUL __riscv_vfmul_vf_f64m2
++#define VLA_MAC __riscv_vfmacc_vf_f64m2
++#else
++#define VLA_PANEL_M 16
++#define VLA_VECTOR vfloat32m2_t
++#define VLA_LOAD __riscv_vle32_v_f32m2
++#define VLA_STORE __riscv_vse32_v_f32m2
++#define VLA_MUL __riscv_vfmul_vf_f32m2
++#define VLA_MAC __riscv_vfmacc_vf_f32m2
++#endif
++
++static int gemm_tail_vla(BLASLONG m, BLASLONG n, BLASLONG k, FLOAT alpha,
++                         FLOAT *a, FLOAT *b, FLOAT *c, BLASLONG ldc)
++{
++    BLASLONG col, row, j, q, bm, bn;
++    for (col = 0; col < n; col += bn) {
++        bn = 8;
++        while (bn > n - col) bn >>= 1;
++        FLOAT *ap = a;
++        FLOAT *bp = b + col * k;
++        for (row = 0; row < m; row += bm) {
++            bm = VLA_PANEL_M;
++            while (bm > m - row) bm >>= 1;
++            for (j = 0; j < bn; ++j) {
++                VLA_VECTOR sum = VLA_MUL(VLA_LOAD(ap, bm), bp[j], bm);
++                for (q = 1; q < k; ++q)
++                    sum = VLA_MAC(sum, bp[q * bn + j], VLA_LOAD(ap + q * bm, bm), bm);
++                FLOAT *cp = c + row + (col + j) * ldc;
++                VLA_VECTOR cv = VLA_LOAD(cp, bm);
++                VLA_STORE(cp, VLA_MAC(cv, alpha, sum, bm), bm);
++            }
++            ap += bm * k;
++        }
++    }
++    return 0;
++}
++
++#undef VLA_PANEL_M
++#undef VLA_VECTOR
++#undef VLA_LOAD
++#undef VLA_STORE
++#undef VLA_MUL
++#undef VLA_MAC
+--- a/kernel/riscv64/sgemm_kernel_16x8_zvl256b.c
++++ b/kernel/riscv64/sgemm_kernel_16x8_zvl256b.c
+@@ -41,6 +41,7 @@
+ #include "common.h"
+ 
+ #include <stdbool.h>
++#include "gemm_tail_vla.h"
+ 
+ #define GEMM_RIGHT_EDGE    // One pass for right edge - swap A & B - transpose at end
+ #define GEMM_BOTTOM_EDGE   // One pass for bottom edge - combo on vector and scalar ops
+@@ -2136,6 +2137,8 @@
+ int CNAME(BLASLONG M, BLASLONG N, BLASLONG K, FLOAT alpha, FLOAT* A, FLOAT* B, FLOAT* C, BLASLONG ldc)
+ {
+     if (K <= 0) return 0;
++    if (((M & 15) || (N & 7)) && __riscv_vlenb() != 32)
++        return gemm_tail_vla(M, N, K, alpha, A, B, C, ldc);
+     const BLASLONG m_edge = M & 15;
+     const bool S = (ldc == m_edge);
+ 
+--- a/kernel/riscv64/dgemm_kernel_8x8_zvl256b.c
++++ b/kernel/riscv64/dgemm_kernel_8x8_zvl256b.c
+@@ -41,6 +41,7 @@
+ #include "common.h"
+ 
+ #include <stdbool.h>
++#include "gemm_tail_vla.h"
+ 
+ #define GEMM_RIGHT_EDGE    // One pass for right edge - swap A & B - transpose at end
+ #define GEMM_BOTTOM_EDGE   // One pass for bottom edge - combo on vector and scalar ops
+@@ -1632,6 +1633,8 @@
+ int CNAME(BLASLONG M, BLASLONG N, BLASLONG K, FLOAT alpha, FLOAT* A, FLOAT* B, FLOAT* C, BLASLONG ldc)
+ {
+     if (K <= 0) return 0;
++    if (((M & 7) || (N & 7)) && __riscv_vlenb() != 32)
++        return gemm_tail_vla(M, N, K, alpha, A, B, C, ldc);
+     const BLASLONG m_edge = M & 7;
+     const bool S = (ldc == m_edge);
+ 
+--- a/utest/test_matrix_packing.c
++++ b/utest/test_matrix_packing.c
+@@ -69,3 +69,34 @@
+ #endif
+ 
+ #endif
++
++/* Keep logical packed panels independent of the physical vector length. */
++#define GEMM_WIDE_TAIL(CBLAS, TYPE)                                            \
++    do {                                                                     \
++        TYPE a[16], b[64], c[16] = {0}, expected;                             \
++        int i, j, k;                                                         \
++        for (i = 0; i < 16; ++i) a[i] = (TYPE)(i % 7 - 3);                    \
++        for (i = 0; i < 64; ++i) b[i] = (TYPE)(i % 11 - 5);                   \
++        CBLAS(CblasColMajor, CblasNoTrans, CblasNoTrans, 2, 8, 8,              \
++              1, a, 2, b, 8, 0, c, 2);                                     \
++        for (j = 0; j < 8; ++j) {                                            \
++            for (i = 0; i < 2; ++i) {                                        \
++                expected = 0;                                                \
++                for (k = 0; k < 8; ++k) expected += a[i + 2*k] * b[k + 8*j];  \
++                ASSERT_TRUE(c[i + 2*j] == expected);                          \
++            }                                                                \
++        }                                                                    \
++    } while (0)
++
++#if defined(BUILD_SINGLE) && !defined(NO_CBLAS)
++CTEST(matrix_packing, sgemm_wide_vector_tail)
++{
++    GEMM_WIDE_TAIL(cblas_sgemm, float);
++}
++#endif
++#if defined(BUILD_DOUBLE) && !defined(NO_CBLAS)
++CTEST(matrix_packing, dgemm_wide_vector_tail)
++{
++    GEMM_WIDE_TAIL(cblas_dgemm, double);
++}
++#endif

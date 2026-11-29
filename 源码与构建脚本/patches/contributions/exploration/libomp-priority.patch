@@ -1,0 +1,13 @@
+--- a/openmp/runtime/src/kmp_tasking.cpp
++++ b/openmp/runtime/src/kmp_tasking.cpp
+@@ -3204,7 +3204,9 @@
+ #endif // ENABLE_LIBOMPTARGET
+ 
+       task = NULL;
+-      if (task_team->tt.tt_num_task_pri) { // get priority task first
++      // This is only a hint; __kmp_get_priority_task rechecks and reserves
++      // a task with an acquiring CAS before accessing the priority queues.
++      if (task_team->tt.tt_num_task_pri.load(std::memory_order_relaxed)) {
+         task = __kmp_get_priority_task(gtid, task_team, is_constrained);
+       }
+       if (task == NULL && use_own_tasks) { // check own queue next

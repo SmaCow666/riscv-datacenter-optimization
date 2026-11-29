@@ -1,0 +1,2007 @@
+{
+  "2": {
+    "total_instructions": 36091449,
+    "modules": {
+      "0": 8736019,
+      "1": 11228337,
+      "2": 9227589,
+      "3": 6899504
+    },
+    "top_functions": [
+      {
+        "id": 0,
+        "module": 0,
+        "name": "other-user-code",
+        "instructions": 8736019
+      },
+      {
+        "id": 598,
+        "module": 1,
+        "name": "dtrsm_kernel_LT",
+        "start": 549736,
+        "size": 1626,
+        "instructions": 3559647
+      },
+      {
+        "id": 6713,
+        "module": 3,
+        "name": ".omp_task_entry..56",
+        "start": 2752972,
+        "size": 400,
+        "instructions": 3448645
+      },
+      {
+        "id": 1726,
+        "module": 2,
+        "name": "__kmp_wait_4",
+        "start": 414842,
+        "size": 192,
+        "instructions": 2682071
+      },
+      {
+        "id": 589,
+        "module": 1,
+        "name": "dgemm_kernel",
+        "start": 499866,
+        "size": 3318,
+        "instructions": 1844191
+      },
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 1674806
+      },
+      {
+        "id": 591,
+        "module": 1,
+        "name": "dgemm_oncopy",
+        "start": 520546,
+        "size": 7408,
+        "instructions": 1483677
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 1210688
+      },
+      {
+        "id": 5713,
+        "module": 3,
+        "name": "_ZNK9strumpack9CSRMatrixIdiE13extract_frontERNS_11DenseMatrixIdEES4_S4_iiRKSt6vectorIiSaIiEEi",
+        "start": 2468046,
+        "size": 390,
+        "instructions": 1002403
+      },
+      {
+        "id": 599,
+        "module": 1,
+        "name": "dtrsm_kernel_RN",
+        "start": 551362,
+        "size": 1258,
+        "instructions": 868308
+      },
+      {
+        "id": 590,
+        "module": 1,
+        "name": "NM_TAIL",
+        "start": 503184,
+        "size": 17362,
+        "instructions": 652152
+      },
+      {
+        "id": 1721,
+        "module": 2,
+        "name": "__kmp_eq_4",
+        "start": 414800,
+        "size": 8,
+        "instructions": 535440
+      },
+      {
+        "id": 10502,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE4zeroEv",
+        "start": 3675986,
+        "size": 78,
+        "instructions": 416250
+      },
+      {
+        "id": 592,
+        "module": 1,
+        "name": "dgemm_otcopy",
+        "start": 527954,
+        "size": 214,
+        "instructions": 346010
+      },
+      {
+        "id": 7508,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE13upd_to_parentEPKS1_Rm",
+        "start": 2833374,
+        "size": 312,
+        "instructions": 329002
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 294905
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 288518
+      },
+      {
+        "id": 184,
+        "module": 1,
+        "name": "dtrsm_",
+        "start": 120422,
+        "size": 510,
+        "instructions": 288159
+      },
+      {
+        "id": 3,
+        "module": 3,
+        "name": "STRUMPACK:unattributed",
+        "instructions": 273357
+      },
+      {
+        "id": 384,
+        "module": 1,
+        "name": "dgemm_nn",
+        "start": 216622,
+        "size": 700,
+        "instructions": 249202
+      },
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 223582
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 215092
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 207024
+      },
+      {
+        "id": 575,
+        "module": 1,
+        "name": "ddot_k",
+        "start": 491552,
+        "size": 526,
+        "instructions": 205590
+      },
+      {
+        "id": 406,
+        "module": 1,
+        "name": "dtrsm_LNLU",
+        "start": 236248,
+        "size": 622,
+        "instructions": 200700
+      },
+      {
+        "id": 740,
+        "module": 2,
+        "name": "_ZL4bgetP8kmp_infol",
+        "start": 105970,
+        "size": 958,
+        "instructions": 192322
+      },
+      {
+        "id": 1042,
+        "module": 2,
+        "name": "__kmpc_critical_with_hint",
+        "start": 165848,
+        "size": 1116,
+        "instructions": 187780
+      },
+      {
+        "id": 8220,
+        "module": 3,
+        "name": "_ZN9strumpack10FrontDenseIdiE13factor_phase1ERKNS_22CompressedSparseMatrixIdiEERKNS_9SPOptionsIdEERNS_10VectorPoolIdEEii",
+        "start": 3015446,
+        "size": 942,
+        "instructions": 178713
+      },
+      {
+        "id": 568,
+        "module": 1,
+        "name": "idamax_k",
+        "start": 488374,
+        "size": 360,
+        "instructions": 173913
+      },
+      {
+        "id": 1516,
+        "module": 2,
+        "name": "_Z21__kmp_taskloop_linearP5identiP8kmp_taskPyS3_xyyyyxyPvS4_",
+        "start": 330186,
+        "size": 950,
+        "instructions": 172058
+      },
+      {
+        "id": 1458,
+        "module": 2,
+        "name": "__kmp_task_alloc",
+        "start": 311074,
+        "size": 940,
+        "instructions": 167686
+      },
+      {
+        "id": 8223,
+        "module": 3,
+        "name": "_ZNSt6vectorIdN9strumpack6NoInitIdEEE17_M_default_appendEm",
+        "start": 3017168,
+        "size": 210,
+        "instructions": 158989
+      },
+      {
+        "id": 626,
+        "module": 1,
+        "name": "dtrsm_ounncopy",
+        "start": 622904,
+        "size": 2410,
+        "instructions": 155032
+      },
+      {
+        "id": 1517,
+        "module": 2,
+        "name": "_ZL17__kmp_task_finishILb0EEviP8kmp_taskP12kmp_taskdata",
+        "start": 331136,
+        "size": 562,
+        "instructions": 144571
+      },
+      {
+        "id": 631,
+        "module": 1,
+        "name": "dtrsm_oltucopy",
+        "start": 632156,
+        "size": 1658,
+        "instructions": 143374
+      },
+      {
+        "id": 1778,
+        "module": 2,
+        "name": "_ZL41__kmp_acquire_queuing_lock_timed_templateILb0EEiP16kmp_queuing_locki",
+        "start": 436784,
+        "size": 460,
+        "instructions": 138744
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 137616
+      },
+      {
+        "id": 181,
+        "module": 1,
+        "name": "dgemm_",
+        "start": 119088,
+        "size": 408,
+        "instructions": 128110
+      },
+      {
+        "id": 8222,
+        "module": 3,
+        "name": "_ZN9strumpack10VectorPoolIdE3getEm",
+        "start": 3016700,
+        "size": 468,
+        "instructions": 124857
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 123373
+      },
+      {
+        "id": 413,
+        "module": 1,
+        "name": "dtrsm_RNUN",
+        "start": 241192,
+        "size": 944,
+        "instructions": 121863
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 121110
+      },
+      {
+        "id": 1521,
+        "module": 2,
+        "name": "_ZL14__kmp_taskloopP5identiP8kmp_taskiPyS3_xiiyiPv",
+        "start": 332882,
+        "size": 892,
+        "instructions": 110278
+      },
+      {
+        "id": 578,
+        "module": 1,
+        "name": "dscal_k",
+        "start": 493304,
+        "size": 432,
+        "instructions": 108354
+      },
+      {
+        "id": 1043,
+        "module": 2,
+        "name": "__kmpc_end_critical",
+        "start": 166964,
+        "size": 360,
+        "instructions": 100804
+      }
+    ],
+    "blas_functions": [
+      {
+        "id": 598,
+        "module": 1,
+        "name": "dtrsm_kernel_LT",
+        "start": 549736,
+        "size": 1626,
+        "instructions": 3559647
+      },
+      {
+        "id": 589,
+        "module": 1,
+        "name": "dgemm_kernel",
+        "start": 499866,
+        "size": 3318,
+        "instructions": 1844191
+      },
+      {
+        "id": 591,
+        "module": 1,
+        "name": "dgemm_oncopy",
+        "start": 520546,
+        "size": 7408,
+        "instructions": 1483677
+      },
+      {
+        "id": 599,
+        "module": 1,
+        "name": "dtrsm_kernel_RN",
+        "start": 551362,
+        "size": 1258,
+        "instructions": 868308
+      },
+      {
+        "id": 590,
+        "module": 1,
+        "name": "NM_TAIL",
+        "start": 503184,
+        "size": 17362,
+        "instructions": 652152
+      },
+      {
+        "id": 592,
+        "module": 1,
+        "name": "dgemm_otcopy",
+        "start": 527954,
+        "size": 214,
+        "instructions": 346010
+      },
+      {
+        "id": 184,
+        "module": 1,
+        "name": "dtrsm_",
+        "start": 120422,
+        "size": 510,
+        "instructions": 288159
+      },
+      {
+        "id": 384,
+        "module": 1,
+        "name": "dgemm_nn",
+        "start": 216622,
+        "size": 700,
+        "instructions": 249202
+      },
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 223582
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 215092
+      },
+      {
+        "id": 575,
+        "module": 1,
+        "name": "ddot_k",
+        "start": 491552,
+        "size": 526,
+        "instructions": 205590
+      },
+      {
+        "id": 406,
+        "module": 1,
+        "name": "dtrsm_LNLU",
+        "start": 236248,
+        "size": 622,
+        "instructions": 200700
+      },
+      {
+        "id": 568,
+        "module": 1,
+        "name": "idamax_k",
+        "start": 488374,
+        "size": 360,
+        "instructions": 173913
+      },
+      {
+        "id": 626,
+        "module": 1,
+        "name": "dtrsm_ounncopy",
+        "start": 622904,
+        "size": 2410,
+        "instructions": 155032
+      },
+      {
+        "id": 631,
+        "module": 1,
+        "name": "dtrsm_oltucopy",
+        "start": 632156,
+        "size": 1658,
+        "instructions": 143374
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 137616
+      },
+      {
+        "id": 181,
+        "module": 1,
+        "name": "dgemm_",
+        "start": 119088,
+        "size": 408,
+        "instructions": 128110
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 123373
+      },
+      {
+        "id": 413,
+        "module": 1,
+        "name": "dtrsm_RNUN",
+        "start": 241192,
+        "size": 944,
+        "instructions": 121863
+      },
+      {
+        "id": 578,
+        "module": 1,
+        "name": "dscal_k",
+        "start": 493304,
+        "size": 432,
+        "instructions": 108354
+      },
+      {
+        "id": 476,
+        "module": 1,
+        "name": "get_L2_size",
+        "start": 266942,
+        "size": 286,
+        "instructions": 238
+      },
+      {
+        "id": 442,
+        "module": 1,
+        "name": "alloc_mmap",
+        "start": 265004,
+        "size": 174,
+        "instructions": 100
+      },
+      {
+        "id": 477,
+        "module": 1,
+        "name": "blas_set_parameter",
+        "start": 267228,
+        "size": 86,
+        "instructions": 54
+      }
+    ],
+    "omp_functions": [
+      {
+        "id": 1726,
+        "module": 2,
+        "name": "__kmp_wait_4",
+        "start": 414842,
+        "size": 192,
+        "instructions": 2682071
+      },
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 1674806
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 1210688
+      },
+      {
+        "id": 1721,
+        "module": 2,
+        "name": "__kmp_eq_4",
+        "start": 414800,
+        "size": 8,
+        "instructions": 535440
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 294905
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 288518
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 207024
+      },
+      {
+        "id": 740,
+        "module": 2,
+        "name": "_ZL4bgetP8kmp_infol",
+        "start": 105970,
+        "size": 958,
+        "instructions": 192322
+      },
+      {
+        "id": 1042,
+        "module": 2,
+        "name": "__kmpc_critical_with_hint",
+        "start": 165848,
+        "size": 1116,
+        "instructions": 187780
+      },
+      {
+        "id": 1516,
+        "module": 2,
+        "name": "_Z21__kmp_taskloop_linearP5identiP8kmp_taskPyS3_xyyyyxyPvS4_",
+        "start": 330186,
+        "size": 950,
+        "instructions": 172058
+      },
+      {
+        "id": 1458,
+        "module": 2,
+        "name": "__kmp_task_alloc",
+        "start": 311074,
+        "size": 940,
+        "instructions": 167686
+      },
+      {
+        "id": 1517,
+        "module": 2,
+        "name": "_ZL17__kmp_task_finishILb0EEviP8kmp_taskP12kmp_taskdata",
+        "start": 331136,
+        "size": 562,
+        "instructions": 144571
+      },
+      {
+        "id": 1778,
+        "module": 2,
+        "name": "_ZL41__kmp_acquire_queuing_lock_timed_templateILb0EEiP16kmp_queuing_locki",
+        "start": 436784,
+        "size": 460,
+        "instructions": 138744
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 121110
+      },
+      {
+        "id": 1521,
+        "module": 2,
+        "name": "_ZL14__kmp_taskloopP5identiP8kmp_taskiPyS3_xiiyiPv",
+        "start": 332882,
+        "size": 892,
+        "instructions": 110278
+      },
+      {
+        "id": 1043,
+        "module": 2,
+        "name": "__kmpc_end_critical",
+        "start": 166964,
+        "size": 360,
+        "instructions": 100804
+      },
+      {
+        "id": 1531,
+        "module": 2,
+        "name": "_ZL29__kmp_free_task_and_ancestorsiP12kmp_taskdataP8kmp_info",
+        "start": 335886,
+        "size": 246,
+        "instructions": 87453
+      },
+      {
+        "id": 744,
+        "module": 2,
+        "name": "_ZL4brelP8kmp_infoPv",
+        "start": 107362,
+        "size": 488,
+        "instructions": 84324
+      },
+      {
+        "id": 1530,
+        "module": 2,
+        "name": "_ZL18__kmp_release_depsiP12kmp_taskdata",
+        "start": 335248,
+        "size": 638,
+        "instructions": 76755
+      },
+      {
+        "id": 1490,
+        "module": 2,
+        "name": "__kmpc_end_taskgroup",
+        "start": 320148,
+        "size": 636,
+        "instructions": 74132
+      },
+      {
+        "id": 1467,
+        "module": 2,
+        "name": "_ZL17__kmp_invoke_taskiP8kmp_taskP12kmp_taskdata",
+        "start": 314270,
+        "size": 730,
+        "instructions": 73289
+      },
+      {
+        "id": 1255,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE10done_checkEv",
+        "start": 225876,
+        "size": 20,
+        "instructions": 71703
+      },
+      {
+        "id": 1194,
+        "module": 2,
+        "name": "__kmp_get_random",
+        "start": 210306,
+        "size": 26,
+        "instructions": 63728
+      },
+      {
+        "id": 775,
+        "module": 2,
+        "name": "___kmp_fast_free",
+        "start": 114826,
+        "size": 376,
+        "instructions": 57138
+      },
+      {
+        "id": 774,
+        "module": 2,
+        "name": "___kmp_fast_allocate",
+        "start": 114626,
+        "size": 200,
+        "instructions": 51792
+      }
+    ]
+  },
+  "3": {
+    "total_instructions": 10894158,
+    "modules": {
+      "0": 1245568,
+      "1": 1242505,
+      "2": 5445179,
+      "3": 2960906
+    },
+    "top_functions": [
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 3469216
+      },
+      {
+        "id": 0,
+        "module": 0,
+        "name": "other-user-code",
+        "instructions": 1245568
+      },
+      {
+        "id": 7508,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE13upd_to_parentEPKS1_Rm",
+        "start": 2833374,
+        "size": 312,
+        "instructions": 658004
+      },
+      {
+        "id": 7511,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE11max_dim_updEv",
+        "start": 2833792,
+        "size": 80,
+        "instructions": 633250
+      },
+      {
+        "id": 1494,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_32ILb0ELb0EEiP8kmp_infoiP11kmp_flag_32IXT_EXT0_EEiPii",
+        "start": 322094,
+        "size": 792,
+        "instructions": 624027
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 482544
+      },
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 283476
+      },
+      {
+        "id": 149,
+        "module": 1,
+        "name": "dgemv_",
+        "start": 103444,
+        "size": 596,
+        "instructions": 245058
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 205412
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 203302
+      },
+      {
+        "id": 7516,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_",
+        "start": 2834976,
+        "size": 252,
+        "instructions": 202517
+      },
+      {
+        "id": 151,
+        "module": 1,
+        "name": "dtrsv_",
+        "start": 104470,
+        "size": 416,
+        "instructions": 192270
+      },
+      {
+        "id": 324,
+        "module": 1,
+        "name": "dtrsv_NUN",
+        "start": 165808,
+        "size": 380,
+        "instructions": 182650
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 182165
+      },
+      {
+        "id": 3,
+        "module": 3,
+        "name": "STRUMPACK:unattributed",
+        "instructions": 181430
+      },
+      {
+        "id": 7518,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_",
+        "start": 2835826,
+        "size": 240,
+        "instructions": 177215
+      },
+      {
+        "id": 325,
+        "module": 1,
+        "name": "dtrsv_NLU",
+        "start": 166188,
+        "size": 402,
+        "instructions": 168876
+      },
+      {
+        "id": 7512,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE6levelsEv",
+        "start": 2833872,
+        "size": 64,
+        "instructions": 94058
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 85192
+      },
+      {
+        "id": 7515,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE16fwd_solve_phase1ERNS_11DenseMatrixIdEES4_PS3_ii",
+        "start": 2834274,
+        "size": 702,
+        "instructions": 85081
+      },
+      {
+        "id": 7517,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE16bwd_solve_phase2ERNS_11DenseMatrixIdEES4_PS3_ii",
+        "start": 2835228,
+        "size": 598,
+        "instructions": 84556
+      },
+      {
+        "id": 7951,
+        "module": 3,
+        "name": "_ZNK9strumpack10FrontDenseIdiE16fwd_solve_phase2ERNS_11DenseMatrixIdEES4_ii",
+        "start": 2939510,
+        "size": 382,
+        "instructions": 81822
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 81532
+      },
+      {
+        "id": 6950,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE26forward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii",
+        "start": 2782038,
+        "size": 332,
+        "instructions": 74057
+      },
+      {
+        "id": 7952,
+        "module": 3,
+        "name": "_ZNK9strumpack10FrontDenseIdiE16bwd_solve_phase1ERNS_11DenseMatrixIdEES4_ii",
+        "start": 2939892,
+        "size": 338,
+        "instructions": 73927
+      },
+      {
+        "id": 6951,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE27backward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii",
+        "start": 2782370,
+        "size": 338,
+        "instructions": 72249
+      },
+      {
+        "id": 10807,
+        "module": 3,
+        "name": "_ZN9strumpack4gemvIdEEvNS_5TransET_RKNS_11DenseMatrixIS2_EES6_S2_RS4_i",
+        "start": 3724150,
+        "size": 156,
+        "instructions": 64670
+      },
+      {
+        "id": 10478,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdEC1Ev",
+        "start": 3672720,
+        "size": 30,
+        "instructions": 55640
+      },
+      {
+        "id": 9943,
+        "module": 3,
+        "name": "_ZN9strumpack4blas4gemvEciidPKdiS2_idPdi",
+        "start": 3539944,
+        "size": 76,
+        "instructions": 55616
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 53663
+      },
+      {
+        "id": 10803,
+        "module": 3,
+        "name": "_ZN9strumpack4trsvIdEEvNS_4UpLoENS_5TransENS_4DiagERKNS_11DenseMatrixIT_EERS6_i",
+        "start": 3723586,
+        "size": 136,
+        "instructions": 50824
+      },
+      {
+        "id": 10482,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdED1Ev",
+        "start": 3673204,
+        "size": 28,
+        "instructions": 46429
+      },
+      {
+        "id": 3719,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_bERKNS_11DenseMatrixIdEERS3_.omp_outlined",
+        "start": 2063870,
+        "size": 240,
+        "instructions": 45213
+      },
+      {
+        "id": 1472,
+        "module": 2,
+        "name": "__kmpc_omp_taskwait",
+        "start": 315942,
+        "size": 334,
+        "instructions": 44980
+      },
+      {
+        "id": 1194,
+        "module": 2,
+        "name": "__kmp_get_random",
+        "start": 210306,
+        "size": 26,
+        "instructions": 43880
+      },
+      {
+        "id": 10019,
+        "module": 3,
+        "name": "_ZN9strumpack4blas4trsvEccciPKdiPdi",
+        "start": 3543908,
+        "size": 56,
+        "instructions": 33060
+      },
+      {
+        "id": 3720,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_xERNS_11DenseMatrixIdEES4_.omp_outlined",
+        "start": 2064110,
+        "size": 216,
+        "instructions": 32913
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 31320
+      },
+      {
+        "id": 10502,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE4zeroEv",
+        "start": 3675986,
+        "size": 78,
+        "instructions": 29595
+      },
+      {
+        "id": 10506,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE4copyERKS1_mm",
+        "start": 3676566,
+        "size": 78,
+        "instructions": 24602
+      },
+      {
+        "id": 3248,
+        "module": 3,
+        "name": "_ZN9strumpack18DenseMatrixWrapperIdEaSERKNS_11DenseMatrixIdEE",
+        "start": 1924466,
+        "size": 68,
+        "instructions": 24597
+      },
+      {
+        "id": 4041,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_bERKNS_11DenseMatrixIdEERS3_",
+        "start": 2116294,
+        "size": 318,
+        "instructions": 16470
+      },
+      {
+        "id": 9995,
+        "module": 3,
+        "name": "_ZN9strumpack4blas5laswpEiPdiiiPKii",
+        "start": 3542512,
+        "size": 40,
+        "instructions": 14790
+      },
+      {
+        "id": 10510,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE5laswpERKSt6vectorIiSaIiEEb",
+        "start": 3676922,
+        "size": 46,
+        "instructions": 13920
+      },
+      {
+        "id": 2,
+        "module": 2,
+        "name": "libomp:unattributed",
+        "instructions": 13143
+      }
+    ],
+    "blas_functions": [
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 283476
+      },
+      {
+        "id": 149,
+        "module": 1,
+        "name": "dgemv_",
+        "start": 103444,
+        "size": 596,
+        "instructions": 245058
+      },
+      {
+        "id": 151,
+        "module": 1,
+        "name": "dtrsv_",
+        "start": 104470,
+        "size": 416,
+        "instructions": 192270
+      },
+      {
+        "id": 324,
+        "module": 1,
+        "name": "dtrsv_NUN",
+        "start": 165808,
+        "size": 380,
+        "instructions": 182650
+      },
+      {
+        "id": 325,
+        "module": 1,
+        "name": "dtrsv_NLU",
+        "start": 166188,
+        "size": 402,
+        "instructions": 168876
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 85192
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 53663
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 31320
+      }
+    ],
+    "omp_functions": [
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 3469216
+      },
+      {
+        "id": 1494,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_32ILb0ELb0EEiP8kmp_infoiP11kmp_flag_32IXT_EXT0_EEiPii",
+        "start": 322094,
+        "size": 792,
+        "instructions": 624027
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 482544
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 205412
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 203302
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 182165
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 81532
+      },
+      {
+        "id": 1472,
+        "module": 2,
+        "name": "__kmpc_omp_taskwait",
+        "start": 315942,
+        "size": 334,
+        "instructions": 44980
+      },
+      {
+        "id": 1194,
+        "module": 2,
+        "name": "__kmp_get_random",
+        "start": 210306,
+        "size": 26,
+        "instructions": 43880
+      },
+      {
+        "id": 2,
+        "module": 2,
+        "name": "libomp:unattributed",
+        "instructions": 13143
+      },
+      {
+        "id": 1458,
+        "module": 2,
+        "name": "__kmp_task_alloc",
+        "start": 311074,
+        "size": 940,
+        "instructions": 11452
+      },
+      {
+        "id": 1255,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE10done_checkEv",
+        "start": 225876,
+        "size": 20,
+        "instructions": 10917
+      },
+      {
+        "id": 1467,
+        "module": 2,
+        "name": "_ZL17__kmp_invoke_taskiP8kmp_taskP12kmp_taskdata",
+        "start": 314270,
+        "size": 730,
+        "instructions": 10200
+      },
+      {
+        "id": 1466,
+        "module": 2,
+        "name": "_ZL15__kmp_push_taskiP8kmp_task",
+        "start": 313340,
+        "size": 930,
+        "instructions": 9624
+      },
+      {
+        "id": 1517,
+        "module": 2,
+        "name": "_ZL17__kmp_task_finishILb0EEviP8kmp_taskP12kmp_taskdata",
+        "start": 331136,
+        "size": 562,
+        "instructions": 7980
+      },
+      {
+        "id": 1468,
+        "module": 2,
+        "name": "__kmp_omp_task",
+        "start": 315000,
+        "size": 234,
+        "instructions": 4080
+      },
+      {
+        "id": 1469,
+        "module": 2,
+        "name": "__kmpc_omp_task",
+        "start": 315234,
+        "size": 398,
+        "instructions": 3840
+      },
+      {
+        "id": 1012,
+        "module": 2,
+        "name": "__kmpc_global_thread_num",
+        "start": 161462,
+        "size": 4,
+        "instructions": 3640
+      },
+      {
+        "id": 1531,
+        "module": 2,
+        "name": "_ZL29__kmp_free_task_and_ancestorsiP12kmp_taskdataP8kmp_info",
+        "start": 335886,
+        "size": 246,
+        "instructions": 2932
+      },
+      {
+        "id": 1526,
+        "module": 2,
+        "name": "_ZL21__kmp_task_is_allowediiPK12kmp_taskdataS1_",
+        "start": 334036,
+        "size": 152,
+        "instructions": 2748
+      },
+      {
+        "id": 1530,
+        "module": 2,
+        "name": "_ZL18__kmp_release_depsiP12kmp_taskdata",
+        "start": 335248,
+        "size": 638,
+        "instructions": 2580
+      },
+      {
+        "id": 1767,
+        "module": 2,
+        "name": "__kmp_acquire_ticket_lock",
+        "start": 436320,
+        "size": 48,
+        "instructions": 2250
+      },
+      {
+        "id": 1171,
+        "module": 2,
+        "name": "__kmp_fork_call",
+        "start": 198234,
+        "size": 5472,
+        "instructions": 1960
+      },
+      {
+        "id": 775,
+        "module": 2,
+        "name": "___kmp_fast_free",
+        "start": 114826,
+        "size": 376,
+        "instructions": 1956
+      },
+      {
+        "id": 740,
+        "module": 2,
+        "name": "_ZL4bgetP8kmp_infol",
+        "start": 105970,
+        "size": 958,
+        "instructions": 1812
+      }
+    ]
+  },
+  "4": {
+    "total_instructions": 617378007,
+    "modules": {
+      "0": 94717354,
+      "1": 123075735,
+      "2": 106477994,
+      "3": 293106924
+    },
+    "top_functions": [
+      {
+        "id": 0,
+        "module": 0,
+        "name": "other-user-code",
+        "instructions": 94717354
+      },
+      {
+        "id": 7508,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE13upd_to_parentEPKS1_Rm",
+        "start": 2833374,
+        "size": 312,
+        "instructions": 65142396
+      },
+      {
+        "id": 7511,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE11max_dim_updEv",
+        "start": 2833792,
+        "size": 80,
+        "instructions": 62691750
+      },
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 42791994
+      },
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 28064124
+      },
+      {
+        "id": 149,
+        "module": 1,
+        "name": "dgemv_",
+        "start": 103444,
+        "size": 596,
+        "instructions": 24260742
+      },
+      {
+        "id": 7516,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_",
+        "start": 2834976,
+        "size": 252,
+        "instructions": 20049183
+      },
+      {
+        "id": 151,
+        "module": 1,
+        "name": "dtrsv_",
+        "start": 104470,
+        "size": 416,
+        "instructions": 19034730
+      },
+      {
+        "id": 324,
+        "module": 1,
+        "name": "dtrsv_NUN",
+        "start": 165808,
+        "size": 380,
+        "instructions": 18082350
+      },
+      {
+        "id": 3,
+        "module": 3,
+        "name": "STRUMPACK:unattributed",
+        "instructions": 17939394
+      },
+      {
+        "id": 7518,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_",
+        "start": 2835826,
+        "size": 240,
+        "instructions": 17544285
+      },
+      {
+        "id": 325,
+        "module": 1,
+        "name": "dtrsv_NLU",
+        "start": 166188,
+        "size": 402,
+        "instructions": 16718724
+      },
+      {
+        "id": 1494,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_32ILb0ELb0EEiP8kmp_infoiP11kmp_flag_32IXT_EXT0_EEiPii",
+        "start": 322094,
+        "size": 792,
+        "instructions": 12385406
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 12198725
+      },
+      {
+        "id": 7512,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE6levelsEv",
+        "start": 2833872,
+        "size": 64,
+        "instructions": 9311742
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 8470136
+      },
+      {
+        "id": 7515,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE16fwd_solve_phase1ERNS_11DenseMatrixIdEES4_PS3_ii",
+        "start": 2834274,
+        "size": 702,
+        "instructions": 8423019
+      },
+      {
+        "id": 7517,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE16bwd_solve_phase2ERNS_11DenseMatrixIdEES4_PS3_ii",
+        "start": 2835228,
+        "size": 598,
+        "instructions": 8371044
+      },
+      {
+        "id": 7951,
+        "module": 3,
+        "name": "_ZNK9strumpack10FrontDenseIdiE16fwd_solve_phase2ERNS_11DenseMatrixIdEES4_ii",
+        "start": 2939510,
+        "size": 382,
+        "instructions": 8100378
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 8071668
+      },
+      {
+        "id": 6950,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE26forward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii",
+        "start": 2782038,
+        "size": 332,
+        "instructions": 7331643
+      },
+      {
+        "id": 7952,
+        "module": 3,
+        "name": "_ZNK9strumpack10FrontDenseIdiE16bwd_solve_phase1ERNS_11DenseMatrixIdEES4_ii",
+        "start": 2939892,
+        "size": 338,
+        "instructions": 7318773
+      },
+      {
+        "id": 6951,
+        "module": 3,
+        "name": "_ZNK9strumpack5FrontIdiE27backward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii",
+        "start": 2782370,
+        "size": 338,
+        "instructions": 7152651
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 6690134
+      },
+      {
+        "id": 10807,
+        "module": 3,
+        "name": "_ZN9strumpack4gemvIdEEvNS_5TransET_RKNS_11DenseMatrixIS2_EES6_S2_RS4_i",
+        "start": 3724150,
+        "size": 156,
+        "instructions": 6402330
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 6084071
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 5946516
+      },
+      {
+        "id": 10478,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdEC1Ev",
+        "start": 3672720,
+        "size": 30,
+        "instructions": 5508360
+      },
+      {
+        "id": 9943,
+        "module": 3,
+        "name": "_ZN9strumpack4blas4gemvEciidPKdiS2_idPdi",
+        "start": 3539944,
+        "size": 76,
+        "instructions": 5505984
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 5344249
+      },
+      {
+        "id": 10803,
+        "module": 3,
+        "name": "_ZN9strumpack4trsvIdEEvNS_4UpLoENS_5TransENS_4DiagERKNS_11DenseMatrixIT_EERS6_i",
+        "start": 3723586,
+        "size": 136,
+        "instructions": 5031576
+      },
+      {
+        "id": 10482,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdED1Ev",
+        "start": 3673204,
+        "size": 28,
+        "instructions": 4596471
+      },
+      {
+        "id": 3719,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_bERKNS_11DenseMatrixIdEERS3_.omp_outlined",
+        "start": 2063870,
+        "size": 240,
+        "instructions": 4476087
+      },
+      {
+        "id": 10019,
+        "module": 3,
+        "name": "_ZN9strumpack4blas4trsvEccciPKdiPdi",
+        "start": 3543908,
+        "size": 56,
+        "instructions": 3272940
+      },
+      {
+        "id": 3720,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_xERNS_11DenseMatrixIdEES4_.omp_outlined",
+        "start": 2064110,
+        "size": 216,
+        "instructions": 3258387
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 3100680
+      },
+      {
+        "id": 10502,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE4zeroEv",
+        "start": 3675986,
+        "size": 78,
+        "instructions": 2929905
+      },
+      {
+        "id": 10506,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE4copyERKS1_mm",
+        "start": 3676566,
+        "size": 78,
+        "instructions": 2435598
+      },
+      {
+        "id": 3248,
+        "module": 3,
+        "name": "_ZN9strumpack18DenseMatrixWrapperIdEaSERKNS_11DenseMatrixIdEE",
+        "start": 1924466,
+        "size": 68,
+        "instructions": 2435103
+      },
+      {
+        "id": 4041,
+        "module": 3,
+        "name": "_ZN9strumpack12SparseSolverIdiE11transform_bERKNS_11DenseMatrixIdEERS3_",
+        "start": 2116294,
+        "size": 318,
+        "instructions": 1630530
+      },
+      {
+        "id": 9995,
+        "module": 3,
+        "name": "_ZN9strumpack4blas5laswpEiPdiiiPKii",
+        "start": 3542512,
+        "size": 40,
+        "instructions": 1464210
+      },
+      {
+        "id": 10510,
+        "module": 3,
+        "name": "_ZN9strumpack11DenseMatrixIdE5laswpERKSt6vectorIiSaIiEEb",
+        "start": 3676922,
+        "size": 46,
+        "instructions": 1378080
+      },
+      {
+        "id": 1194,
+        "module": 2,
+        "name": "__kmp_get_random",
+        "start": 210306,
+        "size": 26,
+        "instructions": 1311360
+      },
+      {
+        "id": 2,
+        "module": 2,
+        "name": "libomp:unattributed",
+        "instructions": 1195173
+      },
+      {
+        "id": 1458,
+        "module": 2,
+        "name": "__kmp_task_alloc",
+        "start": 311074,
+        "size": 940,
+        "instructions": 1133748
+      }
+    ],
+    "blas_functions": [
+      {
+        "id": 583,
+        "module": 1,
+        "name": "dgemv_n",
+        "start": 496272,
+        "size": 374,
+        "instructions": 28064124
+      },
+      {
+        "id": 149,
+        "module": 1,
+        "name": "dgemv_",
+        "start": 103444,
+        "size": 596,
+        "instructions": 24260742
+      },
+      {
+        "id": 151,
+        "module": 1,
+        "name": "dtrsv_",
+        "start": 104470,
+        "size": 416,
+        "instructions": 19034730
+      },
+      {
+        "id": 324,
+        "module": 1,
+        "name": "dtrsv_NUN",
+        "start": 165808,
+        "size": 380,
+        "instructions": 18082350
+      },
+      {
+        "id": 325,
+        "module": 1,
+        "name": "dtrsv_NLU",
+        "start": 166188,
+        "size": 402,
+        "instructions": 16718724
+      },
+      {
+        "id": 441,
+        "module": 1,
+        "name": "blas_memory_alloc",
+        "start": 263944,
+        "size": 1060,
+        "instructions": 8470136
+      },
+      {
+        "id": 444,
+        "module": 1,
+        "name": "blas_memory_free",
+        "start": 265288,
+        "size": 184,
+        "instructions": 5344249
+      },
+      {
+        "id": 1,
+        "module": 1,
+        "name": "OpenBLAS:unattributed",
+        "instructions": 3100680
+      }
+    ],
+    "omp_functions": [
+      {
+        "id": 1577,
+        "module": 2,
+        "name": "_ZN11kmp_flag_64ILb0ELb1EE4waitEP8kmp_infoi",
+        "start": 355636,
+        "size": 1384,
+        "instructions": 42791994
+      },
+      {
+        "id": 1494,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_32ILb0ELb0EEiP8kmp_infoiP11kmp_flag_32IXT_EXT0_EEiPii",
+        "start": 322094,
+        "size": 792,
+        "instructions": 12385406
+      },
+      {
+        "id": 1495,
+        "module": 2,
+        "name": "_Z22__kmp_execute_tasks_64ILb0ELb1EEiP8kmp_infoiP11kmp_flag_64IXT_EXT0_EEiPii",
+        "start": 322886,
+        "size": 772,
+        "instructions": 12198725
+      },
+      {
+        "id": 1153,
+        "module": 2,
+        "name": "__kmp_get_global_thread_id_reg",
+        "start": 188052,
+        "size": 150,
+        "instructions": 8071668
+      },
+      {
+        "id": 1533,
+        "module": 2,
+        "name": "_ZL20__kmp_remove_my_taskP8kmp_infoiP13kmp_task_teami",
+        "start": 336560,
+        "size": 184,
+        "instructions": 6690134
+      },
+      {
+        "id": 1534,
+        "module": 2,
+        "name": "_ZL16__kmp_steal_taskiiP13kmp_task_teamPSt6atomicIiEPii",
+        "start": 336744,
+        "size": 362,
+        "instructions": 6084071
+      },
+      {
+        "id": 1257,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE13notdone_checkEv",
+        "start": 225906,
+        "size": 14,
+        "instructions": 5946516
+      },
+      {
+        "id": 1194,
+        "module": 2,
+        "name": "__kmp_get_random",
+        "start": 210306,
+        "size": 26,
+        "instructions": 1311360
+      },
+      {
+        "id": 2,
+        "module": 2,
+        "name": "libomp:unattributed",
+        "instructions": 1195173
+      },
+      {
+        "id": 1458,
+        "module": 2,
+        "name": "__kmp_task_alloc",
+        "start": 311074,
+        "size": 940,
+        "instructions": 1133748
+      },
+      {
+        "id": 1472,
+        "module": 2,
+        "name": "__kmpc_omp_taskwait",
+        "start": 315942,
+        "size": 334,
+        "instructions": 1017030
+      },
+      {
+        "id": 1467,
+        "module": 2,
+        "name": "_ZL17__kmp_invoke_taskiP8kmp_taskP12kmp_taskdata",
+        "start": 314270,
+        "size": 730,
+        "instructions": 1009800
+      },
+      {
+        "id": 1466,
+        "module": 2,
+        "name": "_ZL15__kmp_push_taskiP8kmp_task",
+        "start": 313340,
+        "size": 930,
+        "instructions": 951984
+      },
+      {
+        "id": 1517,
+        "module": 2,
+        "name": "_ZL17__kmp_task_finishILb0EEviP8kmp_taskP12kmp_taskdata",
+        "start": 331136,
+        "size": 562,
+        "instructions": 790020
+      },
+      {
+        "id": 1255,
+        "module": 2,
+        "name": "_ZN15kmp_flag_nativeIyL9flag_type1ELb1EE10done_checkEv",
+        "start": 225876,
+        "size": 20,
+        "instructions": 756810
+      },
+      {
+        "id": 1468,
+        "module": 2,
+        "name": "__kmp_omp_task",
+        "start": 315000,
+        "size": 234,
+        "instructions": 403920
+      },
+      {
+        "id": 1469,
+        "module": 2,
+        "name": "__kmpc_omp_task",
+        "start": 315234,
+        "size": 398,
+        "instructions": 380160
+      },
+      {
+        "id": 1012,
+        "module": 2,
+        "name": "__kmpc_global_thread_num",
+        "start": 161462,
+        "size": 4,
+        "instructions": 360360
+      },
+      {
+        "id": 1531,
+        "module": 2,
+        "name": "_ZL29__kmp_free_task_and_ancestorsiP12kmp_taskdataP8kmp_info",
+        "start": 335886,
+        "size": 246,
+        "instructions": 290160
+      },
+      {
+        "id": 1526,
+        "module": 2,
+        "name": "_ZL21__kmp_task_is_allowediiPK12kmp_taskdataS1_",
+        "start": 334036,
+        "size": 152,
+        "instructions": 271905
+      },
+      {
+        "id": 1530,
+        "module": 2,
+        "name": "_ZL18__kmp_release_depsiP12kmp_taskdata",
+        "start": 335248,
+        "size": 638,
+        "instructions": 255420
+      },
+      {
+        "id": 1767,
+        "module": 2,
+        "name": "__kmp_acquire_ticket_lock",
+        "start": 436320,
+        "size": 48,
+        "instructions": 224024
+      },
+      {
+        "id": 1171,
+        "module": 2,
+        "name": "__kmp_fork_call",
+        "start": 198234,
+        "size": 5472,
+        "instructions": 194040
+      },
+      {
+        "id": 775,
+        "module": 2,
+        "name": "___kmp_fast_free",
+        "start": 114826,
+        "size": 376,
+        "instructions": 193104
+      },
+      {
+        "id": 774,
+        "module": 2,
+        "name": "___kmp_fast_allocate",
+        "start": 114626,
+        "size": 200,
+        "instructions": 172597
+      }
+    ]
+  }
+}

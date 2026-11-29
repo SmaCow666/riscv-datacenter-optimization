@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "input_unchanged": true,
+  "old_current_files_preserved": 8,
+  "imported_files_verified": 204,
+  "repository": "https://github.com/SmaCow666/riscv-datacenter-optimization",
+  "reports": [
+    {
+      "id": "design",
+      "pages": 25,
+      "source": "tex/main/design/RISC-V基础软件跨层优化项目-设计报告.tex",
+      "pdf_sha256": "4e03408ed285a386d7157be65b6d876024d5b343b48eb7eff0276f98082c2643"
+    },
+    {
+      "id": "testing",
+      "pages": 33,
+      "source": "tex/main/testing/RISC-V基础软件跨层优化项目-测试报告.tex",
+      "pdf_sha256": "9548d020e71e9795fab251b0abee9eb68d045a08811381fac859c7fe2c0a5c8e"
+    },
+    {
+      "id": "correctness",
+      "pages": 15,
+      "source": "tex/main/correctness/RISC-V基础软件跨层优化项目-正确性报告.tex",
+      "pdf_sha256": "c77a4bee1765edb15fefc7a6f63e7fc81d8ae3b72c2fa1998af81d5bc485b827"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "test": "H14",
+      "runtime": "baseline",
+      "target": "FAIL",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-baseline/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-baseline/exec"
+      ]
+    },
+    {
+      "test": "H14",
+      "runtime": "Release",
+      "target": "PASS",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "654dbf0223436d2af159925771cbc1d8158115c9def69baacc7f29f5252a2e18",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-Release/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-Release/exec"
+      ]
+    },
+    {
+      "test": "H14",
+      "runtime": "Debug",
+      "target": "PASS",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "a6a1141b996bddc078ae8a6d524d607d1c8ef9bebde0fe53a6441aa59ff8ca60",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-Debug/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H14-Debug/exec"
+      ]
+    },
+    {
+      "test": "H15",
+      "runtime": "baseline",
+      "target": "FAIL",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-baseline/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-baseline/exec"
+      ]
+    },
+    {
+      "test": "H15",
+      "runtime": "Release",
+      "target": "PASS",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "d5b4db9ccfcd74540c139c884c918b62e028a58c38b3432ca02add3bee2db37c",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-Release/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-Release/exec"
+      ]
+    },
+    {
+      "test": "H15",
+      "runtime": "Debug",
+      "target": "PASS",
+      "unrelated_test": "PASS",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "e66c89649fe24eb9c0609158560f7788f9a72ebac58a84b80467de31c8b2a7ee",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-Debug/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/lit-native-r1/H15-Debug/exec"
+      ]
+    }
+  ]
+}

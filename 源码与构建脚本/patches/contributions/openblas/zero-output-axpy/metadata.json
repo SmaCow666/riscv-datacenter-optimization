@@ -1,0 +1,35 @@
+{
+  "id": "openblas-Z-zero-output-stride",
+  "status": "READY_FOR_MAINTAINER_REVIEW",
+  "base_commit": "40fa0ead64f270c527991bb0080d9a4adbc71b4a",
+  "source_subset_apply_and_reverse": "PASS",
+  "full_current_runtime_build": false,
+  "posted_to_upstream": false,
+  "patch_provenance": [
+    {
+      "source": "output/upstream-z-current-file-r1/zero-output-stride.patch",
+      "source_sha256": "4c0f22dbbbdfb918f0d95ad00084e509e0f3f08e2595eb696a8abfe39f9cc98e",
+      "path": "0001-zero-output-stride.patch",
+      "sha256": "4c0f22dbbbdfb918f0d95ad00084e509e0f3f08e2595eb696a8abfe39f9cc98e",
+      "change_from_source": "none"
+    },
+    {
+      "source": "contributions/upstream-review-v1/candidates/openblas-Z-zero-output-stride/0002-axpy-zero-output-stride-regression.patch",
+      "source_sha256": "361209bfc5b8e96cfb24e22c8e5ddb301297945265cd674b49cc5cb9815c91b7",
+      "path": "0002-axpy-zero-output-stride-regression.patch",
+      "sha256": "361209bfc5b8e96cfb24e22c8e5ddb301297945265cd674b49cc5cb9815c91b7",
+      "change_from_source": "none"
+    }
+  ],
+  "upstream_equivalence": "Gap present in pinned implementation; no equivalent fix identified in scoped history/topic review",
+  "source_review": "../../evidence/current-series-r3/",
+  "full_current_test_tree_verified": false,
+  "validation_summary": "Current m4 kernel retains seed-duplication bug introduced by ba17758; current-file Z integration passes public and official regressions.",
+  "remaining_checks": [
+    "Maintainer confirmation of zero-stride compatibility scope and preferred correction",
+    "Full current-develop build/CI; current-file integration already passed"
+  ],
+  "ready_for_maintainer_review": true,
+  "ready_to_merge": false,
+  "ready_to_submit_for_review": true
+}

@@ -1,0 +1,772 @@
+{
+  "status": "PASS",
+  "compiler": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "compile_configurations": 30,
+  "old_source_rejections": 3,
+  "source_sha256": {
+    "competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c": "a1b45d289790708f89a3233a82b802080132f44e7997399df6a01aaf582d26a5",
+    "competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c": "90a4a5080449be8812c1f4b267f376319f167b7c0ea5d36bc8a01f35ce1abe05",
+    "competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c": "609553a40125c4f32b3598ad3af673362cf7e7cdf7cf12cfc46152f864b71f0f"
+  },
+  "commands": [
+    {
+      "label": "extrema-test_min-all-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-all-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-all-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-all-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-SINGLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-SINGLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-SINGLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-SINGLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-DOUBLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-DOUBLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-DOUBLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-DOUBLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-COMPLEX-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-COMPLEX-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-COMPLEX-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-COMPLEX-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-COMPLEX16-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-COMPLEX16-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-COMPLEX16-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_min-COMPLEX16-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_min-before",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/tmp/openblas-gnu89-ai5excnj/test_min.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/before.o"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "extrema-test_amin-all-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-all-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-all-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-all-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-SINGLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-SINGLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-SINGLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-SINGLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-DOUBLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-DOUBLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-DOUBLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-DOUBLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-COMPLEX-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-COMPLEX-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-COMPLEX-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-COMPLEX-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-COMPLEX16-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-COMPLEX16-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-COMPLEX16-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema-test_amin-COMPLEX16-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-test_amin-before",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/tmp/openblas-gnu89-ai5excnj/test_amin.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/before.o"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "nrm2-test_dnrm2-all-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-all-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-all-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-all-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-SINGLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-SINGLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-SINGLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-SINGLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-DOUBLE-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-DOUBLE-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-DOUBLE-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_DOUBLE",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-DOUBLE-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-COMPLEX-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-COMPLEX-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-COMPLEX-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-COMPLEX-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-COMPLEX16-cblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-COMPLEX16-cblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-COMPLEX16-nocblas",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_COMPLEX16",
+        "-DNO_CBLAS",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/nrm2-test_dnrm2-COMPLEX16-nocblas.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "nrm2-test_dnrm2-before",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2/utest",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/nrm2",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-DBUILD_COMPLEX",
+        "-DBUILD_COMPLEX16",
+        "-c",
+        "/tmp/openblas-gnu89-ai5excnj/test_dnrm2.c",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/before.o"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "extrema-sd-link",
+      "argv": [
+        "gcc",
+        "-std=gnu89",
+        "-O0",
+        "-Werror=implicit-function-declaration",
+        "-Werror=declaration-after-statement",
+        "-include",
+        "/tmp/openblas-gnu89-ai5excnj/legacy_math.h",
+        "-Wno-error=declaration-after-statement",
+        "-DBUILD_SINGLE",
+        "-DBUILD_DOUBLE",
+        "-D_GNU_SOURCE",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/utest_main.c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_min.c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/submission/worktrees/extrema/utest/test_amin.c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source/libopenblas_haswell-r0.3.34.so",
+        "-Wl,-rpath,/home/uiniu/CodeData/riscv-ai-platform/competition/x86-evidence/build/openblas/source",
+        "-lm",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/extrema"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "extrema-sd-run",
+      "argv": [
+        "/tmp/openblas-gnu89-ai5excnj/extrema"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "boundary-and-nonfinite-link",
+      "argv": [
+        "gcc",
+        "-std=c99",
+        "/tmp/openblas-gnu89-ai5excnj/oracle.c",
+        "-lm",
+        "-o",
+        "/tmp/openblas-gnu89-ai5excnj/oracle"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "boundary-and-nonfinite-run",
+      "argv": [
+        "/tmp/openblas-gnu89-ai5excnj/oracle"
+      ],
+      "returncode": 0
+    }
+  ],
+  "scope": "GNU89 with C99 math macros hidden; local x86 S/D extrema runtime; not a manylinux1 Docker run."
+}

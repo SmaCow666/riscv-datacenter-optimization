@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "raw_console_replay_passed": true,
+  "same_qemu_executable_and_guest_inputs": true,
+  "paired_triplets": 12,
+  "formal_per_profile": 36,
+  "completed_workflows": 179,
+  "all_three_metrics_positive_in_each_epoch": true,
+  "evidence_sha256": {
+    "protocol.json": "5217136b008a72aea5cb12ca99fd3d65b5b693988db701dc54c3c2cc4a53616d",
+    "status.json": "b68dd69ce11cb856f401428f0a8908b587817dd09693e370adf4e0b985d5bc76",
+    "analysis.json": "a182228c1440a73bde06945eb6be7cce07c1646aa76ced0e955bf6d33fe35897",
+    "rounds.json": "61146d3c87323af7ca87d7610edb9bfecfd90e84bb5e689987d1fc79e9394339",
+    "preflight/console.log": "5439b61f4113763401d000d566dfba12d8cacfa8da754270f06438ef96d67bf2",
+    "preflight/boot-status.json": "5b9c4c702c2efe13f3944a7b564587634f6a7b82a710f53f23d59087a19e5904",
+    "preflight/qemu-command.txt": "f3c9fc4ba28501e301f085f9404f5721091656ab62d721326764b0bfaf58eb97",
+    "epoch-1/console.log": "5738ab03ae90360398efc45a14b71d6901cfc9691fe236520caa894087ba0849",
+    "epoch-1/boot-status.json": "5b9c4c702c2efe13f3944a7b564587634f6a7b82a710f53f23d59087a19e5904",
+    "epoch-1/qemu-command.txt": "a7a9f338cfa68bb52a9fdc24eb8a720bee0a52f385b6b9673b0de22158405aad",
+    "epoch-2/console.log": "38d4ab3899f990965fd8d66d136a0e6e3c50f4d46bf773a0b61be9aa56f175ac",
+    "epoch-2/boot-status.json": "5b9c4c702c2efe13f3944a7b564587634f6a7b82a710f53f23d59087a19e5904",
+    "epoch-2/qemu-command.txt": "822496130cb458dfdd8c2e2a87ec4a5d431d00342c9618fa21b902d1e5d1e18e"
+  }
+}

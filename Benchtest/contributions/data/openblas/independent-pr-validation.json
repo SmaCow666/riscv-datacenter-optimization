@@ -1,0 +1,84 @@
+{
+  "status": "NATIVE_VALIDATED_PR_PREPARED",
+  "recorded_on": "2026-11-05",
+  "upstream_commit": "02f585444a0fba2505cfda77cc6684de008ea477",
+  "publication": "PR_SUBMISSION_REPORTED_BY_USER_URLS_PENDING",
+  "hardware": true,
+  "vlen": 256,
+  "program_executions": 348,
+  "roles": {
+    "extrema": {
+      "material": "contributions/openblas-rvv-correctness-v1/extrema",
+      "patch_sha256": "d0969656ee0fc50e4bdc1234be565ca21e0a6d8ec7a99ad91eec7e96b975a134",
+      "native_program_executions": 120,
+      "native_metrics": {
+        "boundary_checks": 43200,
+        "exception_flag_comparisons": 40320,
+        "baseline_regression_failures_per_cell": {
+          "ZVL128B": 12,
+          "ZVL256B": 9
+        },
+        "nocblas_tests_per_cell": 22
+      }
+    },
+    "nrm2": {
+      "material": "contributions/openblas-rvv-correctness-v1/nrm2",
+      "patch_sha256": "9bc069511048c13559547204f5a147699b749b8eeab7dfed9c06e882f497f0dc",
+      "native_program_executions": 120,
+      "native_metrics": {
+        "patched_api_checks": 9936,
+        "negative_increment_checks": 3840,
+        "expected_baseline_child_faults": 16,
+        "nocblas_tests_per_cell": 9
+      }
+    }
+  },
+  "native_archive": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/results.tar",
+  "native_archive_sha256": "85fd2e8a8f1b149e454919240a2dd3c9770f02b7ed535534e6138c2ab1c75dff",
+  "native_audit": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/audit-r2/status.json",
+  "native_audit_sha256": "4dff7d529cfa8067f49d6df53d51691af557c7c07ff32ba19f69a82c6e94116d",
+  "cleanup_record": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/cleanup-status.json",
+  "remote_cleaned": true,
+  "first_audit_failure": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/audit/status.json",
+  "verifier_correction": "Accept exact OK or 成功 checksum statuses with complete ordered filename coverage; failed, missing, duplicate or altered evidence remains rejected.",
+  "checksum_controls": "competition/optimization/2026-11-05-pr-readiness/results/native-return-controls-r2/status.json",
+  "scope": "BLAS/CBLAS, S/D/C/Z, pthread maximum 2, LP64D/32-bit BLAS integers, NO_LAPACK=1; correctness only.",
+  "files": {
+    "README.md": "5969394d3633e67edd0c880a7deb40fccaf1f44d062f25c98c7ae363d2334e3d",
+    "SUBMISSION.md": "0801ec469bb1f269b318df7c1f8b7e0e7a6f1362ab394a6296466f11a13e45a2",
+    "extrema/PR-body.md": "c326562ffbe1b1ff9366df7b1a7a5a68ff08a5257027bf982eb072d61b6cd538",
+    "extrema/TESTING.md": "b2574a8f8a2b818acf653bb4d34e1eb3f42f9ca3b6527892f918ee244e8c0c57",
+    "extrema/attachments/repro.c": "1c92de6371699d3ea69785353f791397a7947bfa2813d822c05f7c7cc6108f3e",
+    "extrema/commit-message.txt": "58f1c6beb708e883f9828f94b178946c34ae97bdfd6d0dc96b2dde4ad60e1536",
+    "extrema/patches/0001-riscv-extrema-valid-seed.patch": "d0969656ee0fc50e4bdc1234be565ca21e0a6d8ec7a99ad91eec7e96b975a134",
+    "extrema/review-notes.md": "f9a2c514abba73648f62de707a1542af30c0437fc81cf9be9ed58f773736b010",
+    "extrema/series": "e20abc6236aba7297d0bf0424c86b4271b03180a4dec7e446bc8d78e2398d2db",
+    "extrema/title.txt": "74999894bf4188e1c583986382d9cd45c49e867bf37a785f4e0e2e370a654c74",
+    "extrema/validation-summary.json": "54f017411b26effe0ec6d1aa45fd1c2eba62b921966a31bc3c9b24d855ccaa73",
+    "extrema/workflow.md": "85a4819bee05204ec08ce42efd032b581518b27dcc291a317fdbab6ff3976416",
+    "nrm2/PR-body.md": "4bbe80475109f3bab6994faa2fba9efeca7e5223d727dfa190862277309aa3ff",
+    "nrm2/TESTING.md": "7c011140caba08711f58e711715697606e5cd54ae954ef38134271b347cf8e22",
+    "nrm2/attachments/repro.c": "68468aa76f9ceef8e86af12649ca9dd8d6b1010064ca16ace1fd3747d4f49787",
+    "nrm2/commit-message.txt": "88f0460f4f520e39085604885482c4e4a32adc5af530ae8480067318c17cc13f",
+    "nrm2/patches/0001-riscv-complex-nrm2-signed-stride.patch": "9bc069511048c13559547204f5a147699b749b8eeab7dfed9c06e882f497f0dc",
+    "nrm2/review-notes.md": "e35953011da544f7b08644b19f787091a04459a355fb3574bccea5605223ce23",
+    "nrm2/series": "109e50cab84a42697664c1a7892533c652f78c90df633f4028770ffb4da8d2d3",
+    "nrm2/title.txt": "5b183e7fd506c54cfce4c18a969d757da334e4cecce2bffaf3d3d39703121a59",
+    "nrm2/validation-summary.json": "bf7dbeae0aff22e2d922221480a85bd807a0bff774062e29aa94ac2c2662a04f",
+    "nrm2/workflow.md": "059d36be09f8ec2415c962d6f15614a4d7e62a2a27b500db7eacc46368da63df",
+    "prepare-prs.sh": "41b044cfff71dd153df9fc3e1d5175f6ebd1657eb4739817c5fdbe5df5573b97",
+    "push-for-pr.sh": "1be9525b18be8cb0fe115390cc0b9f2eb8f7dcc6cfa0d64b0a5042a74916c9d6",
+    "remove-contributors.sh": "7ff8bf758ced915879ad32e636890f62744c21739f5a9c92742c10bdff4cbd76",
+    "submission-status.json": "5f579fa3e416f4e5e2ece836ca57f63db985c09b3c5614009433c8f33378b0c4",
+    "submission-tools.json": "dff9d4742b950fd6026fec7642fc38d37bc043e072bac6b3f224801d07c4adee",
+    "push-ci-fixes.sh": "75dab44e3313ceed8a875d924e9db7461eaff6a43d1311a33d7b12325411fdca"
+  },
+  "legacy_ci_followup": {
+    "status": "LOCAL_FIXED_VALIDATED_PENDING_USER_COMMIT_PUSH",
+    "topic": "competition/optimization/2026-11-05-legacy-ci/README.md",
+    "validation": "competition/optimization/2026-11-05-legacy-ci/results/gnu89-r2/status.json",
+    "publish_script": "contributions/openblas-rvv-correctness-v1/push-ci-fixes.sh",
+    "original_native_patch_unchanged": true,
+    "manylinux1_ci_rerun": "PENDING_PUSH"
+  }
+}

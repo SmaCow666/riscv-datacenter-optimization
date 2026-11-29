@@ -1,0 +1,103 @@
+--- a/driver/level2/trsv_L.c
++++ b/driver/level2/trsv_L.c
+@@ -39,6 +39,7 @@
+ #include <stdio.h>
+ #include <ctype.h>
+ #include "common.h"
++#include "trsv_small3_scalar.h"
+ #include "trsv_rvv_update.h"
+ 
+ const static FLOAT dm1 = -1.;
+@@ -57,6 +58,14 @@
+     gemvbuffer = (FLOAT *)(((BLASLONG)buffer + m * sizeof(FLOAT) + 4095) & ~4095);
+     COPY_K(m, b, incb, buffer, 1);
+   }
++
++#ifdef TRSV_SMALL_RVV
++  if (m == 3) {
++    trsv_small_lower(m, a, lda, B);
++    if (incb != 1) COPY_K(m, buffer, 1, b, incb);
++    return 0;
++  }
++#endif
+ 
+   for (is = 0; is < m; is += GEMV_UNROLL){
+ 
+--- a/driver/level2/trsv_U.c
++++ b/driver/level2/trsv_U.c
+@@ -39,6 +39,7 @@
+ #include <stdio.h>
+ #include <ctype.h>
+ #include "common.h"
++#include "trsv_small3_scalar.h"
+ #include "trsv_rvv_update.h"
+ 
+ const static FLOAT dm1 = -1.;
+@@ -54,6 +55,14 @@
+     gemvbuffer = (FLOAT *)(((BLASLONG)buffer + m * sizeof(FLOAT) + 4095) & ~4095);
+     COPY_K(m, b, incb, buffer, 1);
+   }
++
++#ifdef TRSV_SMALL_RVV
++  if (m == 3) {
++    trsv_small_upper(m, a, lda, B);
++    if (incb != 1) COPY_K(m, buffer, 1, b, incb);
++    return 0;
++  }
++#endif
+ 
+   for (is = m; is > 0; is -= DTB_ENTRIES){
+ 
+--- /dev/null
++++ b/driver/level2/trsv_small3_scalar.h
+@@ -0,0 +1,50 @@
++/* One bounded follow-up: three scalar FMA steps on the measured RV64 target.
++ * Preserve the parent solve/update order and its alpha-zero skip. */
++#if defined(RISCV64_ZVL256B) && defined(__riscv_vector) && !defined(TRANSA) && !defined(COMPLEX)
++#ifdef DOUBLE
++#define SMALL3_FMA __builtin_fma
++#else
++#define SMALL3_FMA __builtin_fmaf
++#endif
++static __inline__ __attribute__((__always_inline__)) void
++trsv_small_lower(BLASLONG n, const FLOAT *a, BLASLONG lda, FLOAT *b) {
++  (void)n;
++  FLOAT x0=b[0], x1=b[1], x2=b[2];
++#ifndef UNIT
++  x0/=a[0];
++#endif
++  if (x0!=0) {
++    x1=SMALL3_FMA(-x0,a[1],x1);
++    x2=SMALL3_FMA(-x0,a[2],x2);
++  }
++#ifndef UNIT
++  x1/=a[1+lda];
++#endif
++  if (x1!=0) x2=SMALL3_FMA(-x1,a[2+lda],x2);
++#ifndef UNIT
++  x2/=a[2+2*lda];
++#endif
++  b[0]=x0; b[1]=x1; b[2]=x2;
++}
++static __inline__ __attribute__((__always_inline__)) void
++trsv_small_upper(BLASLONG n, const FLOAT *a, BLASLONG lda, FLOAT *b) {
++  (void)n;
++  FLOAT x0=b[0], x1=b[1], x2=b[2];
++#ifndef UNIT
++  x2/=a[2+2*lda];
++#endif
++  if (x2!=0) {
++    x0=SMALL3_FMA(-x2,a[2*lda],x0);
++    x1=SMALL3_FMA(-x2,a[1+2*lda],x1);
++  }
++#ifndef UNIT
++  x1/=a[1+lda];
++#endif
++  if (x1!=0) x0=SMALL3_FMA(-x1,a[lda],x0);
++#ifndef UNIT
++  x0/=a[0];
++#endif
++  b[0]=x0; b[1]=x1; b[2]=x2;
++}
++#define TRSV_SMALL_RVV 1
++#endif

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "native",
+    "archive": "native-result.tar.gz",
+    "archive_sha256": "d3267504e24bfc18175802f84cb73c6e62477a46fac0c43dab302f42bfddaf93",
+    "manifest_sha256": "7a9605d977fd0c2ab700558ebc61ba23b084db4d897eabb14837819da850361a",
+    "original_zip": "submission/releases/2026-11-28-r2/jupiter-result.zip"
+  },
+  {
+    "id": "qemu-r7",
+    "archive": "qemu-result.tar.gz",
+    "archive_sha256": "f72734d93710320d1169ee9cec0217e68e11da97f26525a9b8a14ea3bf1bf163",
+    "manifest_sha256": "4d61acd07e79c01fc5b86abe2f89287ee8743e5f8c6df39235e9dc5eda9def9f",
+    "original_zip": "submission/releases/2026-11-28-r7/jupiter-qemu-r7-result.zip"
+  },
+  {
+    "id": "qemu-wide-short",
+    "archive": "qemu-result.tar.gz",
+    "archive_sha256": "26276fc91e5d4be9fdbff83df77a48fcf8d7c380b9dd0350da593a07ed0ddabd",
+    "manifest_sha256": "685617d148d9b781887be9276184f73f0e12b544220af4aa02b770160673f68c",
+    "original_zip": "submission/releases/2026-11-29-r1/jupiter-qemu-wide-short-result.zip"
+  }
+]

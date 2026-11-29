@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "native_execution": false,
+  "kernel": [
+    {
+      "vlenb": 32,
+      "accepted": 3930,
+      "declined": 180,
+      "extreme_cases": 200,
+      "invalid_controls": 9,
+      "rounding_modes": 5,
+      "failures": 0
+    },
+    {
+      "vlenb": 64,
+      "accepted": 3930,
+      "declined": 180,
+      "extreme_cases": 200,
+      "invalid_controls": 9,
+      "rounding_modes": 5,
+      "failures": 0
+    }
+  ],
+  "cases": 8238,
+  "workflows": 2,
+  "field_values": 8192,
+  "exact_field_decimal_match": true,
+  "attempts": 86900,
+  "hits": 86500,
+  "paths": {
+    "m4": 64400,
+    "m8": 17700,
+    "two_m8": 4400
+  }
+}

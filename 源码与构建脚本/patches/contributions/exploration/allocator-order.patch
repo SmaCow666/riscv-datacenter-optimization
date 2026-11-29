@@ -1,0 +1,90 @@
+--- a/driver/others/memory.c
++++ b/driver/others/memory.c
+@@ -2853,8 +2853,25 @@
+ #define MEMORY_CLAIM(p) (InterlockedCompareExchange((volatile LONG *)(p), 1, 0) == 0)
+ #define MEMORY_RELEASE(p) do { MB; *(volatile int *)(p) = 0; } while (0)
+ #else
+-#define MEMORY_CLAIM(p) __sync_bool_compare_and_swap((volatile int *)(p), 0, 1)
++/* A successful claim acquires the previous owner's release. A busy probe
++   or failed claim does not access the slot's contents and needs no ordering. */
++static inline int memory_claim_acquire(volatile int *p) {
++  int expected = 0;
++  return __atomic_compare_exchange_n(p, &expected, 1, 0,
++                                     __ATOMIC_ACQUIRE, __ATOMIC_RELAXED);
++}
++#define MEMORY_CLAIM(p) memory_claim_acquire((volatile int *)(p))
+ #define MEMORY_RELEASE(p) __atomic_store_n((int *)(p), 0, __ATOMIC_RELEASE)
++#endif
++
++#if defined(_MSC_VER) && !defined(__clang__)
++#define MEMORY_PROBE_BARRIER RMB
++#define MEMORY_PROBE(p) (*(p))
++#define MEMORY_LOAD_ADDR(p) (*(p))
++#else
++#define MEMORY_PROBE_BARRIER
++#define MEMORY_PROBE(p) __atomic_load_n((volatile int *)(p), __ATOMIC_RELAXED)
++#define MEMORY_LOAD_ADDR(p) __atomic_load_n((void * volatile *)(p), __ATOMIC_RELAXED)
+ #endif
+ /*       Memory allocation routine           */
+ /* procpos ... indicates where it comes from */
+@@ -2978,20 +2995,20 @@
+      starts at the bottom, does not have to step over them. */
+   if (procpos == 2) {
+     for (position = NUM_BUFFERS - 1; position >= 0; position--) {
+-      RMB;
+-      if (!memory[position].used && MEMORY_CLAIM(&memory[position].used)) goto allocation;
++      MEMORY_PROBE_BARRIER;
++      if (!MEMORY_PROBE(&memory[position].used) && MEMORY_CLAIM(&memory[position].used)) goto allocation;
+     }
+   } else {
+     position = MEMORY_LAST_POSITION;
+-    RMB;
+-    if (!memory[position].used && MEMORY_CLAIM(&memory[position].used)) goto allocation;
++    MEMORY_PROBE_BARRIER;
++    if (!MEMORY_PROBE(&memory[position].used) && MEMORY_CLAIM(&memory[position].used)) goto allocation;
+   }
+ 
+   position = 0;
+ 
+   do {
+-    RMB;
+-    if (!memory[position].used && MEMORY_CLAIM(&memory[position].used)) goto allocation;
++    MEMORY_PROBE_BARRIER;
++    if (!MEMORY_PROBE(&memory[position].used) && MEMORY_CLAIM(&memory[position].used)) goto allocation;
+     position ++;
+ 
+   } while (position < NUM_BUFFERS);
+@@ -3007,7 +3024,11 @@
+ #ifdef MEMORY_TLS
+   if (procpos != 2) memory_last_position = position;
+ #endif
+-  if (!memory[position].addr) {
++  /* The successful claim owns this slot. Its previous release published addr;
++     keep the address locally through mapping and return rather than reloading
++     the atomic field with sequential consistency. */
++  map_address = MEMORY_LOAD_ADDR(&memory[position].addr);
++  if (!map_address) {
+     int failcount = 0;
+     do {
+ #ifdef DEBUG
+@@ -3117,7 +3138,7 @@
+           (void *)memory[position].addr, position);
+ #endif
+ 
+-  return (void *)memory[position].addr;
++  return map_address;
+ 
+  overflow:
+   /* The overflow area is only entered here, so alloc_lock, taken in every
+@@ -3267,9 +3288,9 @@
+ #endif
+ 
+   position = MEMORY_LAST_POSITION;
+-  if (memory[position].addr != free_area) {
++  if (MEMORY_LOAD_ADDR(&memory[position].addr) != free_area) {
+     position = 0;
+-    while ((position < NUM_BUFFERS) && (memory[position].addr != free_area))
++    while ((position < NUM_BUFFERS) && (MEMORY_LOAD_ADDR(&memory[position].addr) != free_area))
+       position++;
+   }
+ 

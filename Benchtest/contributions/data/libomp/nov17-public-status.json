@@ -1,0 +1,268 @@
+{
+  "observed_on": "2026-11-17",
+  "source": "Unauthenticated GitHub REST plus public PR/check pages; raw responses retained",
+  "records": [
+    {
+      "id": "H29",
+      "pr": 237077,
+      "url": "https://github.com/llvm/llvm-project/pull/237077",
+      "head": "57616a17a26d325a421bac2d8efd5aec87f1edd5",
+      "state": "open",
+      "mergeable": null,
+      "reviews": 0,
+      "inline_comments": 0,
+      "ci": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43676938530",
+        "approval_banner_verified": true
+      },
+      "format": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43676938556"
+      },
+      "jobs": [
+        {
+          "name": "Graphite / mergeability_check",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/runs/132699078242"
+        },
+        {
+          "name": "greeter",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43676935240/job/132699048519"
+        },
+        {
+          "name": "automate-prs-labels",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43676935240/job/132699047878"
+        }
+      ]
+    },
+    {
+      "id": "H36",
+      "pr": 237081,
+      "url": "https://github.com/llvm/llvm-project/pull/237081",
+      "head": "0e1c3837aa7d4010ed397a1fe9616a554fcfdfee",
+      "state": "open",
+      "mergeable": null,
+      "reviews": 0,
+      "inline_comments": 0,
+      "ci": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43676952629",
+        "approval_banner_verified": true
+      },
+      "format": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43676952539"
+      },
+      "jobs": [
+        {
+          "name": "greeter",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43676948713/job/132699119186"
+        },
+        {
+          "name": "Graphite / mergeability_check",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/runs/132699112688"
+        },
+        {
+          "name": "automate-prs-labels",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43676948713/job/132699090727"
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "pr": 237136,
+      "url": "https://github.com/llvm/llvm-project/pull/237136",
+      "head": "025f2964c9a73239a9b32a18c26ab83ddaec612e",
+      "state": "open",
+      "mergeable": null,
+      "reviews": 0,
+      "inline_comments": 0,
+      "ci": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677352282"
+      },
+      "format": {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677352341"
+      },
+      "jobs": [
+        {
+          "name": "Build and Test macOS arm64",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677352282/job/133960600414"
+        },
+        {
+          "name": "Build and Test Windows",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677352282/job/133960600350"
+        },
+        {
+          "name": "Build and Test Linux",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677352282/job/133960597902"
+        },
+        {
+          "name": "code_formatter",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677352341/job/133960532849"
+        },
+        {
+          "name": "Compute Projects",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677352282/job/133960511827"
+        },
+        {
+          "name": "Graphite / mergeability_check",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/runs/132700318715"
+        },
+        {
+          "name": "greeter",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677350352/job/132700296549"
+        },
+        {
+          "name": "automate-prs-labels",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677350352/job/132700295739"
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "pr": 237556,
+      "url": "https://github.com/llvm/llvm-project/pull/237556",
+      "head": "1d80a074ef285724243b42af3435ed24f331aeb8",
+      "state": "open",
+      "mergeable": null,
+      "reviews": 0,
+      "inline_comments": 0,
+      "ci": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677359960",
+        "approval_banner_verified": true
+      },
+      "format": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677360035"
+      },
+      "jobs": [
+        {
+          "name": "Graphite / mergeability_check",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/runs/132700343697"
+        },
+        {
+          "name": "greeter",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677357344/job/132700318125"
+        },
+        {
+          "name": "automate-prs-labels",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677357344/job/132700316993"
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "pr": 237557,
+      "url": "https://github.com/llvm/llvm-project/pull/237557",
+      "head": "91d3151b4dbc9b83b74385e392561667ab6c82fa",
+      "state": "open",
+      "mergeable": null,
+      "reviews": 0,
+      "inline_comments": 0,
+      "ci": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677365972",
+        "approval_banner_verified": true
+      },
+      "format": {
+        "status": "completed",
+        "conclusion": "action_required",
+        "url": "https://github.com/llvm/llvm-project/actions/runs/43677366046"
+      },
+      "jobs": [
+        {
+          "name": "greeter",
+          "conclusion": "skipped",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677363864/job/132700367909"
+        },
+        {
+          "name": "Graphite / mergeability_check",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/runs/132700360599"
+        },
+        {
+          "name": "automate-prs-labels",
+          "conclusion": "success",
+          "url": "https://github.com/llvm/llvm-project/actions/runs/43677363864/job/132700337852"
+        }
+      ]
+    }
+  ],
+  "upstream_main": {
+    "sha": "67829d7d239fe0c343d2f038d8e6ff4f1160f6c6",
+    "commit_date": "2026-11-17T14:38:44Z",
+    "checks": {
+      "H29": {
+        "file": "kmp_runtime.cpp",
+        "match": "#define propagateFPControl(x) ((void)0)",
+        "finding": "RV64 still uses the fallback outside the x86-only FP-control branch",
+        "sha256": "61e4a1a8ee54c4b73e57edf201ed2a9e6d96a236a33da90f8fd1da96bce80c1f",
+        "url": "https://github.com/llvm/llvm-project/blob/67829d7d239fe0c343d2f038d8e6ff4f1160f6c6/openmp/runtime/src/kmp_runtime.cpp#L1171",
+        "line": 1171
+      },
+      "H36": {
+        "file": "kmp_lock.cpp",
+        "match": "int __kmp_test_ticket_lock(",
+        "finding": "now_serving still uses memory_order_relaxed in the try-lock path",
+        "sha256": "5d29edc1c5aa913f9adbe8d5373e0f5af10aa8af09370b3f5f2c5ab95a615e05",
+        "url": "https://github.com/llvm/llvm-project/blob/67829d7d239fe0c343d2f038d8e6ff4f1160f6c6/openmp/runtime/src/kmp_lock.cpp#L674",
+        "line": 674
+      },
+      "H12": {
+        "file": "kmp_gsupport.cpp",
+        "match": "if (!if_cond) {\n    arg_size = 0;",
+        "finding": "undeferred GOMP_task still suppresses the copy callback",
+        "sha256": "16d383918ae8f20256cae8ea4c37b2e528a2ccd975422052f314422e49cffd72",
+        "url": "https://github.com/llvm/llvm-project/blob/67829d7d239fe0c343d2f038d8e6ff4f1160f6c6/openmp/runtime/src/kmp_gsupport.cpp#L1248",
+        "line": 1248
+      },
+      "H14": {
+        "file": "kmp_gsupport.cpp",
+        "match": "  int reductions = gomp_flags & (1u << 12);\n  p_task_dup_t task_dup",
+        "finding": "GNU taskloop still has no extraction of bit 14 and calls __kmpc_taskloop",
+        "sha256": "16d383918ae8f20256cae8ea4c37b2e528a2ccd975422052f314422e49cffd72",
+        "url": "https://github.com/llvm/llvm-project/blob/67829d7d239fe0c343d2f038d8e6ff4f1160f6c6/openmp/runtime/src/kmp_gsupport.cpp#L1780",
+        "line": 1780
+      },
+      "H15": {
+        "file": "kmp_tasking.cpp",
+        "match": "    if (upper > *ub) {\n      upper = *ub;",
+        "finding": "linear taskloop still clamps uint64_t coordinates",
+        "sha256": "cf2db0d9e1f1e3406cd1f7cc5256623187e4bc2eb3a8c5ff785c27890d6f771e",
+        "url": "https://github.com/llvm/llvm-project/blob/67829d7d239fe0c343d2f038d8e6ff4f1160f6c6/openmp/runtime/src/kmp_tasking.cpp#L4526",
+        "line": 4526
+      }
+    }
+  },
+  "external_writes": false,
+  "premerge_coverage": "ci-coverage.json"
+}

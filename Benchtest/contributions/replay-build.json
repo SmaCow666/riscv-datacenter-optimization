@@ -1,0 +1,26 @@
+{
+  "compiler": "riscv64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+  "flags": [
+    "-O2",
+    "-std=gnu11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ldl",
+    "-lm"
+  ],
+  "changes": {
+    "REPEATS = 4": "REPEATS = 1",
+    "round < 3": "round < 2"
+  },
+  "r7_replay_sha256": "79fa24cbefd71a254ae4eaead2a82640fb8cb43e1ee917106cc3d72beea92bea",
+  "short_replay_sha256": "308aa53be0c20abbdd9fdc8a8d5332cee3fec5b4f9cf547bbcde354071adc885",
+  "sources": {
+    "replay.c": "31a89dc544acff39c44012bff9f4a50617e1eb5adacce1a8b7ea72f969298ecc",
+    "p4-pair.h": "ee67026ac3b0168429ac982f025d2ea589dfd0aafa11526ef38aa30d0c313f0b",
+    "front-update.h": "a5ded96da0569f4983b2e42a71c29519f7697f376526d25dd89de6741d0a6b70",
+    "pilot-shapes.h": "ee71dbbe936a5c40b9cd6be125b01a0a6d61c61dce62ef0f977b3dd1fe251193",
+    "shapes.json": "3dbeb155f2d4ac38e28ce3f6d8a876adb67d3bbadfb86f2e3ffc1ebc50acc8d9",
+    "replay-short.c": "192e6d52faf7288d3b027168852ad8d9fd624aa4e9058d3900246685a75add74"
+  }
+}

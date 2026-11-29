@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "native_execution": false,
+  "outputs": {
+    "C/libopenblas-front-update.so.1": "7806123bdb6c55b6cf9d088df59c2f98a8da74d73fe1dc1068674df73682f51f",
+    "count/libopenblas-front-update.so.1": "151de7187ab9282db5403655f91afc80d12be9b5f5f236ceb50b6069d54062a1"
+  },
+  "argv": [
+    [
+      "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+      "--target=riscv64-linux-gnu",
+      "--gcc-toolchain=/usr",
+      "--sysroot=/",
+      "-isystem",
+      "/usr/riscv64-linux-gnu/include",
+      "-mabi=lp64d",
+      "-march=rv64gcv_zvl256b",
+      "-O2",
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fPIC",
+      "-shared",
+      "-fvisibility=hidden",
+      "-Wl,-z,defs",
+      "-Wl,-soname,libopenblas-front-update.so.1",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-28-rvv-front-update-refinement/results/build-r2/sources/front-refined.c",
+      "-ldl",
+      "-o",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-28-rvv-front-update-refinement/results/build-r2/C/libopenblas-front-update.so.1"
+    ],
+    [
+      "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+      "--target=riscv64-linux-gnu",
+      "--gcc-toolchain=/usr",
+      "--sysroot=/",
+      "-isystem",
+      "/usr/riscv64-linux-gnu/include",
+      "-mabi=lp64d",
+      "-march=rv64gcv_zvl256b",
+      "-O2",
+      "-std=gnu11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fPIC",
+      "-shared",
+      "-fvisibility=hidden",
+      "-Wl,-z,defs",
+      "-Wl,-soname,libopenblas-front-update.so.1",
+      "-DFRONT_CENSUS",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-28-rvv-front-update-refinement/results/build-r2/sources/front-refined.c",
+      "-ldl",
+      "-o",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-28-rvv-front-update-refinement/results/build-r2/count/libopenblas-front-update.so.1"
+    ],
+    [
+      "riscv64-linux-gnu-objdump",
+      "-d",
+      "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-28-rvv-front-update-refinement/results/build-r2/C/libopenblas-front-update.so.1"
+    ]
+  ],
+  "no_vector_register_spills": true,
+  "source_sha256": "4b6c1e81c7d69ed2d0f938207590757a0a4ee176dd085a1b7331070fc46373ea",
+  "original_consumer_sha256": "032ad41be2398ba87da552b908b2f03f59bb7ca89b397cbc0670514b552bf77c"
+}

@@ -1,0 +1,2243 @@
+{
+  "status": "PASS",
+  "direct": [
+    {
+      "ompt": 0,
+      "variant": "baseline",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "d1c2907d5edea166709a1dbdc3255a7a6eea88be3b17ccde02f1c82a26198865",
+      "object_sha256": "7355788ad4170b810b10f75b801fa2780aa00cd2ddc2c0bf7a8163f1894a4c49"
+    },
+    {
+      "ompt": 0,
+      "variant": "baseline",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "ef93b378aeef2f4a0cc74072d0592e0dba3070587b0fde4e6086f0515b353471",
+      "object_sha256": "263583129c30499219d9ad7c05ebb2d1630973355bbb6cf764c2c1b960478ce1"
+    },
+    {
+      "ompt": 0,
+      "variant": "patched",
+      "arch": "rv64g",
+      "expected": 0,
+      "text_sha256": "d1c2907d5edea166709a1dbdc3255a7a6eea88be3b17ccde02f1c82a26198865",
+      "object_sha256": "ada7dca04b44a5864a977793272b18d6c39b231c435f0eaadb2e7045a80141cb"
+    },
+    {
+      "ompt": 0,
+      "variant": "patched",
+      "arch": "rv64gc",
+      "expected": 0,
+      "text_sha256": "ef93b378aeef2f4a0cc74072d0592e0dba3070587b0fde4e6086f0515b353471",
+      "object_sha256": "1e801509964f9ec57e67c11b7062a7113d96aacc4cae4ab80a9e6e22286c711a"
+    },
+    {
+      "ompt": 1,
+      "variant": "baseline",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "a956f3ea38e76bcb33bf3774914ebe2e075b5d27ffe434c0827285a7d654f246"
+    },
+    {
+      "ompt": 1,
+      "variant": "baseline",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "639585e1080b6b17892e1a49ed90930fd2a2504819b4c7f8f0dcecc5a6492110"
+    },
+    {
+      "ompt": 1,
+      "variant": "patched",
+      "arch": "rv64g",
+      "expected": 0,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "f4c26a729b7478c37eb976f9734397f09d5f3ad7016ae069e3ed7d3fe2e6a92b"
+    },
+    {
+      "ompt": 1,
+      "variant": "patched",
+      "arch": "rv64gc",
+      "expected": 0,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "8c37feccdbcd06f9f4dcbed1aa0a8ee3ab6b8b29a43d9b1e76771652e586e489"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-initial-cfa",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "0e199c5650331d71637beff354d6efa8008b4b15d02c226075c42da264b677c3"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-initial-cfa",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "ab365cbe3f8f2b07de5623853bf8ebcc10c215216eb5890a21736bb5eaf53eb1"
+    },
+    {
+      "ompt": 1,
+      "variant": "late-ra-rule",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "1359bc395f9d31b9b32126f5f1645bf254e3651b08f683cc41e60f8e33b940bf"
+    },
+    {
+      "ompt": 1,
+      "variant": "late-ra-rule",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "93205d33fce831fa8e9573b01c031805018e4c88d74e80a7431009776e6be785"
+    },
+    {
+      "ompt": 1,
+      "variant": "late-fp-rule",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "604d4c46a3809603c2fb05f8e39b0c4c4dc4814dfc372aadd345cc763a09d1a1"
+    },
+    {
+      "ompt": 1,
+      "variant": "late-fp-rule",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "8308d902d556f25f771dc40cff79b78a62e246af63ca24651cde549e43546515"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-fp-cfa",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "3d43e6a043e927e1fd3098654736b5fd2b02e24d1cc4b7218fd8ab6869ffe8b7"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-fp-cfa",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "9350ce34baa97d67a2bc0be216fa246d9b31cc1949481f6252626258f16ce7fb"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-epilogue-cfa",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "6ebbaa716c08ac8fc76a5b34f7c3170c085841d67552ba1bc0dcb172aa9792df"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-epilogue-cfa",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "ce1e98e378a555bff60ce923b1bbe395d4502dcaa7d898bcc5cc19270f082c75"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-fp-restore",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "7e4f528648107debbab770dd09efba44195678bc4f7c328f05499427f5f1b758"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-fp-restore",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "e2d2cbd807df71da55dfb2ae8bcfd43810cd6415140e98d513eead934df19f76"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-ra-restore",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "8cbb75da63d6a9ec3e093c9b2a32b3ba4c71b15d88475d53370281aab8fa8890"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-ra-restore",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "65b6f50e2f99c5a6fbfff3650a82d107ef874b8fb90f2a7564fe8d6de04d11b8"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-final-cfa",
+      "arch": "rv64g",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "d1300bc9a087bbfb233c009fc0968f3d5963a951d52b59f798cfb0459aaa015a"
+    },
+    {
+      "ompt": 1,
+      "variant": "missing-final-cfa",
+      "arch": "rv64gc",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "f15abd5de0a82c2504210d4b30d40082fd0cf062d1b55fc432eee4f25f2c0b0c"
+    },
+    {
+      "ompt": 0,
+      "variant": "baseline",
+      "arch": "rv64g",
+      "compiler": "GCC",
+      "expected": 1,
+      "text_sha256": "d1c2907d5edea166709a1dbdc3255a7a6eea88be3b17ccde02f1c82a26198865",
+      "object_sha256": "a5bc65bd68bb7d360323125d39bf5a9be1c5248c0df1f01d00123eab2e538db0"
+    },
+    {
+      "ompt": 0,
+      "variant": "patched",
+      "arch": "rv64g",
+      "compiler": "GCC",
+      "expected": 0,
+      "text_sha256": "d1c2907d5edea166709a1dbdc3255a7a6eea88be3b17ccde02f1c82a26198865",
+      "object_sha256": "244c579795efe194fa812fa2a7f74eae225b8d6709d5f4ad75d183fbf11e1e80"
+    },
+    {
+      "ompt": 0,
+      "variant": "baseline",
+      "arch": "rv64gc",
+      "compiler": "GCC",
+      "expected": 1,
+      "text_sha256": "ef93b378aeef2f4a0cc74072d0592e0dba3070587b0fde4e6086f0515b353471",
+      "object_sha256": "283a636018a8f61a1e6e02116e4b49ba946fd77adec99b40810c067e1aeab23a"
+    },
+    {
+      "ompt": 0,
+      "variant": "patched",
+      "arch": "rv64gc",
+      "compiler": "GCC",
+      "expected": 0,
+      "text_sha256": "ef93b378aeef2f4a0cc74072d0592e0dba3070587b0fde4e6086f0515b353471",
+      "object_sha256": "51e1538e26ec30cd1d21aff7bef1a4d1a869bf5089f47c0d509576bc039d7b65"
+    },
+    {
+      "ompt": 1,
+      "variant": "baseline",
+      "arch": "rv64g",
+      "compiler": "GCC",
+      "expected": 1,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "7173ce18428f51d153671dafec24ab8f753027feac67da608702033bf0f44414"
+    },
+    {
+      "ompt": 1,
+      "variant": "patched",
+      "arch": "rv64g",
+      "compiler": "GCC",
+      "expected": 0,
+      "text_sha256": "6e08f85b4e2a8df8d3fa47a475f6fa0791580d168524e6ee7053fb9ae4076ef1",
+      "object_sha256": "5aaf467add4cc973275e987217a07bf68df8580fdf0d27efb83595c79d72e600"
+    },
+    {
+      "ompt": 1,
+      "variant": "baseline",
+      "arch": "rv64gc",
+      "compiler": "GCC",
+      "expected": 1,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "9d4bae7fb1febae3e17d3e4fbb67deb27b4e7567b46f908d008eef1335347a3e"
+    },
+    {
+      "ompt": 1,
+      "variant": "patched",
+      "arch": "rv64gc",
+      "compiler": "GCC",
+      "expected": 0,
+      "text_sha256": "9f9b6c15a93dc9a7611828364c459b0d4ea94f2ba0492f2ee6db7faa7d0a485a",
+      "object_sha256": "6b65b08a5e29690ee89df419e6e14e29e50deffd6477baebeecf276ccc100043"
+    }
+  ],
+  "lit": [
+    {
+      "case": "patched-ompt0",
+      "cfi": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "patched-ompt1",
+      "cfi": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "baseline",
+      "cfi": "FAIL",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "missing-dwarfdump",
+      "cfi": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "missing-filecheck",
+      "cfi": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "non-rv",
+      "cfi": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "non-linux",
+      "cfi": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "broken-dwarfdump",
+      "cfi": "FAIL",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "tool-path-spaces",
+      "cfi": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "filecheck-fallback",
+      "cfi": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "warnings-as-errors",
+      "cfi": "PASS",
+      "unrelated_test": "PASS"
+    }
+  ],
+  "cmake": [
+    {
+      "arch": "riscv64",
+      "tool_target_exists": true,
+      "dependencies": [
+        "llvm-dwarfdump",
+        "omp"
+      ]
+    },
+    {
+      "arch": "x86_64",
+      "tool_target_exists": true,
+      "dependencies": [
+        "omp"
+      ]
+    },
+    {
+      "arch": "riscv64",
+      "tool_target_exists": false,
+      "dependencies": [
+        "omp"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "label": "direct-0-baseline-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-baseline-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-baseline-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-0-baseline-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-baseline-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-baseline-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-baseline-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-0-baseline-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-0-patched-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-baseline-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-baseline-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-baseline-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-patched-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-initial-cfa-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-initial-cfa-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-late-ra-rule-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-ra-rule-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-late-fp-rule-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/late-fp-rule-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-fp-cfa-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-cfa-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-epilogue-cfa-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-epilogue-cfa-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-fp-restore-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-fp-restore-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-ra-restore-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-ra-restore-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64g-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64gc-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/clang",
+        "--target=riscv64-linux-gnu",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "direct-1-missing-final-cfa-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/missing-final-cfa-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64g-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "gcc-0-baseline-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64g-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64gc-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-baseline-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "gcc-0-baseline-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-baseline-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64gc-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-0-patched-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt0/gcc-0-patched-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64g-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "gcc-1-baseline-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64g-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64g",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64g-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64g.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64g-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64g.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64g-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64g.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64g.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64gc-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/baseline.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-baseline-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "gcc-1-baseline-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-baseline-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64gc-compile",
+      "argv": [
+        "/usr/bin/riscv64-linux-gnu-gcc",
+        "-march=rv64gc",
+        "-mabi=lp64d",
+        "-mno-relax",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H26/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/patched.S",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64gc-dump",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/llvm-dwarfdump",
+        "--eh-frame",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64gc.o"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64gc-check",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/tools/FileCheck",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/after/openmp/runtime/test/unwind/rv64-microtask-cfi.test",
+        "--check-prefixes=CHECK,RV64C",
+        "--input-file=/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64gc.dump"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "gcc-1-patched-rv64gc-text",
+      "argv": [
+        "/tmp/cfi-llvm21/usr/lib/llvm-21/bin/llvm-objcopy",
+        "-O",
+        "binary",
+        "--only-section=.text",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64gc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/direct-ompt1/gcc-1-patched-rv64gc.text"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-patched-ompt0",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-patched-ompt0/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-patched-ompt0/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-patched-ompt1",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-patched-ompt1/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-patched-ompt1/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-baseline",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-baseline/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-baseline/exec"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "lit-missing-dwarfdump",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-missing-dwarfdump/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-missing-dwarfdump/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-missing-filecheck",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-missing-filecheck/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-missing-filecheck/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-non-rv",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-non-rv/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-non-rv/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-non-linux",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-non-linux/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-non-linux/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-broken-dwarfdump",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-broken-dwarfdump/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-broken-dwarfdump/exec"
+      ],
+      "cwd": null,
+      "returncode": 1
+    },
+    {
+      "label": "lit-tool-path-spaces",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-tool-path-spaces/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-tool-path-spaces/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-filecheck-fallback",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-filecheck-fallback/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-filecheck-fallback/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "lit-warnings-as-errors",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-warnings-as-errors/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/lit-warnings-as-errors/exec"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "cmake-riscv64-True",
+      "argv": [
+        "cmake",
+        "-S",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-riscv64-True",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-riscv64-True/build"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "cmake-x86_64-True",
+      "argv": [
+        "cmake",
+        "-S",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-x86_64-True",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-x86_64-True/build"
+      ],
+      "cwd": null,
+      "returncode": 0
+    },
+    {
+      "label": "cmake-riscv64-False",
+      "argv": [
+        "cmake",
+        "-S",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-riscv64-False",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-cfi-review/results/validation-r3/cmake-riscv64-False/build"
+      ],
+      "cwd": null,
+      "returncode": 0
+    }
+  ],
+  "llvm_dwarfdump_sha256": "3c1e2303b354b8fb7e960e40e0ff1fd60adb999542bcf28efa98fbe09577e39d",
+  "filecheck_sha256": "61baacb72473138d1545941f23ec114bc545eece886bb542a873b7ce0d5066c1",
+  "replacement_sha256": {
+    "openmp/runtime/test/unwind/rv64-microtask-cfi.test": "07e4b5e5deb272b85a06db28dc155c5cc8fca60f64bd82966e3e3897e0a275a3",
+    "openmp/runtime/test/unwind/lit.local.cfg": "b377b46fcc0a4de34316dd23a9890a65b7089a5d0ad5dcd25054a67bc5d51626",
+    "openmp/runtime/test/CMakeLists.txt": "d736074ec378bb89ec722d65aeb5f60f4329aa2de65919c7b164a4e7d794694f"
+  },
+  "assembly_sha256": "5a5e439acaf5a7f9602619f106297eac4fd73e205dc00aea49cd606cabb50703",
+  "source_assembly_unchanged": true,
+  "new_runtime_builds": 0,
+  "qemu_runs": 0,
+  "board_connections": 0
+}

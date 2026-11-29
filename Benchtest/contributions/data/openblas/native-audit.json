@@ -1,0 +1,1918 @@
+{
+  "status": "PASS_NATIVE_CORRECTNESS",
+  "archive": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/results.tar",
+  "archive_sha256": "85fd2e8a8f1b149e454919240a2dd3c9770f02b7ed535534e6138c2ab1c75dff",
+  "mode": "full",
+  "hardware": true,
+  "vlen": 256,
+  "cases": 348,
+  "results": [
+    {
+      "label": "128-baseline-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-baseline-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        141,
+        141,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-baseline-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-baseline-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-baseline-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-baseline-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-baseline-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-baseline-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-baseline-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-baseline-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-baseline-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-baseline-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-baseline-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-baseline-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-baseline-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-baseline-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-baseline-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-baseline-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-baseline-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        141,
+        141,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-baseline-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-baseline-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-baseline-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-baseline-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-baseline-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-baseline-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-baseline-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-baseline-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-baseline-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-baseline-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-baseline-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-baseline-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-baseline-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-baseline-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-baseline-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-baseline-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-baseline-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-baseline-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-baseline-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        141,
+        141,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-baseline-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-baseline-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-baseline-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-baseline-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-baseline-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-baseline-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-baseline-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-baseline-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-baseline-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-baseline-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-baseline-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-baseline-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-baseline-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-baseline-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-baseline-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-baseline-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-baseline-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        141,
+        141,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-baseline-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-baseline-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-baseline-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-baseline-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-baseline-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-baseline-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-baseline-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-baseline-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-baseline-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-baseline-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-baseline-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-baseline-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-baseline-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-baseline-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-baseline-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-baseline-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-baseline-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-extrema-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-extrema-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-extrema-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-extrema-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-extrema-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-extrema-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-extrema-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-extrema-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-extrema-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-extrema-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-extrema-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-extrema-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-extrema-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-extrema-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-extrema-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-extrema-t1-guard",
+      "exit_code": 0
+    },
+    {
+      "label": "128-extrema-t1-baseline-control",
+      "exit_code": 12,
+      "unit_results": [
+        22,
+        10,
+        12,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t1-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        22,
+        22,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-extrema-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-extrema-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-extrema-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-extrema-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-extrema-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-extrema-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-extrema-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-extrema-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-extrema-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-extrema-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-extrema-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-extrema-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-extrema-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-extrema-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-extrema-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-extrema-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-extrema-t2-guard",
+      "exit_code": 0
+    },
+    {
+      "label": "128-extrema-t2-baseline-control",
+      "exit_code": 12,
+      "unit_results": [
+        22,
+        10,
+        12,
+        0
+      ]
+    },
+    {
+      "label": "128-extrema-t2-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        22,
+        22,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-extrema-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-extrema-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-extrema-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-extrema-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-extrema-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-extrema-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-extrema-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-extrema-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-extrema-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-extrema-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-extrema-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-extrema-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-extrema-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-extrema-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-extrema-t1-guard",
+      "exit_code": 0
+    },
+    {
+      "label": "256-extrema-t1-baseline-control",
+      "exit_code": 9,
+      "unit_results": [
+        22,
+        13,
+        9,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t1-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        22,
+        22,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-extrema-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-extrema-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-extrema-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-extrema-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-extrema-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-extrema-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-extrema-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-extrema-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-extrema-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-extrema-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-extrema-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-extrema-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-extrema-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-extrema-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-extrema-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-extrema-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-extrema-t2-guard",
+      "exit_code": 0
+    },
+    {
+      "label": "256-extrema-t2-baseline-control",
+      "exit_code": 9,
+      "unit_results": [
+        22,
+        13,
+        9,
+        0
+      ]
+    },
+    {
+      "label": "256-extrema-t2-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        22,
+        22,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-nrm2-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-nrm2-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-nrm2-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-nrm2-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-nrm2-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-nrm2-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-nrm2-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-nrm2-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-nrm2-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-nrm2-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-nrm2-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-nrm2-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-nrm2-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-nrm2-t1-nrm2-api-before",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t1-nrm2-api-after",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t1-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "128-nrm2-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-nrm2-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-nrm2-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-nrm2-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-nrm2-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "128-nrm2-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "128-nrm2-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "128-nrm2-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "128-nrm2-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "128-nrm2-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-nrm2-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-nrm2-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-nrm2-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "128-nrm2-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "128-nrm2-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "128-nrm2-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "128-nrm2-t2-nrm2-api-before",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t2-nrm2-api-after",
+      "exit_code": 0
+    },
+    {
+      "label": "128-nrm2-t2-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t1-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t1-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t1-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t1-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t1-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-nrm2-t1-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-nrm2-t1-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-nrm2-t1-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t1-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-nrm2-t1-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t1-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-nrm2-t1-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-nrm2-t1-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-nrm2-t1-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t1-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-nrm2-t1-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-nrm2-t1-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-nrm2-t1-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-nrm2-t1-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-nrm2-t1-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-nrm2-t1-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t1-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-nrm2-t1-nrm2-api-before",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t1-nrm2-api-after",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t1-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t2-identity",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t2-unit",
+      "exit_code": 0,
+      "unit_results": [
+        153,
+        153,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t2-extension",
+      "exit_code": 0,
+      "unit_results": [
+        1479,
+        1479,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "256-nrm2-t2-sblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t2-xscblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-nrm2-t2-sblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-nrm2-t2-xscblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-nrm2-t2-sblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t2-xscblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-nrm2-t2-dblat1",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t2-xdcblat1",
+      "exit_code": 0,
+      "pass_lines": 11
+    },
+    {
+      "label": "256-nrm2-t2-dblat2",
+      "exit_code": 0,
+      "pass_lines": 33
+    },
+    {
+      "label": "256-nrm2-t2-xdcblat2",
+      "exit_code": 0,
+      "pass_lines": 49
+    },
+    {
+      "label": "256-nrm2-t2-dblat3",
+      "exit_code": 0,
+      "pass_lines": 13
+    },
+    {
+      "label": "256-nrm2-t2-xdcblat3",
+      "exit_code": 0,
+      "pass_lines": 19
+    },
+    {
+      "label": "256-nrm2-t2-cblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-xccblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-cblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-nrm2-t2-xccblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-nrm2-t2-cblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-xccblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-nrm2-t2-zblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-xzcblat1",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-zblat2",
+      "exit_code": 0,
+      "pass_lines": 35
+    },
+    {
+      "label": "256-nrm2-t2-xzcblat2",
+      "exit_code": 0,
+      "pass_lines": 52
+    },
+    {
+      "label": "256-nrm2-t2-zblat3",
+      "exit_code": 0,
+      "pass_lines": 10
+    },
+    {
+      "label": "256-nrm2-t2-xzcblat3",
+      "exit_code": 0,
+      "pass_lines": 28
+    },
+    {
+      "label": "256-nrm2-t2-nrm2-api-before",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t2-nrm2-api-after",
+      "exit_code": 0
+    },
+    {
+      "label": "256-nrm2-t2-nocblas-unit",
+      "exit_code": 0,
+      "unit_results": [
+        9,
+        9,
+        0,
+        0
+      ]
+    }
+  ],
+  "checksum_status_words": {
+    "input-checksums.log": [
+      "\u6210\u529f"
+    ],
+    "final-input-checksums.log": [
+      "\u6210\u529f"
+    ]
+  },
+  "target256": "TESTED",
+  "publication": "not submitted",
+  "contributions": "PENDING_RECORD_UPDATE_AFTER_NATIVE_RETURN"
+}

@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "formatter": "clang-format version 23.1.3",
+  "official_helper_source": "b63d2c7d38f8e3719361b72f2e2ad53faa97b976:clang/tools/clang-format/git-clang-format",
+  "python_formatter": "not applicable: no .py changes in these five PRs",
+  "mode": "applied-to-active-worktrees",
+  "raw_lexer": "Clang 21.1.8 -cc1 -dump-raw-tokens; no compilation",
+  "git_metadata_modified": false,
+  "commits_created": 0,
+  "external_pushes": 0,
+  "records": [
+    {
+      "id": "H29",
+      "repository": "shared/artifacts/pr-ready-main-v3-r2/H29",
+      "branch": "fix/riscv-fp-control-inheritance",
+      "submitted_head": "b63d2c7d38f8e3719361b72f2e2ad53faa97b976",
+      "submitted_base": "fda4724ce92b99e4d7b90af9ee264d7650a63b32",
+      "changed_files": [
+        "openmp/docs/design/Runtimes.md",
+        "openmp/runtime/src/kmp.h",
+        "openmp/runtime/src/kmp_global.cpp",
+        "openmp/runtime/src/kmp_runtime.cpp",
+        "openmp/runtime/src/kmp_settings.cpp",
+        "openmp/runtime/test/lit.cfg",
+        "openmp/runtime/test/parallel/omp_fp_rounding_inheritance.c"
+      ],
+      "python_files": [],
+      "clang_format_files": [
+        "openmp/runtime/src/kmp.h",
+        "openmp/runtime/src/kmp_global.cpp",
+        "openmp/runtime/src/kmp_runtime.cpp",
+        "openmp/runtime/src/kmp_settings.cpp",
+        "openmp/runtime/test/parallel/omp_fp_rounding_inheritance.c"
+      ],
+      "before_exit": 1,
+      "after_exit": 0,
+      "modifications": [
+        {
+          "path": "openmp/runtime/src/kmp.h",
+          "before_sha256": "d5d2fc6e8189f757854cafed8fedaa7e204d4ee2e87862ac1106a7cec5c6ed6f",
+          "after_sha256": "a365006bc98ebd07603ea68d52922617aea7d4de6112eb0771367e3651c6056f",
+          "tokens": 20311,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        },
+        {
+          "path": "openmp/runtime/test/parallel/omp_fp_rounding_inheritance.c",
+          "before_sha256": "6c4148a2e15a538fbaa68ca158e6e4a7bf9521c96ed7bcd18b87f9a44f0d4f2c",
+          "after_sha256": "af4d708d241d0e1cff1aca55d65da51b325523eb9a6a0151669b9e9028006b39",
+          "tokens": 166,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        }
+      ]
+    },
+    {
+      "id": "H36",
+      "repository": "shared/artifacts/pr-ready-main-v3-r2/H36",
+      "branch": "fix/ticket-try-publication-acquire",
+      "submitted_head": "44d04745ddc00393de1e288200f3c1d25a82a8d0",
+      "submitted_base": "fda4724ce92b99e4d7b90af9ee264d7650a63b32",
+      "changed_files": [
+        "openmp/runtime/src/kmp_lock.cpp",
+        "openmp/runtime/test/lock/omp_ticket_try_publication.c"
+      ],
+      "python_files": [],
+      "clang_format_files": [
+        "openmp/runtime/src/kmp_lock.cpp",
+        "openmp/runtime/test/lock/omp_ticket_try_publication.c"
+      ],
+      "before_exit": 1,
+      "after_exit": 0,
+      "modifications": [
+        {
+          "path": "openmp/runtime/test/lock/omp_ticket_try_publication.c",
+          "before_sha256": "a7594618efe762c86d3d018da2b623b128b74a9ad9b13f806a912f0335b4c091",
+          "after_sha256": "a57584394a214df51175c6529ea2b723ea58f51d31313a7e0530e097d9e960c6",
+          "tokens": 459,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "repository": "shared/artifacts/h12-pr-ready-v2",
+      "branch": "fix/gomp-undeferred-task-copy",
+      "submitted_head": "ca245eee2df8695c5e777f7d07474ca45306b9d5",
+      "submitted_base": "c97f503e1f1f4c81c04ac20344405aa5192ca6f1",
+      "changed_files": [
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_task_if0_copy.cpp"
+      ],
+      "python_files": [],
+      "clang_format_files": [
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_task_if0_copy.cpp"
+      ],
+      "before_exit": 1,
+      "after_exit": 0,
+      "modifications": [
+        {
+          "path": "openmp/runtime/test/tasking/gomp_task_if0_copy.cpp",
+          "before_sha256": "76c96902f10b3d1ea37c28c9b7d8964dd6642763aa213ca8f1c65b5fc9191dcf",
+          "after_sha256": "f5a7e3a999bf80b533451b034eb8384286c4c2387129594e572283a38e65e56e",
+          "tokens": 640,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "repository": "shared/artifacts/h14-pr-ready-v2",
+      "branch": "fix/gomp-taskloop-strict",
+      "submitted_head": "9d879901ea4dbec03c028c15ee1bd89528e9dcbe",
+      "submitted_base": "7a59bfc6e7ad44858258af2f0d716a56a6cf102f",
+      "changed_files": [
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_taskloop_strict.c"
+      ],
+      "python_files": [],
+      "clang_format_files": [
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_taskloop_strict.c"
+      ],
+      "before_exit": 1,
+      "after_exit": 0,
+      "modifications": [
+        {
+          "path": "openmp/runtime/test/tasking/gomp_taskloop_strict.c",
+          "before_sha256": "823768cff429859ef455ce227569b3a3ae64665b1e732adb45a2d4e01dda2657",
+          "after_sha256": "69888a41e1fc7a64076f2f9bccad6f59f2596995f82fafd703bcd1223b4a190a",
+          "tokens": 1063,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "repository": "shared/artifacts/h15-pr-ready-v2",
+      "branch": "fix/taskloop-iteration-bounds",
+      "submitted_head": "7b5f010f8ca83e5463b2f45d4205e9b62281943b",
+      "submitted_base": "7a59bfc6e7ad44858258af2f0d716a56a6cf102f",
+      "changed_files": [
+        "openmp/runtime/src/kmp_tasking.cpp",
+        "openmp/runtime/test/tasking/taskloop_signed_bounds.c"
+      ],
+      "python_files": [],
+      "clang_format_files": [
+        "openmp/runtime/src/kmp_tasking.cpp",
+        "openmp/runtime/test/tasking/taskloop_signed_bounds.c"
+      ],
+      "before_exit": 1,
+      "after_exit": 0,
+      "modifications": [
+        {
+          "path": "openmp/runtime/test/tasking/taskloop_signed_bounds.c",
+          "before_sha256": "337c46474b03a35072245383cd58b391539c4f2e4830613779325d9449e09d20",
+          "after_sha256": "421b0b18618ae0e831ecffc34bcf8a7f90c5e93e40bb10f75ed1abcb7a0c64b1",
+          "tokens": 1304,
+          "raw_tokens_equal": true,
+          "lit_directives_equal": true
+        }
+      ]
+    }
+  ]
+}

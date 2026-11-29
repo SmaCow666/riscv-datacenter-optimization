@@ -1,0 +1,38 @@
+--- a/interface/gemv.c
++++ b/interface/gemv.c
+@@ -277,6 +277,26 @@
+   if (incx < 0) x -= (lenx - 1) * incx;
+   if (incy < 0) y -= (leny - 1) * incy;
+ 
++#ifdef SMP
++  nthreads = get_gemv_optimal_nthreads(1L * m * n);
++#endif
++
++#if (defined(RISCV64_ZVL128B) || defined(RISCV64_ZVL256B)) && \
++    !defined(DYNAMIC_ARCH) && !defined(XDOUBLE) && \
++    !defined(BFLOAT16) && !defined(HFLOAT16)
++  /* The real RVV GEMV kernels handle vector strides directly and do not use
++     workspace. Threaded GEMV still needs its reduction workspace. */
++#ifdef SMP
++  if (nthreads == 1)
++#endif
++  {
++    (gemv[(int)trans])(m, n, 0, alpha, a, lda, x, incx, y, incy, NULL);
++    FUNCTION_PROFILE_END(1, m * n + m + n, 2 * m * n);
++    IDEBUG_END;
++    return;
++  }
++#endif
++
+   buffer_size = m + n + 128 / sizeof(FLOAT);
+ #ifdef WINDOWS_ABI
+   buffer_size += 160 / sizeof(FLOAT) ;
+@@ -286,8 +306,6 @@
+   STACK_ALLOC(buffer_size, FLOAT, buffer);
+ 
+ #ifdef SMP
+-  nthreads = get_gemv_optimal_nthreads(1L * m * n);
+-
+   if (nthreads == 1) {
+ #endif
+ 

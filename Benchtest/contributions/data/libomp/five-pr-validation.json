@@ -1,0 +1,1195 @@
+{
+  "status": "PASS",
+  "commands": [
+    {
+      "label": "H29-whitespace",
+      "argv": [
+        "git",
+        "-C",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-whitespace",
+      "argv": [
+        "git",
+        "-C",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H36",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-whitespace",
+      "argv": [
+        "git",
+        "-C",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-pr-ready-v2",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-whitespace",
+      "argv": [
+        "git",
+        "-C",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h14-pr-ready-v2",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-whitespace",
+      "argv": [
+        "git",
+        "-C",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h15-pr-ready-v2",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "formatter-version",
+      "argv": [
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--version"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-init",
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "/tmp/libomp-review-format-kttumgls"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-add-base",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-base",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "base",
+        "--allow-empty"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-add-new",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-new",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "candidate"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H29-format-check",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-libomp-pr-format/upstream-git-clang-format.py",
+        "--binary",
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--diff",
+        "HEAD~1",
+        "HEAD",
+        "--",
+        "openmp/runtime/src/kmp.h",
+        "openmp/runtime/src/kmp_global.cpp",
+        "openmp/runtime/src/kmp_runtime.cpp",
+        "openmp/runtime/src/kmp_settings.cpp",
+        "openmp/runtime/test/parallel/omp_fp_rounding_inheritance.c"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-init",
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "/tmp/libomp-review-format-it_ap5wz"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-add-base",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-base",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "base",
+        "--allow-empty"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-add-new",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-new",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "candidate"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H36-format-check",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-libomp-pr-format/upstream-git-clang-format.py",
+        "--binary",
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--diff",
+        "HEAD~1",
+        "HEAD",
+        "--",
+        "openmp/runtime/src/kmp_lock.cpp",
+        "openmp/runtime/test/lock/omp_ticket_try_publication.c"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-init",
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "/tmp/libomp-review-format-_ydtmjl3"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-add-base",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-base",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "base",
+        "--allow-empty"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-add-new",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-new",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "candidate"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H12-format-check",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-libomp-pr-format/upstream-git-clang-format.py",
+        "--binary",
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--diff",
+        "HEAD~1",
+        "HEAD",
+        "--",
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_task_if0_copy.cpp"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-init",
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "/tmp/libomp-review-format-x7vh_hfv"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-add-base",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-base",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "base",
+        "--allow-empty"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-add-new",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-new",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "candidate"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-format-check",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-libomp-pr-format/upstream-git-clang-format.py",
+        "--binary",
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--diff",
+        "HEAD~1",
+        "HEAD",
+        "--",
+        "openmp/runtime/src/kmp_gsupport.cpp",
+        "openmp/runtime/test/tasking/gomp_taskloop_strict.c"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-init",
+      "argv": [
+        "git",
+        "init",
+        "-q",
+        "/tmp/libomp-review-format-1toeouyr"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-add-base",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-base",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "base",
+        "--allow-empty"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-add-new",
+      "argv": [
+        "git",
+        "add",
+        "."
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-new",
+      "argv": [
+        "git",
+        "commit",
+        "-qm",
+        "candidate"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-format-check",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-15-libomp-pr-format/upstream-git-clang-format.py",
+        "--binary",
+        "/tmp/libomp-pr-review-format/clang_format/data/bin/clang-format",
+        "--diff",
+        "HEAD~1",
+        "HEAD",
+        "--",
+        "openmp/runtime/src/kmp_tasking.cpp",
+        "openmp/runtime/test/tasking/taskloop_signed_bounds.c"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "-O2",
+        "-fopenmp",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h14-pr-ready-v2/openmp/runtime/test/tasking/gomp_taskloop_strict.c",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-baseline-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-baseline"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-baseline",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H14-clang-Release-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Release/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-Release",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-Release-thread-limit-control",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-Release"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H14-clang-Debug-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Debug/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-clang-Debug",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-clang-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-compile",
+      "argv": [
+        "/usr/bin/gcc",
+        "-O2",
+        "-fopenmp",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h14-pr-ready-v2/openmp/runtime/test/tasking/gomp_taskloop_strict.c",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-baseline-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-baseline"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-baseline",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H14-gcc-Release-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Release/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-Release",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-Debug-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Debug/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H14-gcc-Debug",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H14-gcc-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-compile",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "-O2",
+        "-fopenmp",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h15-pr-ready-v2/openmp/runtime/test/tasking/taskloop_signed_bounds.c",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-baseline-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-baseline"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-baseline-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H15-clang-baseline-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H15-clang-Release-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-Release-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-Release-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-Release-thread-limit-control",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Release"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H15-clang-Debug-link",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/clang21-audit-r1/prefix/usr/lib/llvm-21/bin/clang",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-Debug-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-clang-Debug-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-clang-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-compile",
+      "argv": [
+        "/usr/bin/gcc",
+        "-O2",
+        "-fopenmp",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-I/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src",
+        "-c",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h15-pr-ready-v2/openmp/runtime/test/tasking/taskloop_signed_bounds.c",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc.o"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-baseline-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-baseline"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-baseline-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H15-gcc-baseline-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-baseline"
+      ],
+      "returncode": 1
+    },
+    {
+      "label": "H15-gcc-Release-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-Release-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-Release-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Release"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-Debug-link",
+      "argv": [
+        "/usr/bin/gcc",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc.o",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+        "-pthread",
+        "-lm",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-Debug-1",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "H15-gcc-Debug-64",
+      "argv": [
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/H15-gcc-Debug"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-rv64-fp-clang",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-fp-clang/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-fp-clang/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-rv64-no-fp",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-no-fp/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-no-fp/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-rv32",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv32/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv32/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-missing-compiler",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-missing-compiler/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-missing-compiler/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-non-riscv",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-non-riscv/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-non-riscv/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-non-linux",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-non-linux/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-non-linux/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-rv64-fp-gcc",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-fp-gcc/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-rv64-fp-gcc/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-failed-probe",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-failed-probe/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-failed-probe/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-probe-timeout",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-probe-timeout/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-probe-timeout/exec"
+      ],
+      "returncode": 0
+    },
+    {
+      "label": "lit-old-missing-compiler",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-old-missing-compiler/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-old-missing-compiler/exec"
+      ],
+      "returncode": 2
+    },
+    {
+      "label": "lit-ticket-c11",
+      "argv": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/pr-ready-main-v3-r2/H29/llvm/utils/lit/lit.py",
+        "-sv",
+        "-j",
+        "1",
+        "--no-progress-bar",
+        "-o",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-ticket-c11/lit-results.json",
+        "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-17-libomp-pr-review/results/validation-r2/lit-ticket-c11/exec"
+      ],
+      "returncode": 0
+    }
+  ],
+  "formatting": [
+    "H29",
+    "H36",
+    "H12",
+    "H14",
+    "H15"
+  ],
+  "native": [
+    {
+      "test": "H14",
+      "compiler": "clang",
+      "variant": "baseline",
+      "threshold": null,
+      "returncode": 1,
+      "output": "GNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=5/6\nGNU strict: cases=48 errors=8",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H14",
+      "compiler": "clang",
+      "variant": "Release",
+      "threshold": null,
+      "returncode": 0,
+      "output": "GNU strict: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "654dbf0223436d2af159925771cbc1d8158115c9def69baacc7f29f5252a2e18"
+    },
+    {
+      "test": "H14",
+      "compiler": "clang",
+      "variant": "Debug",
+      "threshold": null,
+      "returncode": 0,
+      "output": "GNU strict: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "a6a1141b996bddc078ae8a6d524d607d1c8ef9bebde0fe53a6441aa59ff8ca60"
+    },
+    {
+      "test": "H14",
+      "compiler": "gcc",
+      "variant": "baseline",
+      "threshold": null,
+      "returncode": 1,
+      "output": "GNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=5/6\nGNU strict failure: ull=0 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=5/6\nGNU strict failure: ull=1 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=5/6\nGNU strict: cases=48 errors=8",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H14",
+      "compiler": "gcc",
+      "variant": "Release",
+      "threshold": null,
+      "returncode": 0,
+      "output": "GNU strict: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "654dbf0223436d2af159925771cbc1d8158115c9def69baacc7f29f5252a2e18"
+    },
+    {
+      "test": "H14",
+      "compiler": "gcc",
+      "variant": "Debug",
+      "threshold": null,
+      "returncode": 0,
+      "output": "GNU strict: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H14-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "a6a1141b996bddc078ae8a6d524d607d1c8ef9bebde0fe53a6441aa59ff8ca60"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "baseline",
+      "threshold": 1,
+      "returncode": 1,
+      "output": "bounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=1 tasks=10/10 bad=1 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=2 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=2 tasks=10/10 bad=1 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=1 last=0/-1\ntaskloop bounds: cases=48 errors=30",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "baseline",
+      "threshold": 64,
+      "returncode": 1,
+      "output": "bounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=1 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=2 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=1 threads=2 tasks=10/10 bad=9 last=0/-1\ntaskloop bounds: cases=48 errors=36",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "Release",
+      "threshold": 1,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "d5b4db9ccfcd74540c139c884c918b62e028a58c38b3432ca02add3bee2db37c"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "Release",
+      "threshold": 64,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "d5b4db9ccfcd74540c139c884c918b62e028a58c38b3432ca02add3bee2db37c"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "Debug",
+      "threshold": 1,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "e66c89649fe24eb9c0609158560f7788f9a72ebac58a84b80467de31c8b2a7ee"
+    },
+    {
+      "test": "H15",
+      "compiler": "clang",
+      "variant": "Debug",
+      "threshold": 64,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "e66c89649fe24eb9c0609158560f7788f9a72ebac58a84b80467de31c8b2a7ee"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "baseline",
+      "threshold": 1,
+      "returncode": 1,
+      "output": "bounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=1 tasks=10/10 bad=1 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=2 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=2 tasks=10/10 bad=1 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=1 last=0/-1\ntaskloop bounds: cases=48 errors=30",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "baseline",
+      "threshold": 64,
+      "returncode": 1,
+      "output": "bounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=1 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=1 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=1 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=1 threads=1 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=0 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=0 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=0 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=0 threads=2 tasks=10/10 bad=9 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=4 last=0/-1\nbounds failure: start=1000 step=-3 n=53 grain=10 sched=2 strict=0 if=1 threads=2 tasks=10/10 bad=10 last=0/-1\nbounds failure: start=18446744073709551416 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=9223372036854775825 step=3 n=53 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=1 last=0/-1\nbounds failure: start=17 step=-3 n=60 grain=10 sched=1 strict=1 if=1 threads=2 tasks=6/6 bad=6 last=0/-1\nbounds failure: start=17 step=-3 n=53 grain=10 sched=1 strict=0 if=1 threads=2 tasks=5/5 bad=5 last=0/-1\nbounds failure: start=18446744073709551599 step=1 n=53 grain=10 sched=2 strict=1 if=1 threads=2 tasks=10/10 bad=9 last=0/-1\ntaskloop bounds: cases=48 errors=36",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/h12-current-main-refresh-r2/base/x86-build/openmp/runtime/src/libomp.so",
+      "library_sha256": "b3c44efd0d3108da699a6dc1d0ddc2668d8def24799a6d873038b0798ca1ab46"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "Release",
+      "threshold": 1,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "d5b4db9ccfcd74540c139c884c918b62e028a58c38b3432ca02add3bee2db37c"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "Release",
+      "threshold": 64,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Release/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "d5b4db9ccfcd74540c139c884c918b62e028a58c38b3432ca02add3bee2db37c"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "Debug",
+      "threshold": 1,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "e66c89649fe24eb9c0609158560f7788f9a72ebac58a84b80467de31c8b2a7ee"
+    },
+    {
+      "test": "H15",
+      "compiler": "gcc",
+      "variant": "Debug",
+      "threshold": 64,
+      "returncode": 0,
+      "output": "taskloop bounds: cases=48 errors=0",
+      "library": "/home/uiniu/CodeData/riscv-ai-platform/shared/artifacts/remaining-pr-build-v2-r1/H15-x86-Debug/build/openmp/runtime/src/libomp.so",
+      "library_sha256": "e66c89649fe24eb9c0609158560f7788f9a72ebac58a84b80467de31c8b2a7ee"
+    }
+  ],
+  "lit": [
+    {
+      "case": "rv64-fp-clang",
+      "target": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "rv64-no-fp",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "rv32",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "missing-compiler",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "non-riscv",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "non-linux",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "rv64-fp-gcc",
+      "target": "PASS",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "failed-probe",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "probe-timeout",
+      "target": "UNSUPPORTED",
+      "unrelated_test": "PASS"
+    },
+    {
+      "case": "old-missing-compiler",
+      "target": "CONFIG_ERROR",
+      "unrelated_test": "NOT_RUN"
+    },
+    {
+      "case": "ticket-c11",
+      "target": "PASS",
+      "unrelated_test": "PASS"
+    }
+  ],
+  "runtime_sources_unchanged": true,
+  "new_runtime_builds": 0,
+  "qemu_runs": 0,
+  "board_runs": 0
+}
