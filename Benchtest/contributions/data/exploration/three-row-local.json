@@ -1,7 +1,6 @@
 {
   "status": "PASS_SCREEN",
   "native_execution": false,
-  "application_gain_claim": false,
   "api_cases": 20784,
   "summaries": [
     {

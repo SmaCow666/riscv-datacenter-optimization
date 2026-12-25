@@ -1,19 +1,9 @@
-"""2x2 settlement: arm medians, five direct comparisons, and the layer interaction.
+"""Two QEMU builds crossed with two guest library configurations.
 
-Estimator conventions inherited unchanged from experiments/final-acceptance/analysis.py
-(sha256 47180e2ad59a08a928f750bfab95b96d8feae331a7f91a262643142fe8c9ce24) as reused by
-qemu-ab and system-line: median + MAD per arm, per-block paired effect 100*(1-cand/base),
-median of the block effects, paired bootstrap 10,000 draws seed 20261029 keeping sorted
-indices 249 and 9749, and the two order groups reported separately. No minimum-gain gate,
-no noise-derived rejection.
-
-Four arms in one Williams block (each unordered pair adjacent exactly twice, once in each
-direction):
-    A B D C / B C A D / C D B A / D A C B   repeated twice -> 8 blocks, 32 slots
-    A = official QEMU  + P0 (core libomp, B OpenBLAS)
-    B = official QEMU  + P4 (batch libomp, D OpenBLAS)
-    C = optimised QEMU + P0
-    D = optimised QEMU + P4
+Eight balanced blocks (ABDC, BCAD, CDBA, DACB, twice).
+A/B use the stock emulator and C/D use the optimized emulator.
+A/C use the baseline guest libraries and B/D use the optimized libraries.
+Report paired medians, MAD, and bootstrap intervals by metric.
 """
 import math
 import random
@@ -130,19 +120,8 @@ RATIO_TOLERANCE = 1e-9
 
 
 def interaction(slots, metric, draws=10000):
-    """I = (T_D * T_A) / (T_C * T_B): 1 independent, <1 synergy, >1 overlap.
-
-    Also reports the same question additively, because a ratio of times and a difference of
-    milliseconds answer different questions and the round must not pick one silently:
-    additive_delta = (D - C) - (B - A) is the change in the guest-layer effect when the
-    emulator layer changes. For a purely multiplicative, independent structure the additive
-    difference is *not* zero -- it is A * g_guest * g_qemu (two 10% gains leave 19%, not
-    20%), so a positive delta alone never means the layers overlap. The ratio decides; the
-    difference locates.
-
-    The verdict is not taken on differences inside RATIO_TOLERANCE of 1: a ratio of four
-    medians computed in floating point lands within ~1e-15 of 1 when the two layers really
-    are independent, and that rounding must not be read as overlap.
+    """Compare (D * A) / (C * B) with 1 using RATIO_TOLERANCE.
+    The additive difference (D - C) - (B - A) is in the original timing units.
     """
     table, blocks = _table(slots, metric)
     per_unit = 1e6 if unit_of(metric) == 'ms' else 1.0
@@ -185,9 +164,7 @@ def interaction(slots, metric, draws=10000):
         additive_delta=additive(medians), additive_delta_unit=unit_of(metric),
         additive_delta_bootstrap_95_percent=[deltas[249], deltas[9749]],
         arm_medians=medians, arm_median_unit=unit_of(metric),
-        note='ratio and additive delta come from the same 8 blocks; neither is derived from '
-             'history. additive_delta = A * g_guest * g_qemu for independent proportional '
-             'gains, so it is not an overlap indicator on its own',
+        note='Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu.',
     )
 
 

@@ -1,0 +1,263 @@
+--- /dev/null
++++ b/kernel/riscv64/index_first_rvv.h
+@@ -0,0 +1,23 @@
++/* Full chunks keep one logical index per lane. With more than one
++ * chunk the lowest numbered winning lane need not be the earliest
++ * match. Reduce the saved indices of exactly the winning lanes. */
++static inline BLASLONG first_extreme_index(UINT_V_T indices, MASK_T winners,
++                                          size_t vl, size_t processed)
++{
++#ifdef RISCV_0p10_INTRINSICS
++    /* Keep the existing T-Head intrinsic path. */
++    UINT_V_T compressed;
++    compressed = VCOMPRESS(indices, winners, vl);
++    return VMV_X(compressed);
++#else
++    if (processed == vl)
++        return __riscv_vfirst(winners, vl);
++#ifdef DOUBLE
++    vuint64m1_t seed = __riscv_vmv_v_x_u64m1(~(uint64_t)0, 1);
++    return __riscv_vmv_x_s_u64m1_u64(__riscv_vredminu(winners, indices, seed, vl));
++#else
++    vuint32m1_t seed = __riscv_vmv_v_x_u32m1(~(uint32_t)0, 1);
++    return __riscv_vmv_x_s_u32m1_u32(__riscv_vredminu(winners, indices, seed, vl));
++#endif
++#endif
++}
+--- a/kernel/riscv64/iamax_vector.c
++++ b/kernel/riscv64/iamax_vector.c
+@@ -90,6 +90,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -125,9 +127,7 @@
+                 v_res = VFREDMAXVS_FLOAT(v_max, v_res, gvl);
+                 maxf = EXTRACT_FLOAT(v_res);
+                 mask = VMFGEVF_FLOAT(v_max, maxf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_max_index, mask, gvl);
+-                max_index = VMV_X(compressed);
++                max_index = first_extreme_index(v_max_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+@@ -170,9 +170,7 @@
+                 v_res = VFREDMAXVS_FLOAT(v_max, v_res, gvl);
+                 maxf = EXTRACT_FLOAT(v_res);
+                 mask = VMFGEVF_FLOAT(v_max, maxf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_max_index, mask, gvl);
+-                max_index = VMV_X(compressed);
++                max_index = first_extreme_index(v_max_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+--- a/kernel/riscv64/iamin_vector.c
++++ b/kernel/riscv64/iamin_vector.c
+@@ -94,6 +94,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -128,9 +130,7 @@
+                 v_res = VFREDMINVS_FLOAT(v_min, v_res, gvl);
+                 minf = EXTRACT_FLOAT(v_res);
+                 mask = VMFLEVF_FLOAT(v_min, minf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_min_index, mask, gvl);
+-                min_index = VMV_X(compressed);
++                min_index = first_extreme_index(v_min_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+@@ -174,9 +174,7 @@
+                 v_res = VFREDMINVS_FLOAT(v_min, v_res, gvl);
+                 minf = EXTRACT_FLOAT(v_res);
+                 mask = VMFLEVF_FLOAT(v_min, minf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_min_index, mask, gvl);
+-                min_index = VMV_X(compressed);
++                min_index = first_extreme_index(v_min_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+--- a/kernel/riscv64/imax_vector.c
++++ b/kernel/riscv64/imax_vector.c
+@@ -92,6 +92,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -125,9 +127,7 @@
+                 v_res = VFREDMAXVS_FLOAT(v_max, v_res, gvl);
+                 maxf = EXTRACT_FLOAT(v_res);
+                 mask = VMFGEVF_FLOAT(v_max, maxf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_max_index, mask, gvl);
+-                max_index = VMV_X(compressed);
++                max_index = first_extreme_index(v_max_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+@@ -169,9 +169,7 @@
+                 v_res = VFREDMAXVS_FLOAT(v_max, v_res, gvl);
+                 maxf = EXTRACT_FLOAT(v_res);
+                 mask = VMFGEVF_FLOAT(v_max, maxf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_max_index, mask, gvl);
+-                max_index = VMV_X(compressed);
++                max_index = first_extreme_index(v_max_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+--- a/kernel/riscv64/imin_vector.c
++++ b/kernel/riscv64/imin_vector.c
+@@ -92,6 +92,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -125,9 +127,7 @@
+                 v_res = VFREDMINVS_FLOAT(v_min, v_res, gvl);
+                 minf = EXTRACT_FLOAT(v_res);
+                 mask = VMFLEVF_FLOAT(v_min, minf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_min_index, mask, gvl);
+-                min_index = VMV_X(compressed);
++                min_index = first_extreme_index(v_min_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+@@ -169,9 +169,7 @@
+                 v_res = VFREDMINVS_FLOAT(v_min, v_res, gvl);
+                 minf = EXTRACT_FLOAT(v_res);
+                 mask = VMFLEVF_FLOAT(v_min, minf, gvl);
+-                UINT_V_T compressed;
+-                compressed = VCOMPRESS(v_min_index, mask, gvl);
+-                min_index = VMV_X(compressed);
++                min_index = first_extreme_index(v_min_index, mask, gvl, j);
+ 
+                 if(j < n){
+                         gvl = VSETVL(n-j);
+--- a/kernel/riscv64/izamax_vector.c
++++ b/kernel/riscv64/izamax_vector.c
+@@ -100,6 +100,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -141,9 +143,7 @@
+         v_res = VFREDMAXVS_FLOAT(v_max, v_res, gvl);
+         maxf = EXTRACT_FLOAT(v_res);
+         mask = VMFGEVF_FLOAT(v_max, maxf, gvl);
+-        UINT_V_T compressed;
+-        compressed = VCOMPRESS(v_max_index, mask, gvl);
+-        max_index = VMV_X(compressed);
++        max_index = first_extreme_index(v_max_index, mask, gvl, j);
+ 
+         if(j < n){
+                 gvl = VSETVL(n-j);
+--- a/kernel/riscv64/izamin_vector.c
++++ b/kernel/riscv64/izamin_vector.c
+@@ -100,6 +100,8 @@
+ #endif
+ 
+ 
++#include "index_first_rvv.h"
++
+ BLASLONG CNAME(BLASLONG n, FLOAT *x, BLASLONG inc_x)
+ {
+         BLASLONG i=0, j=0;
+@@ -142,9 +144,7 @@
+         v_res = VFREDMINVS_FLOAT(v_min, v_res, gvl);
+         minf = EXTRACT_FLOAT(v_res);
+         mask = VMFLEVF_FLOAT(v_min, minf, gvl);
+-        UINT_V_T compressed;
+-        compressed = VCOMPRESS(v_min_index, mask, gvl);
+-        min_index = VMV_X(compressed);
++        min_index = first_extreme_index(v_min_index, mask, gvl, j);
+ 
+         if(j < n){
+                 gvl = VSETVL(n-j);
+--- a/utest/test_ismin.c
++++ b/utest/test_ismin.c
+@@ -89,3 +89,58 @@
+   ASSERT_EQUAL(9, index);
+ }
+ #endif
++
++/* The first tied value is in lane 1 of the first chunk. A later
++ * match is in lane 0 for the common RVV vector lengths. */
++#if defined(CORE_RISCV64_ZVL256B)
++#ifdef BUILD_SINGLE
++CTEST(index_tie, real_single) {
++    float x[1024];
++    blasint n = 1024, inc = 1, i;
++    for (i = 0; i < n; ++i) x[i] = 1;
++    x[1] = x[512] = 2;
++    ASSERT_EQUAL(2, BLASFUNC(isamax)(&n, x, &inc));
++    ASSERT_EQUAL(2, BLASFUNC(ismax)(&n, x, &inc));
++    x[1] = x[512] = 0;
++    ASSERT_EQUAL(2, BLASFUNC(isamin)(&n, x, &inc));
++    ASSERT_EQUAL(2, BLASFUNC(ismin)(&n, x, &inc));
++}
++#endif
++#ifdef BUILD_DOUBLE
++CTEST(index_tie, real_double) {
++    double x[2048];
++    blasint n = 1024, inc = 2, i;
++    for (i = 0; i < n * inc; ++i) x[i] = 1;
++    x[2] = x[1024] = 2;
++    ASSERT_EQUAL(2, BLASFUNC(idamax)(&n, x, &inc));
++    ASSERT_EQUAL(2, BLASFUNC(idmax)(&n, x, &inc));
++    x[2] = x[1024] = 0;
++    ASSERT_EQUAL(2, BLASFUNC(idamin)(&n, x, &inc));
++    ASSERT_EQUAL(2, BLASFUNC(idmin)(&n, x, &inc));
++}
++#endif
++#ifdef BUILD_COMPLEX
++CTEST(index_tie, complex_single) {
++    float x[2048];
++    blasint n = 1024, inc = 1, i;
++    for (i = 0; i < 2 * n; ++i) x[i] = 1;
++    x[3] = -2;
++    x[1024] = 2;
++    ASSERT_EQUAL(2, BLASFUNC(icamax)(&n, x, &inc));
++    x[3] = x[1024] = 0;
++    ASSERT_EQUAL(2, BLASFUNC(icamin)(&n, x, &inc));
++}
++#endif
++#ifdef BUILD_COMPLEX16
++CTEST(index_tie, complex_double) {
++    double x[2048];
++    blasint n = 1024, inc = 1, i;
++    for (i = 0; i < 2 * n; ++i) x[i] = 1;
++    x[3] = -2;
++    x[1024] = 2;
++    ASSERT_EQUAL(2, BLASFUNC(izamax)(&n, x, &inc));
++    x[3] = x[1024] = 0;
++    ASSERT_EQUAL(2, BLASFUNC(izamin)(&n, x, &inc));
++}
++#endif
++#endif

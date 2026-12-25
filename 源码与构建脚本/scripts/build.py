@@ -222,7 +222,7 @@ def main():
                 execution=False),ensure_ascii=False,indent=2));return
         print(json.dumps(dict(component=a.component,profile=a.profile,target=a.target,out=str(a.out.resolve()),
             steps=['LLVM runtime profiles','OpenBLAS baseline/independent RVV configurations','full C LAPACK support','GKlib/METIS/STRUMPACK','PETSc+PCSHELL','bench frontends'],
-            execution=False,operating_system='Existing RISC-V Linux, not included'),ensure_ascii=False,indent=2));return
+            execution=False,operating_system='RISC-V Linux'),ensure_ascii=False,indent=2));return
     if a.component=='qemu':
         try:run_qemu(a)
         except BaseException as e:

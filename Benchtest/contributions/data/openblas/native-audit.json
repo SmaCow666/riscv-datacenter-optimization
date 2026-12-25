@@ -1906,13 +1906,11 @@
   ],
   "checksum_status_words": {
     "input-checksums.log": [
-      "\u6210\u529f"
+      "成功"
     ],
     "final-input-checksums.log": [
-      "\u6210\u529f"
+      "成功"
     ]
   },
-  "target256": "TESTED",
-  "publication": "not submitted",
-  "contributions": "PENDING_RECORD_UPDATE_AFTER_NATIVE_RETURN"
+  "target256": "TESTED"
 }

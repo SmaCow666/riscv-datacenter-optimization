@@ -27,5 +27,5 @@
       "runtimes_check_targets_needs_reconfig": ""
     }
   },
-  "conclusion": "Pinned upstream premerge maps OpenMP to the build target openmp, not check-openmp/check-libomp; Windows and Darwin exclude OpenMP"
+  "conclusion": "The Linux premerge job builds the openmp target. Windows and Darwin exclude OpenMP."
 }

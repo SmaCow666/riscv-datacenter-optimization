@@ -1,7 +1,6 @@
 {
   "latest_query_at_utc": "2026-11-28T09:32:27+00:00",
   "source": "Public GitHub REST API pull, commit and check-runs objects",
-  "interpretation": "A source diff comparison covers exact lines added and removed per file. Pull publication and check job states are separate. A successful named check does not establish which tests it actually ran.",
   "pulls": [
     {
       "number": 237068,

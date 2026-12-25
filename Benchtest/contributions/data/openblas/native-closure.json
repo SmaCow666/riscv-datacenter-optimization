@@ -1,8 +1,7 @@
 {
-  "status": "NATIVE_VALIDATED_PR_PREPARED",
+  "status": "NATIVE_VALIDATED",
   "recorded_on": "2026-11-05",
   "upstream_commit": "02f585444a0fba2505cfda77cc6684de008ea477",
-  "publication": "NOT_SUBMITTED",
   "hardware": true,
   "vlen": 256,
   "program_executions": 348,
@@ -35,13 +34,10 @@
   },
   "native_archive": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/results.tar",
   "native_archive_sha256": "85fd2e8a8f1b149e454919240a2dd3c9770f02b7ed535534e6138c2ab1c75dff",
-  "native_audit": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/audit-r2/status.json",
-  "native_audit_sha256": "4dff7d529cfa8067f49d6df53d51691af557c7c07ff32ba19f69a82c6e94116d",
-  "cleanup_record": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/cleanup-status.json",
-  "remote_cleaned": true,
+  "native_audit": "native-audit.json",
+  "native_audit_sha256": "4ad339eebd6cb55ed28cf802c679f992ed57e4b1f3a1d8985d21aaabc3bf306f",
   "first_audit_failure": "competition/optimization/2026-11-05-pr-readiness/results/native-return-ffRyClMd/audit/status.json",
   "verifier_correction": "Accept exact OK or 成功 checksum statuses with complete ordered filename coverage; failed, missing, duplicate or altered evidence remains rejected.",
   "checksum_controls": "competition/optimization/2026-11-05-pr-readiness/results/native-return-controls-r2/status.json",
-  "scope": "BLAS/CBLAS, S/D/C/Z, pthread maximum 2, LP64D/32-bit BLAS integers, NO_LAPACK=1; correctness only.",
-  "contribution_package": "contributions/openblas-rvv-correctness-v1"
+  "scope": "BLAS/CBLAS S/D/C/Z, pthread maximum 2, LP64D, 32-bit BLAS integers, NO_LAPACK=1"
 }

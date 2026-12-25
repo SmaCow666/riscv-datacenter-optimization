@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute the three archived Jupiter comparisons without starting a workload."""
+"""Recompute the Jupiter timings and check the archived numerical results."""
 
 import argparse
 import hashlib
@@ -67,8 +67,11 @@ def verify(case):
 def main():
     cases = json.loads((ROOT / "index.json").read_text(encoding="utf-8"))
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--case", choices=("all", *(case["id"] for case in cases)), default="all")
+    parser.add_argument("--case", choices=("all", "native-stack", *(case["id"] for case in cases)), default="all")
     args = parser.parse_args()
+    if args.case in ("all", "native-stack"):
+        import native_stack
+        native_stack.verify()
     for case in cases:
         if args.case in ("all", case["id"]):
             verify(case)

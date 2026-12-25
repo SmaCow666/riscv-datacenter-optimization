@@ -2,6 +2,7 @@
 """Build the RVV contribution checks and, optionally, stage the STRUMPACK caller."""
 
 import argparse
+import json
 import os
 from pathlib import Path
 import platform
@@ -20,24 +21,48 @@ def build(out, clang, gcc, cross):
     target = (["--target=riscv64-linux-gnu", "--gcc-toolchain=/usr", "--sysroot=/",
                "-isystem", "/usr/riscv64-linux-gnu/include"] if cross else [])
     common = ["-O2", "-std=gnu11", "-Wall", "-Wextra", "-Werror"]
-    for name, source in (("m4", "front-update.c"), ("wide", "front-refined.c")):
+    target += ["-march=rv64gcv_zvl256b", "-mabi=lp64d"]
+    for name, sources, flags in (
+            ("m4", ["front-update.c"], []),
+            ("wide", ["front-refined.c"], []),
+            ("small", ["front-refined.c", "backward-small.c"], ["-DSTORE_INTERMEDIATE"]),
+            ("expanded", ["front-refined.c", "backward.c"], ["-DKEEP_SMALL"]),
+            ("small-vector", ["front-refined.c", "backward.c"], ["-DSMALL_ONLY"]),
+            ("both", ["front-refined.c", "backward.c"], [])):
         target_dir = out / name
         target_dir.mkdir()
-        subprocess.run([*clang, *target, "-march=rv64gcv_zvl256b", "-mabi=lp64d", *common,
+        subprocess.run([*clang, *target, *common, *flags,
                         "-fPIC", "-shared", "-fvisibility=hidden", "-Wl,-z,defs",
-                        f"-Wl,-soname,{SONAME}", str(FRONT / source), "-ldl",
+                        f"-Wl,-soname,{SONAME}", *(str(FRONT / src) for src in sources), "-ldl",
                         "-o", str(target_dir / SONAME)], check=True)
-    for src, exe in (("replay-short.c", "replay-short"), ("check-wide.c", "check-wide"),
-                     ("check-asum.c", "check-asum")):
-        subprocess.run([*gcc, *common, str(BENCH / "tests" / src), "-ldl", "-lm",
+    tests = BENCH / "tests"
+    shapes = json.loads((tests / "shapes.json").read_text(encoding="utf-8"))["seen"]
+    with (out / "shapes.h").open("w", encoding="ascii") as header:
+        for row in shapes:
+            header.write("{%d,%d,%d},\n" % (row["n"], row["m"], row["calls"]))
+    subprocess.run([*clang, *target, *common, "-fno-vectorize", "-fno-slp-vectorize",
+                    "-I", str(out), str(tests / "check-backward.c"), "-ldl", "-lm",
+                    "-o", str(out / "check-backward")], check=True)
+    for src, exe, flags in (("replay-short.c", "replay-short", []),
+                            ("check-wide.c", "check-wide", []),
+                            ("check-asum.c", "check-asum", []),
+                            ("check-index-stride.c", "check-index-stride", []),
+                            ("check-nrm2-stride.c", "check-snrm2-stride", []),
+                            ("check-nrm2-stride.c", "check-dnrm2-stride", ["-DDOUBLE"])):
+        subprocess.run([*gcc, *common, *flags, str(tests / src), "-ldl", "-lm",
                         "-o", str(out / exe)], check=True)
 
 
 def stage_caller(out, variant):
     staged = out / "strumpack-source"
-    patch = SOURCE / "patches/contributions/performance/01-front-caller.patch"
+    patches = SOURCE / "patches/contributions/performance"
     shutil.copytree(SOURCE / "vendor/strumpack", staged, symlinks=True)
-    subprocess.run(["patch", "--batch", "--fuzz=0", "-p1", "-i", str(patch)], cwd=staged, check=True)
+    series = ["01-front-caller.patch"]
+    if variant == "both":
+        series.append("03-backward-caller.patch")
+    for name in series:
+        subprocess.run(["patch", "--batch", "--fuzz=0", "-p1", "-i", str(patches / name)],
+                       cwd=staged, check=True)
     shutil.copy2(FRONT / "front-update.h", staged / "src/sparse/fronts/front-update.h")
     companion = "$" + "{RVV_FRONT_COMPANION}"
     with (staged / "CMakeLists.txt").open("a", encoding="utf-8") as stream:
@@ -58,7 +83,7 @@ def main():
     parser.add_argument("--target", choices=("native", "riscv-cross"), default="native")
     parser.add_argument("--clang", default=os.environ.get("CC", "clang"))
     parser.add_argument("--gcc")
-    parser.add_argument("--stage-caller", choices=("m4", "wide"))
+    parser.add_argument("--stage-caller", choices=("m4", "wide", "both"))
     args = parser.parse_args()
     cross = args.target == "riscv-cross"
     if not cross and (platform.system() != "Linux" or platform.machine() != "riscv64"):

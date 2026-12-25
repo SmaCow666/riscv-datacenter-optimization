@@ -1,0 +1,822 @@
+--- _ZNK9strumpack5FrontIdiE16bwd_solve_phase2ERNS_11DenseMatrixIdEES4_PS3_ii-before
++++ _ZNK9strumpack5FrontIdiE16bwd_solve_phase2ERNS_11DenseMatrixIdEES4_PS3_ii-after
+@@ -12,3 +12,2 @@
+     #dbg_assign(i1 poison, !48246, !DIExpression(), !48255, ptr %CB26, !DIExpression(), !48256)
+-  %0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @67), !dbg !48257
+     #dbg_value(ptr %this, !48235, !DIExpression(), !48250)
+@@ -22,4 +21,4 @@
+     #dbg_assign(i32 %task_depth, !48240, !DIExpression(), !48264, ptr %task_depth.addr, !DIExpression(), !48250)
+-  %1 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !48265, !tbaa !18854
+-  %cmp = icmp slt i32 %task_depth, %1, !dbg !48266
++  %rv.local.1 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !48265, !tbaa !18854
++  %cmp = icmp slt i32 %task_depth, %rv.local.1, !dbg !48266
+   %lchild_ = getelementptr inbounds nuw i8, ptr %this, i64 48, !dbg !48267
+@@ -31,4 +30,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !48278)
+-  %2 = load ptr, ptr %lchild_, align 8, !dbg !48280, !tbaa !20604
+-  %cmp.i.not = icmp eq ptr %2, null, !dbg !48283
++  %rv.local.2 = load ptr, ptr %lchild_, align 8, !dbg !48280, !tbaa !20604
++  %cmp.i.not = icmp eq ptr %rv.local.2, null, !dbg !48283
+   br i1 %cmp, label %if.then, label %if.else, !dbg !48266
+@@ -36,2 +35,3 @@
+ if.then:                                          ; preds = %entry
++  %rv.local.0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @67), !dbg !48257
+   br i1 %cmp.i.not, label %if.end, label %if.then2, !dbg !48284
+@@ -39,21 +39,21 @@
+ if.then2:                                         ; preds = %if.then
+-  %sub = add nsw i32 %1, -1, !dbg !48285
++  %sub = add nsw i32 %rv.local.1, -1, !dbg !48285
+   %cmp3.not = icmp slt i32 %task_depth, %sub, !dbg !48286
+-  %3 = select i1 %cmp3.not, i32 0, i32 2, !dbg !48287
+-  %4 = tail call ptr @__kmpc_omp_task_alloc(ptr nonnull @67, i32 %0, i32 %3, i64 80, i64 48, ptr nonnull @.omp_task_entry..51), !dbg !48287
+-  %5 = load ptr, ptr %4, align 8, !dbg !48287, !tbaa !48288
+-  store ptr %this, ptr %5, align 8, !dbg !48287, !tbaa !20604
+-  %agg.captured.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 8, !dbg !48287
++  %rv.local.3 = select i1 %cmp3.not, i32 0, i32 2, !dbg !48287
++  %rv.local.4 = tail call ptr @__kmpc_omp_task_alloc(ptr nonnull @67, i32 %rv.local.0, i32 %rv.local.3, i64 80, i64 48, ptr nonnull @.omp_task_entry..51), !dbg !48287
++  %rv.local.5 = load ptr, ptr %rv.local.4, align 8, !dbg !48287, !tbaa !48288
++  store ptr %this, ptr %rv.local.5, align 8, !dbg !48287, !tbaa !20604
++  %agg.captured.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 8, !dbg !48287
+   store ptr %y, ptr %agg.captured.sroa.2.0..sroa_idx, align 8, !dbg !48287, !tbaa !21204
+-  %agg.captured.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 16, !dbg !48287
++  %agg.captured.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 16, !dbg !48287
+   store ptr %work.addr, ptr %agg.captured.sroa.3.0..sroa_idx, align 8, !dbg !48287, !tbaa !47484
+-  %agg.captured.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 24, !dbg !48287
++  %agg.captured.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 24, !dbg !48287
+   store ptr %yupd, ptr %agg.captured.sroa.4.0..sroa_idx, align 8, !dbg !48287, !tbaa !21204
+-  %agg.captured.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 32, !dbg !48287
++  %agg.captured.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 32, !dbg !48287
+   store ptr %etree_level.addr, ptr %agg.captured.sroa.5.0..sroa_idx, align 8, !dbg !48287, !tbaa !19681
+-  %agg.captured.sroa.6.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 40, !dbg !48287
++  %agg.captured.sroa.6.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 40, !dbg !48287
+   store ptr %task_depth.addr, ptr %agg.captured.sroa.6.0..sroa_idx, align 8, !dbg !48287, !tbaa !19681
+-  %6 = getelementptr inbounds nuw i8, ptr %4, i64 16, !dbg !48287
+-  store i32 0, ptr %6, align 8, !dbg !48287, !tbaa !48291
+-  %7 = call i32 @__kmpc_omp_task(ptr nonnull @67, i32 %0, ptr nonnull %4), !dbg !48287
++  %rv.local.6 = getelementptr inbounds nuw i8, ptr %rv.local.4, i64 16, !dbg !48287
++  store i32 0, ptr %rv.local.6, align 8, !dbg !48287, !tbaa !48291
++  %rv.local.7 = call i32 @__kmpc_omp_task(ptr nonnull @67, i32 %rv.local.0, ptr nonnull %rv.local.4), !dbg !48287
+   br label %if.end, !dbg !48292
+@@ -65,4 +65,4 @@
+     #dbg_value(ptr %rchild_, !21833, !DIExpression(), !48299)
+-  %8 = load ptr, ptr %rchild_, align 8, !dbg !48301, !tbaa !20604
+-  %cmp.i58.not = icmp eq ptr %8, null, !dbg !48302
++  %rv.local.8 = load ptr, ptr %rchild_, align 8, !dbg !48301, !tbaa !20604
++  %cmp.i58.not = icmp eq ptr %rv.local.8, null, !dbg !48302
+   br i1 %cmp.i58.not, label %if.end9, label %if.then5, !dbg !48293
+@@ -70,21 +70,21 @@
+ if.then5:                                         ; preds = %if.end
+-  %9 = load i32, ptr %task_depth.addr, align 4, !dbg !48303, !tbaa !18854
+-  %10 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !48305, !tbaa !18854
+-  %sub7 = add nsw i32 %10, -1, !dbg !48306
+-  %cmp8.not = icmp slt i32 %9, %sub7, !dbg !48307
+-  %11 = select i1 %cmp8.not, i32 0, i32 2, !dbg !48308
+-  %12 = call ptr @__kmpc_omp_task_alloc(ptr nonnull @69, i32 %0, i32 %11, i64 112, i64 40, ptr nonnull @.omp_task_entry..54), !dbg !48308
+-  %13 = load ptr, ptr %12, align 8, !dbg !48308, !tbaa !47502
+-  store ptr %this, ptr %13, align 8, !dbg !48308, !tbaa !20604
+-  %agg.captured6.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 8, !dbg !48308
++  %rv.local.9 = load i32, ptr %task_depth.addr, align 4, !dbg !48303, !tbaa !18854
++  %rv.local.10 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !48305, !tbaa !18854
++  %sub7 = add nsw i32 %rv.local.10, -1, !dbg !48306
++  %cmp8.not = icmp slt i32 %rv.local.9, %sub7, !dbg !48307
++  %rv.local.11 = select i1 %cmp8.not, i32 0, i32 2, !dbg !48308
++  %rv.local.12 = call ptr @__kmpc_omp_task_alloc(ptr nonnull @69, i32 %rv.local.0, i32 %rv.local.11, i64 112, i64 40, ptr nonnull @.omp_task_entry..54), !dbg !48308
++  %rv.local.13 = load ptr, ptr %rv.local.12, align 8, !dbg !48308, !tbaa !47502
++  store ptr %this, ptr %rv.local.13, align 8, !dbg !48308, !tbaa !20604
++  %agg.captured6.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 8, !dbg !48308
+   store ptr %y, ptr %agg.captured6.sroa.2.0..sroa_idx, align 8, !dbg !48308, !tbaa !21204
+-  %agg.captured6.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 16, !dbg !48308
++  %agg.captured6.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 16, !dbg !48308
+   store ptr %yupd, ptr %agg.captured6.sroa.3.0..sroa_idx, align 8, !dbg !48308, !tbaa !21204
+-  %agg.captured6.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 24, !dbg !48308
++  %agg.captured6.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 24, !dbg !48308
+   store ptr %etree_level.addr, ptr %agg.captured6.sroa.4.0..sroa_idx, align 8, !dbg !48308, !tbaa !19681
+-  %agg.captured6.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 32, !dbg !48308
++  %agg.captured6.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 32, !dbg !48308
+   store ptr %task_depth.addr, ptr %agg.captured6.sroa.5.0..sroa_idx, align 8, !dbg !48308, !tbaa !19681
+-  %14 = getelementptr inbounds nuw i8, ptr %12, i64 16, !dbg !48308
+-  store i32 0, ptr %14, align 8, !dbg !48308, !tbaa !47509
+-  %15 = call i32 @__kmpc_omp_task(ptr nonnull @69, i32 %0, ptr nonnull %12), !dbg !48308
++  %rv.local.14 = getelementptr inbounds nuw i8, ptr %rv.local.12, i64 16, !dbg !48308
++  store i32 0, ptr %rv.local.14, align 8, !dbg !48308, !tbaa !47509
++  %rv.local.15 = call i32 @__kmpc_omp_task(ptr nonnull @69, i32 %rv.local.0, ptr nonnull %rv.local.12), !dbg !48308
+   br label %if.end9, !dbg !48309
+@@ -92,3 +92,3 @@
+ if.end9:                                          ; preds = %if.then5, %if.end
+-  %16 = call i32 @__kmpc_omp_taskwait(ptr nonnull @71, i32 %0), !dbg !48310
++  %rv.local.16 = call i32 @__kmpc_omp_taskwait(ptr nonnull @71, i32 %rv.local.0), !dbg !48310
+   br label %if.end45, !dbg !48311
+@@ -103,14 +103,14 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !48318)
+-    #dbg_value(ptr %2, !21209, !DIExpression(), !48320)
+-  %upd_.i = getelementptr inbounds nuw i8, ptr %2, i64 24, !dbg !48322
++    #dbg_value(ptr %rv.local.2, !21209, !DIExpression(), !48320)
++  %upd_.i = getelementptr inbounds nuw i8, ptr %rv.local.2, i64 24, !dbg !48322
+     #dbg_value(ptr %upd_.i, !18865, !DIExpression(), !48323)
+-  %_M_finish.i.i = getelementptr inbounds nuw i8, ptr %2, i64 32, !dbg !48325
+-  %17 = load ptr, ptr %_M_finish.i.i, align 8, !dbg !48325, !tbaa !18872
+-  %18 = load ptr, ptr %upd_.i, align 8, !dbg !48326, !tbaa !18224
++  %_M_finish.i.i = getelementptr inbounds nuw i8, ptr %rv.local.2, i64 32, !dbg !48325
++  %rv.local.17 = load ptr, ptr %_M_finish.i.i, align 8, !dbg !48325, !tbaa !18872
++  %rv.local.18 = load ptr, ptr %upd_.i, align 8, !dbg !48326, !tbaa !18224
+     #dbg_value(ptr %y, !21065, !DIExpression(), !48327)
+   %cols_.i = getelementptr inbounds nuw i8, ptr %y, i64 24, !dbg !48329
+-  %19 = load i64, ptr %cols_.i, align 8, !dbg !48329, !tbaa !21075
++  %rv.local.19 = load i64, ptr %cols_.i, align 8, !dbg !48329, !tbaa !21075
+     #dbg_value(ptr %CB, !21222, !DIExpression(), !48330)
+-    #dbg_value(!DIArgList(ptr %17, ptr %18), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48330)
+-    #dbg_value(i64 %19, !21226, !DIExpression(), !48330)
++    #dbg_value(!DIArgList(ptr %rv.local.17, ptr %rv.local.18), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48330)
++    #dbg_value(i64 %rv.local.19, !21226, !DIExpression(), !48330)
+     #dbg_value(ptr %work, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !48330)
+@@ -122,10 +122,10 @@
+   %data_.i.i = getelementptr inbounds nuw i8, ptr %work, i64 48, !dbg !48334
+-  %20 = load ptr, ptr %data_.i.i, align 8, !dbg !48334, !tbaa !21245
++  %rv.local.20 = load ptr, ptr %data_.i.i, align 8, !dbg !48334, !tbaa !21245
+   %ld_.i.i = getelementptr inbounds nuw i8, ptr %work, i64 72, !dbg !48335
+-  %21 = load i64, ptr %ld_.i.i, align 8, !dbg !48335, !tbaa !21247
++  %rv.local.21 = load i64, ptr %ld_.i.i, align 8, !dbg !48335, !tbaa !21247
+     #dbg_value(ptr %CB, !21248, !DIExpression(), !48336)
+-    #dbg_value(!DIArgList(ptr %17, ptr %18), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48336)
+-    #dbg_value(i64 %19, !21252, !DIExpression(), !48336)
+-    #dbg_value(!DIArgList(ptr %20, i64 %21, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
+-    #dbg_value(i64 %21, !21254, !DIExpression(), !48336)
++    #dbg_value(!DIArgList(ptr %rv.local.17, ptr %rv.local.18), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48336)
++    #dbg_value(i64 %rv.local.19, !21252, !DIExpression(), !48336)
++    #dbg_value(!DIArgList(ptr %rv.local.20, i64 %rv.local.21, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
++    #dbg_value(i64 %rv.local.21, !21254, !DIExpression(), !48336)
+   invoke void @_ZN9strumpack11DenseMatrixIdEC2Ev(ptr noundef nonnull align 8 dereferenceable(40) %CB)
+@@ -134,6 +134,6 @@
+ terminate.lpad.i.i:                               ; preds = %if.then12
+-  %22 = landingpad { ptr, i32 }
++  %rv.local.22 = landingpad { ptr, i32 }
+           catch ptr null, !dbg !48338
+-  %23 = extractvalue { ptr, i32 } %22, 0, !dbg !48338
+-  call void @__clang_call_terminate(ptr %23) #29, !dbg !48338
++  %rv.local.23 = extractvalue { ptr, i32 } %rv.local.22, 0, !dbg !48338
++  call void @__clang_call_terminate(ptr %rv.local.23) #29, !dbg !48338
+   unreachable, !dbg !48338
+@@ -141,6 +141,6 @@
+ _ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit: ; preds = %if.then12
+-  %sub.ptr.lhs.cast.i.i = ptrtoint ptr %17 to i64, !dbg !48339
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %18), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48330)
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %18), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48336)
+-  %sub.ptr.rhs.cast.i.i = ptrtoint ptr %18 to i64, !dbg !48339
++  %sub.ptr.lhs.cast.i.i = ptrtoint ptr %rv.local.17 to i64, !dbg !48339
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %rv.local.18), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48330)
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %rv.local.18), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48336)
++  %sub.ptr.rhs.cast.i.i = ptrtoint ptr %rv.local.18 to i64, !dbg !48339
+     #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, i64 %sub.ptr.rhs.cast.i.i), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48330)
+@@ -154,5 +154,5 @@
+     #dbg_value(i64 %conv, !21251, !DIExpression(), !48336)
+-    #dbg_value(!DIArgList(ptr %20, i64 %21, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
+-    #dbg_value(!DIArgList(ptr %20, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
+-    #dbg_value(ptr %20, !21253, !DIExpression(), !48336)
++    #dbg_value(!DIArgList(ptr %rv.local.20, i64 %rv.local.21, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
++    #dbg_value(!DIArgList(ptr %rv.local.20, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48336)
++    #dbg_value(ptr %rv.local.20, !21253, !DIExpression(), !48336)
+   store ptr getelementptr inbounds nuw inrange(-16, 56) (i8, ptr @_ZTVN9strumpack18DenseMatrixWrapperIdEE, i64 16), ptr %CB, align 8, !dbg !48341, !tbaa !18168, !DIAssignID !48342
+@@ -160,4 +160,4 @@
+   %data_.i6.i = getelementptr inbounds nuw i8, ptr %CB, i64 8, !dbg !48343
+-  store ptr %20, ptr %data_.i6.i, align 8, !dbg !48344, !tbaa !21245, !DIAssignID !48345
+-    #dbg_assign(ptr %20, !48241, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !48345, ptr %data_.i6.i, !DIExpression(), !48254)
++  store ptr %rv.local.20, ptr %data_.i6.i, align 8, !dbg !48344, !tbaa !21245, !DIAssignID !48345
++    #dbg_assign(ptr %rv.local.20, !48241, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !48345, ptr %data_.i6.i, !DIExpression(), !48254)
+   %rows_.i.i = getelementptr inbounds nuw i8, ptr %CB, i64 16, !dbg !48346
+@@ -166,5 +166,5 @@
+   %cols_.i.i = getelementptr inbounds nuw i8, ptr %CB, i64 24, !dbg !48349
+-  store i64 %19, ptr %cols_.i.i, align 8, !dbg !48350, !tbaa !21075, !DIAssignID !48351
+-    #dbg_assign(i64 %19, !48241, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !48351, ptr %cols_.i.i, !DIExpression(), !48254)
+-  %.sroa.speculated.i.i = call i64 @llvm.umax.i64(i64 %21, i64 1), !dbg !48352
++  store i64 %rv.local.19, ptr %cols_.i.i, align 8, !dbg !48350, !tbaa !21075, !DIAssignID !48351
++    #dbg_assign(i64 %rv.local.19, !48241, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !48351, ptr %cols_.i.i, !DIExpression(), !48254)
++  %.sroa.speculated.i.i = call i64 @llvm.umax.i64(i64 %rv.local.21, i64 1), !dbg !48352
+   %ld_.i7.i = getelementptr inbounds nuw i8, ptr %CB, i64 32, !dbg !48353
+@@ -175,4 +175,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !48360)
+-  %24 = load ptr, ptr %lchild_, align 8, !dbg !48362, !tbaa !20604
+-  invoke void @_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %24, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull align 8 dereferenceable(40) %yupd, ptr noundef nonnull align 8 dereferenceable(40) %CB, ptr noundef nonnull %this)
++  %rv.local.24 = load ptr, ptr %lchild_, align 8, !dbg !48362, !tbaa !20604
++  invoke void @_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.24, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull align 8 dereferenceable(40) %yupd, ptr noundef nonnull align 8 dereferenceable(40) %CB, ptr noundef nonnull %this)
+           to label %invoke.cont unwind label %lpad, !dbg !48363
+@@ -183,9 +183,9 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !48368)
+-  %25 = load ptr, ptr %lchild_, align 8, !dbg !48370, !tbaa !20604
++  %rv.local.25 = load ptr, ptr %lchild_, align 8, !dbg !48370, !tbaa !20604
+   %add.ptr = getelementptr inbounds nuw i8, ptr %work, i64 40, !dbg !48371
+   %add = add nsw i32 %etree_level, 1, !dbg !48372
+-  %vtable = load ptr, ptr %25, align 8, !dbg !48373, !tbaa !18168
++  %vtable = load ptr, ptr %rv.local.25, align 8, !dbg !48373, !tbaa !18168
+   %vfn = getelementptr inbounds nuw i8, ptr %vtable, i64 80, !dbg !48373
+-  %26 = load ptr, ptr %vfn, align 8, !dbg !48373
+-  invoke void %26(ptr noundef nonnull align 8 dereferenceable(64) %25, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull %add.ptr, i32 noundef signext %add, i32 noundef signext %task_depth)
++  %rv.local.26 = load ptr, ptr %vfn, align 8, !dbg !48373
++  invoke void %rv.local.26(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.25, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull %add.ptr, i32 noundef signext %add, i32 noundef signext %task_depth)
+           to label %invoke.cont21 unwind label %lpad, !dbg !48373
+@@ -203,3 +203,3 @@
+ lpad:                                             ; preds = %invoke.cont, %_ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit
+-  %27 = landingpad { ptr, i32 }
++  %rv.local.27 = landingpad { ptr, i32 }
+           cleanup, !dbg !48383
+@@ -219,4 +219,4 @@
+     #dbg_value(ptr %rchild_23, !21833, !DIExpression(), !48396)
+-  %28 = load ptr, ptr %rchild_23, align 8, !dbg !48398, !tbaa !20604
+-  %cmp.i61.not = icmp eq ptr %28, null, !dbg !48399
++  %rv.local.28 = load ptr, ptr %rchild_23, align 8, !dbg !48398, !tbaa !20604
++  %cmp.i61.not = icmp eq ptr %rv.local.28, null, !dbg !48399
+   br i1 %cmp.i61.not, label %if.end45, label %if.then25, !dbg !48391
+@@ -228,14 +228,14 @@
+     #dbg_value(ptr %rchild_23, !21833, !DIExpression(), !48405)
+-    #dbg_value(ptr %28, !21209, !DIExpression(), !48407)
+-  %upd_.i62 = getelementptr inbounds nuw i8, ptr %28, i64 24, !dbg !48409
++    #dbg_value(ptr %rv.local.28, !21209, !DIExpression(), !48407)
++  %upd_.i62 = getelementptr inbounds nuw i8, ptr %rv.local.28, i64 24, !dbg !48409
+     #dbg_value(ptr %upd_.i62, !18865, !DIExpression(), !48410)
+-  %_M_finish.i.i63 = getelementptr inbounds nuw i8, ptr %28, i64 32, !dbg !48412
+-  %29 = load ptr, ptr %_M_finish.i.i63, align 8, !dbg !48412, !tbaa !18872
+-  %30 = load ptr, ptr %upd_.i62, align 8, !dbg !48413, !tbaa !18224
++  %_M_finish.i.i63 = getelementptr inbounds nuw i8, ptr %rv.local.28, i64 32, !dbg !48412
++  %rv.local.29 = load ptr, ptr %_M_finish.i.i63, align 8, !dbg !48412, !tbaa !18872
++  %rv.local.30 = load ptr, ptr %upd_.i62, align 8, !dbg !48413, !tbaa !18224
+     #dbg_value(ptr %y, !21065, !DIExpression(), !48414)
+   %cols_.i69 = getelementptr inbounds nuw i8, ptr %y, i64 24, !dbg !48416
+-  %31 = load i64, ptr %cols_.i69, align 8, !dbg !48416, !tbaa !21075
++  %rv.local.31 = load i64, ptr %cols_.i69, align 8, !dbg !48416, !tbaa !21075
+     #dbg_value(ptr %CB26, !21222, !DIExpression(), !48417)
+-    #dbg_value(!DIArgList(ptr %29, ptr %30), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48417)
+-    #dbg_value(i64 %31, !21226, !DIExpression(), !48417)
++    #dbg_value(!DIArgList(ptr %rv.local.29, ptr %rv.local.30), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48417)
++    #dbg_value(i64 %rv.local.31, !21226, !DIExpression(), !48417)
+     #dbg_value(ptr %work, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !48417)
+@@ -247,10 +247,10 @@
+   %data_.i.i70 = getelementptr inbounds nuw i8, ptr %work, i64 48, !dbg !48421
+-  %32 = load ptr, ptr %data_.i.i70, align 8, !dbg !48421, !tbaa !21245
++  %rv.local.32 = load ptr, ptr %data_.i.i70, align 8, !dbg !48421, !tbaa !21245
+   %ld_.i.i71 = getelementptr inbounds nuw i8, ptr %work, i64 72, !dbg !48422
+-  %33 = load i64, ptr %ld_.i.i71, align 8, !dbg !48422, !tbaa !21247
++  %rv.local.33 = load i64, ptr %ld_.i.i71, align 8, !dbg !48422, !tbaa !21247
+     #dbg_value(ptr %CB26, !21248, !DIExpression(), !48423)
+-    #dbg_value(!DIArgList(ptr %29, ptr %30), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48423)
+-    #dbg_value(i64 %31, !21252, !DIExpression(), !48423)
+-    #dbg_value(!DIArgList(ptr %32, i64 %33, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
+-    #dbg_value(i64 %33, !21254, !DIExpression(), !48423)
++    #dbg_value(!DIArgList(ptr %rv.local.29, ptr %rv.local.30), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48423)
++    #dbg_value(i64 %rv.local.31, !21252, !DIExpression(), !48423)
++    #dbg_value(!DIArgList(ptr %rv.local.32, i64 %rv.local.33, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
++    #dbg_value(i64 %rv.local.33, !21254, !DIExpression(), !48423)
+   invoke void @_ZN9strumpack11DenseMatrixIdEC2Ev(ptr noundef nonnull align 8 dereferenceable(40) %CB26)
+@@ -259,6 +259,6 @@
+ terminate.lpad.i.i72:                             ; preds = %if.then25
+-  %34 = landingpad { ptr, i32 }
++  %rv.local.34 = landingpad { ptr, i32 }
+           catch ptr null, !dbg !48425
+-  %35 = extractvalue { ptr, i32 } %34, 0, !dbg !48425
+-  call void @__clang_call_terminate(ptr %35) #29, !dbg !48425
++  %rv.local.35 = extractvalue { ptr, i32 } %rv.local.34, 0, !dbg !48425
++  call void @__clang_call_terminate(ptr %rv.local.35) #29, !dbg !48425
+   unreachable, !dbg !48425
+@@ -266,6 +266,6 @@
+ _ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit78: ; preds = %if.then25
+-  %sub.ptr.lhs.cast.i.i64 = ptrtoint ptr %29 to i64, !dbg !48426
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i64, ptr %30), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48417)
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i64, ptr %30), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48423)
+-  %sub.ptr.rhs.cast.i.i65 = ptrtoint ptr %30 to i64, !dbg !48426
++  %sub.ptr.lhs.cast.i.i64 = ptrtoint ptr %rv.local.29 to i64, !dbg !48426
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i64, ptr %rv.local.30), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48417)
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i64, ptr %rv.local.30), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48423)
++  %sub.ptr.rhs.cast.i.i65 = ptrtoint ptr %rv.local.30 to i64, !dbg !48426
+     #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i64, i64 %sub.ptr.rhs.cast.i.i65), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !48417)
+@@ -279,5 +279,5 @@
+     #dbg_value(i64 %conv30, !21251, !DIExpression(), !48423)
+-    #dbg_value(!DIArgList(ptr %32, i64 %33, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
+-    #dbg_value(!DIArgList(ptr %32, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
+-    #dbg_value(ptr %32, !21253, !DIExpression(), !48423)
++    #dbg_value(!DIArgList(ptr %rv.local.32, i64 %rv.local.33, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
++    #dbg_value(!DIArgList(ptr %rv.local.32, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !48423)
++    #dbg_value(ptr %rv.local.32, !21253, !DIExpression(), !48423)
+   store ptr getelementptr inbounds nuw inrange(-16, 56) (i8, ptr @_ZTVN9strumpack18DenseMatrixWrapperIdEE, i64 16), ptr %CB26, align 8, !dbg !48428, !tbaa !18168, !DIAssignID !48429
+@@ -285,4 +285,4 @@
+   %data_.i6.i73 = getelementptr inbounds nuw i8, ptr %CB26, i64 8, !dbg !48430
+-  store ptr %32, ptr %data_.i6.i73, align 8, !dbg !48431, !tbaa !21245, !DIAssignID !48432
+-    #dbg_assign(ptr %32, !48246, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !48432, ptr %data_.i6.i73, !DIExpression(), !48256)
++  store ptr %rv.local.32, ptr %data_.i6.i73, align 8, !dbg !48431, !tbaa !21245, !DIAssignID !48432
++    #dbg_assign(ptr %rv.local.32, !48246, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !48432, ptr %data_.i6.i73, !DIExpression(), !48256)
+   %rows_.i.i74 = getelementptr inbounds nuw i8, ptr %CB26, i64 16, !dbg !48433
+@@ -291,5 +291,5 @@
+   %cols_.i.i75 = getelementptr inbounds nuw i8, ptr %CB26, i64 24, !dbg !48436
+-  store i64 %31, ptr %cols_.i.i75, align 8, !dbg !48437, !tbaa !21075, !DIAssignID !48438
+-    #dbg_assign(i64 %31, !48246, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !48438, ptr %cols_.i.i75, !DIExpression(), !48256)
+-  %.sroa.speculated.i.i76 = call i64 @llvm.umax.i64(i64 %33, i64 1), !dbg !48439
++  store i64 %rv.local.31, ptr %cols_.i.i75, align 8, !dbg !48437, !tbaa !21075, !DIAssignID !48438
++    #dbg_assign(i64 %rv.local.31, !48246, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !48438, ptr %cols_.i.i75, !DIExpression(), !48256)
++  %.sroa.speculated.i.i76 = call i64 @llvm.umax.i64(i64 %rv.local.33, i64 1), !dbg !48439
+   %ld_.i7.i77 = getelementptr inbounds nuw i8, ptr %CB26, i64 32, !dbg !48440
+@@ -300,4 +300,4 @@
+     #dbg_value(ptr %rchild_23, !21833, !DIExpression(), !48447)
+-  %36 = load ptr, ptr %rchild_23, align 8, !dbg !48449, !tbaa !20604
+-  invoke void @_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %36, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull align 8 dereferenceable(40) %yupd, ptr noundef nonnull align 8 dereferenceable(40) %CB26, ptr noundef nonnull %this)
++  %rv.local.36 = load ptr, ptr %rchild_23, align 8, !dbg !48449, !tbaa !20604
++  invoke void @_ZNK9strumpack5FrontIdiE9extract_bERKNS_11DenseMatrixIdEES5_RS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.36, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull align 8 dereferenceable(40) %yupd, ptr noundef nonnull align 8 dereferenceable(40) %CB26, ptr noundef nonnull %this)
+           to label %invoke.cont36 unwind label %lpad35, !dbg !48450
+@@ -308,9 +308,9 @@
+     #dbg_value(ptr %rchild_23, !21833, !DIExpression(), !48455)
+-  %37 = load ptr, ptr %rchild_23, align 8, !dbg !48457, !tbaa !20604
++  %rv.local.37 = load ptr, ptr %rchild_23, align 8, !dbg !48457, !tbaa !20604
+   %add.ptr39 = getelementptr inbounds nuw i8, ptr %work, i64 40, !dbg !48458
+   %add40 = add nsw i32 %etree_level, 1, !dbg !48459
+-  %vtable41 = load ptr, ptr %37, align 8, !dbg !48460, !tbaa !18168
++  %vtable41 = load ptr, ptr %rv.local.37, align 8, !dbg !48460, !tbaa !18168
+   %vfn42 = getelementptr inbounds nuw i8, ptr %vtable41, i64 80, !dbg !48460
+-  %38 = load ptr, ptr %vfn42, align 8, !dbg !48460
+-  invoke void %38(ptr noundef nonnull align 8 dereferenceable(64) %37, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull %add.ptr39, i32 noundef signext %add40, i32 noundef signext %task_depth)
++  %rv.local.38 = load ptr, ptr %vfn42, align 8, !dbg !48460
++  invoke void %rv.local.38(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.37, ptr noundef nonnull align 8 dereferenceable(40) %y, ptr noundef nonnull %add.ptr39, i32 noundef signext %add40, i32 noundef signext %task_depth)
+           to label %invoke.cont43 unwind label %lpad35, !dbg !48460
+@@ -328,3 +328,3 @@
+ lpad35:                                           ; preds = %invoke.cont36, %_ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit78
+-  %39 = landingpad { ptr, i32 }
++  %rv.local.39 = landingpad { ptr, i32 }
+           cleanup, !dbg !48470
+@@ -343,3 +343,3 @@
+ eh.resume:                                        ; preds = %lpad35, %lpad
+-  %.pn = phi { ptr, i32 } [ %39, %lpad35 ], [ %27, %lpad ]
++  %.pn = phi { ptr, i32 } [ %rv.local.39, %lpad35 ], [ %rv.local.27, %lpad ]
+   resume { ptr, i32 } %.pn, !dbg !48381
+--- _ZNK9strumpack5FrontIdiE26forward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii-before
++++ _ZNK9strumpack5FrontIdiE26forward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii-after
+@@ -11,3 +11,9 @@
+   %.threadid_temp. = alloca i32, align 4
+-  %0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @55), !dbg !21199
++  %omp.at.root = icmp eq i32 %task_depth, 0
++  br i1 %omp.at.root, label %omp.query, label %omp.join
++omp.query:
++  %omp.number = tail call i32 @__kmpc_global_thread_num(ptr nonnull @55), !dbg !21199
++  br label %omp.join
++omp.join:
++  %0 = phi i32 [ %omp.number, %omp.query ], [ poison, %entry ]
+     #dbg_value(ptr %this, !21187, !DIExpression(), !21195)
+--- _ZNK9strumpack5FrontIdiE27backward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii-before
++++ _ZNK9strumpack5FrontIdiE27backward_multifrontal_solveERNS_11DenseMatrixIdEEPS3_ii-after
+@@ -11,3 +11,9 @@
+   %.threadid_temp. = alloca i32, align 4
+-  %0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @65), !dbg !21319
++  %omp.at.root = icmp eq i32 %task_depth, 0
++  br i1 %omp.at.root, label %omp.query, label %omp.join
++omp.query:
++  %omp.number = tail call i32 @__kmpc_global_thread_num(ptr nonnull @65), !dbg !21319
++  br label %omp.join
++omp.join:
++  %0 = phi i32 [ %omp.number, %omp.query ], [ poison, %entry ]
+     #dbg_value(ptr %this, !21308, !DIExpression(), !21315)
+--- _ZNK9strumpack5FrontIdiE16fwd_solve_phase1ERNS_11DenseMatrixIdEES4_PS3_ii-before
++++ _ZNK9strumpack5FrontIdiE16fwd_solve_phase1ERNS_11DenseMatrixIdEES4_PS3_ii-after
+@@ -14,3 +14,2 @@
+     #dbg_assign(i1 poison, !47442, !DIExpression(), !47453, ptr %CBch46, !DIExpression(), !47454)
+-  %0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @57), !dbg !47455
+     #dbg_value(ptr %this, !47427, !DIExpression(), !47446)
+@@ -24,4 +23,4 @@
+     #dbg_assign(i32 %task_depth, !47432, !DIExpression(), !47460, ptr %task_depth.addr, !DIExpression(), !47446)
+-  %1 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !47461, !tbaa !18854
+-  %cmp = icmp slt i32 %task_depth, %1, !dbg !47462
++  %rv.local.1 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !47461, !tbaa !18854
++  %cmp = icmp slt i32 %task_depth, %rv.local.1, !dbg !47462
+   %lchild_ = getelementptr inbounds nuw i8, ptr %this, i64 48, !dbg !47463
+@@ -33,4 +32,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47474)
+-  %2 = load ptr, ptr %lchild_, align 8, !dbg !47476, !tbaa !20604
+-  %cmp.i.not = icmp eq ptr %2, null, !dbg !47479
++  %rv.local.2 = load ptr, ptr %lchild_, align 8, !dbg !47476, !tbaa !20604
++  %cmp.i.not = icmp eq ptr %rv.local.2, null, !dbg !47479
+   br i1 %cmp, label %if.then, label %if.else, !dbg !47462
+@@ -38,2 +37,3 @@
+ if.then:                                          ; preds = %entry
++  %rv.local.0 = tail call i32 @__kmpc_global_thread_num(ptr nonnull @57), !dbg !47455
+   br i1 %cmp.i.not, label %if.end, label %if.then2, !dbg !47480
+@@ -41,19 +41,19 @@
+ if.then2:                                         ; preds = %if.then
+-  %sub = add nsw i32 %1, -1, !dbg !47481
++  %sub = add nsw i32 %rv.local.1, -1, !dbg !47481
+   %cmp3.not = icmp slt i32 %task_depth, %sub, !dbg !47482
+-  %3 = select i1 %cmp3.not, i32 0, i32 2, !dbg !47483
+-  %4 = tail call ptr @__kmpc_omp_task_alloc(ptr nonnull @57, i32 %0, i32 %3, i64 40, i64 40, ptr nonnull @.omp_task_entry..45), !dbg !47483
+-  %5 = load ptr, ptr %4, align 8, !dbg !47483, !tbaa !19678
+-  store ptr %this, ptr %5, align 8, !dbg !47483, !tbaa !20604
+-  %agg.captured.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 8, !dbg !47483
++  %rv.local.3 = select i1 %cmp3.not, i32 0, i32 2, !dbg !47483
++  %rv.local.4 = tail call ptr @__kmpc_omp_task_alloc(ptr nonnull @57, i32 %rv.local.0, i32 %rv.local.3, i64 40, i64 40, ptr nonnull @.omp_task_entry..45), !dbg !47483
++  %rv.local.5 = load ptr, ptr %rv.local.4, align 8, !dbg !47483, !tbaa !19678
++  store ptr %this, ptr %rv.local.5, align 8, !dbg !47483, !tbaa !20604
++  %agg.captured.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 8, !dbg !47483
+   store ptr %b, ptr %agg.captured.sroa.2.0..sroa_idx, align 8, !dbg !47483, !tbaa !21204
+-  %agg.captured.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 16, !dbg !47483
++  %agg.captured.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 16, !dbg !47483
+   store ptr %work.addr, ptr %agg.captured.sroa.3.0..sroa_idx, align 8, !dbg !47483, !tbaa !47484
+-  %agg.captured.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 24, !dbg !47483
++  %agg.captured.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 24, !dbg !47483
+   store ptr %etree_level.addr, ptr %agg.captured.sroa.4.0..sroa_idx, align 8, !dbg !47483, !tbaa !19681
+-  %agg.captured.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %5, i64 32, !dbg !47483
++  %agg.captured.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.5, i64 32, !dbg !47483
+   store ptr %task_depth.addr, ptr %agg.captured.sroa.5.0..sroa_idx, align 8, !dbg !47483, !tbaa !19681
+-  %6 = getelementptr inbounds nuw i8, ptr %4, i64 16, !dbg !47483
+-  store i32 0, ptr %6, align 8, !dbg !47483, !tbaa !19682
+-  %7 = call i32 @__kmpc_omp_task(ptr nonnull @57, i32 %0, ptr nonnull %4), !dbg !47483
++  %rv.local.6 = getelementptr inbounds nuw i8, ptr %rv.local.4, i64 16, !dbg !47483
++  store i32 0, ptr %rv.local.6, align 8, !dbg !47483, !tbaa !19682
++  %rv.local.7 = call i32 @__kmpc_omp_task(ptr nonnull @57, i32 %rv.local.0, ptr nonnull %rv.local.4), !dbg !47483
+   br label %if.end, !dbg !47486
+@@ -65,4 +65,4 @@
+     #dbg_value(ptr %rchild_, !21833, !DIExpression(), !47493)
+-  %8 = load ptr, ptr %rchild_, align 8, !dbg !47495, !tbaa !20604
+-  %cmp.i73.not = icmp eq ptr %8, null, !dbg !47496
++  %rv.local.8 = load ptr, ptr %rchild_, align 8, !dbg !47495, !tbaa !20604
++  %cmp.i73.not = icmp eq ptr %rv.local.8, null, !dbg !47496
+   br i1 %cmp.i73.not, label %if.end9, label %if.then5, !dbg !47487
+@@ -70,21 +70,21 @@
+ if.then5:                                         ; preds = %if.end
+-  %9 = load i32, ptr %task_depth.addr, align 4, !dbg !47497, !tbaa !18854
+-  %10 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !47498, !tbaa !18854
+-  %sub7 = add nsw i32 %10, -1, !dbg !47499
+-  %cmp8.not = icmp slt i32 %9, %sub7, !dbg !47500
+-  %11 = select i1 %cmp8.not, i32 0, i32 2, !dbg !47501
+-  %12 = call ptr @__kmpc_omp_task_alloc(ptr nonnull @59, i32 %0, i32 %11, i64 112, i64 40, ptr nonnull @.omp_task_entry..48), !dbg !47501
+-  %13 = load ptr, ptr %12, align 8, !dbg !47501, !tbaa !47502
+-  store ptr %this, ptr %13, align 8, !dbg !47501, !tbaa !20604
+-  %agg.captured6.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 8, !dbg !47501
++  %rv.local.9 = load i32, ptr %task_depth.addr, align 4, !dbg !47497, !tbaa !18854
++  %rv.local.10 = load i32, ptr @_ZN9strumpack6params27task_recursion_cutoff_levelE, align 4, !dbg !47498, !tbaa !18854
++  %sub7 = add nsw i32 %rv.local.10, -1, !dbg !47499
++  %cmp8.not = icmp slt i32 %rv.local.9, %sub7, !dbg !47500
++  %rv.local.11 = select i1 %cmp8.not, i32 0, i32 2, !dbg !47501
++  %rv.local.12 = call ptr @__kmpc_omp_task_alloc(ptr nonnull @59, i32 %rv.local.0, i32 %rv.local.11, i64 112, i64 40, ptr nonnull @.omp_task_entry..48), !dbg !47501
++  %rv.local.13 = load ptr, ptr %rv.local.12, align 8, !dbg !47501, !tbaa !47502
++  store ptr %this, ptr %rv.local.13, align 8, !dbg !47501, !tbaa !20604
++  %agg.captured6.sroa.2.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 8, !dbg !47501
+   store ptr %b, ptr %agg.captured6.sroa.2.0..sroa_idx, align 8, !dbg !47501, !tbaa !21204
+-  %agg.captured6.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 16, !dbg !47501
++  %agg.captured6.sroa.3.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 16, !dbg !47501
+   store ptr %etree_level.addr, ptr %agg.captured6.sroa.3.0..sroa_idx, align 8, !dbg !47501, !tbaa !19681
+-  %agg.captured6.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 24, !dbg !47501
++  %agg.captured6.sroa.4.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 24, !dbg !47501
+   store ptr %task_depth.addr, ptr %agg.captured6.sroa.4.0..sroa_idx, align 8, !dbg !47501, !tbaa !19681
+-  %agg.captured6.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %13, i64 32, !dbg !47501
++  %agg.captured6.sroa.5.0..sroa_idx = getelementptr inbounds nuw i8, ptr %rv.local.13, i64 32, !dbg !47501
+   store ptr %bupd, ptr %agg.captured6.sroa.5.0..sroa_idx, align 8, !dbg !47501, !tbaa !21204
+-  %14 = getelementptr inbounds nuw i8, ptr %12, i64 16, !dbg !47501
+-  store i32 0, ptr %14, align 8, !dbg !47501, !tbaa !47509
+-  %15 = call i32 @__kmpc_omp_task(ptr nonnull @59, i32 %0, ptr nonnull %12), !dbg !47501
++  %rv.local.14 = getelementptr inbounds nuw i8, ptr %rv.local.12, i64 16, !dbg !47501
++  store i32 0, ptr %rv.local.14, align 8, !dbg !47501, !tbaa !47509
++  %rv.local.15 = call i32 @__kmpc_omp_task(ptr nonnull @59, i32 %rv.local.0, ptr nonnull %rv.local.12), !dbg !47501
+   br label %if.end9, !dbg !47510
+@@ -92,3 +92,3 @@
+ if.end9:                                          ; preds = %if.then5, %if.end
+-  %16 = call i32 @__kmpc_omp_taskwait(ptr nonnull @61, i32 %0), !dbg !47512
++  %rv.local.16 = call i32 @__kmpc_omp_taskwait(ptr nonnull @61, i32 %rv.local.0), !dbg !47512
+     #dbg_value(ptr %lchild_, !21822, !DIExpression(), !47513)
+@@ -96,4 +96,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47517)
+-  %17 = load ptr, ptr %lchild_, align 8, !dbg !47519, !tbaa !20604
+-  %cmp.i74.not = icmp eq ptr %17, null, !dbg !47520
++  %rv.local.17 = load ptr, ptr %lchild_, align 8, !dbg !47519, !tbaa !20604
++  %cmp.i74.not = icmp eq ptr %rv.local.17, null, !dbg !47520
+   br i1 %cmp.i74.not, label %if.end58, label %if.then12, !dbg !47521
+@@ -105,30 +105,30 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47527)
+-    #dbg_value(ptr %17, !21209, !DIExpression(), !47529)
+-  %upd_.i = getelementptr inbounds nuw i8, ptr %17, i64 24, !dbg !47531
++    #dbg_value(ptr %rv.local.17, !21209, !DIExpression(), !47529)
++  %upd_.i = getelementptr inbounds nuw i8, ptr %rv.local.17, i64 24, !dbg !47531
+     #dbg_value(ptr %upd_.i, !18865, !DIExpression(), !47532)
+-  %_M_finish.i.i = getelementptr inbounds nuw i8, ptr %17, i64 32, !dbg !47534
+-  %18 = load ptr, ptr %_M_finish.i.i, align 8, !dbg !47534, !tbaa !18872
+-  %19 = load ptr, ptr %upd_.i, align 8, !dbg !47535, !tbaa !18224
++  %_M_finish.i.i = getelementptr inbounds nuw i8, ptr %rv.local.17, i64 32, !dbg !47534
++  %rv.local.18 = load ptr, ptr %_M_finish.i.i, align 8, !dbg !47534, !tbaa !18872
++  %rv.local.19 = load ptr, ptr %upd_.i, align 8, !dbg !47535, !tbaa !18224
+     #dbg_value(ptr %b, !21065, !DIExpression(), !47536)
+   %cols_.i = getelementptr inbounds nuw i8, ptr %b, i64 24, !dbg !47538
+-  %20 = load i64, ptr %cols_.i, align 8, !dbg !47538, !tbaa !21075
+-  %21 = load ptr, ptr %work.addr, align 8, !dbg !47539, !tbaa !21204
++  %rv.local.20 = load i64, ptr %cols_.i, align 8, !dbg !47538, !tbaa !21075
++  %rv.local.21 = load ptr, ptr %work.addr, align 8, !dbg !47539, !tbaa !21204
+     #dbg_value(ptr %CBch, !21222, !DIExpression(), !47540)
+-    #dbg_value(!DIArgList(ptr %18, ptr %19), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47540)
+-    #dbg_value(i64 %20, !21226, !DIExpression(), !47540)
+-    #dbg_value(ptr %21, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47540)
++    #dbg_value(!DIArgList(ptr %rv.local.18, ptr %rv.local.19), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47540)
++    #dbg_value(i64 %rv.local.20, !21226, !DIExpression(), !47540)
++    #dbg_value(ptr %rv.local.21, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47540)
+     #dbg_value(i64 0, !21228, !DIExpression(), !47540)
+     #dbg_value(i64 0, !21229, !DIExpression(), !47540)
+-    #dbg_value(ptr %21, !21233, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47542)
++    #dbg_value(ptr %rv.local.21, !21233, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47542)
+     #dbg_value(i64 0, !21240, !DIExpression(), !47542)
+     #dbg_value(i64 0, !21241, !DIExpression(), !47542)
+-  %data_.i.i = getelementptr inbounds nuw i8, ptr %21, i64 48, !dbg !47544
+-  %22 = load ptr, ptr %data_.i.i, align 8, !dbg !47544, !tbaa !21245
+-  %ld_.i.i = getelementptr inbounds nuw i8, ptr %21, i64 72, !dbg !47545
+-  %23 = load i64, ptr %ld_.i.i, align 8, !dbg !47545, !tbaa !21247
++  %data_.i.i = getelementptr inbounds nuw i8, ptr %rv.local.21, i64 48, !dbg !47544
++  %rv.local.22 = load ptr, ptr %data_.i.i, align 8, !dbg !47544, !tbaa !21245
++  %ld_.i.i = getelementptr inbounds nuw i8, ptr %rv.local.21, i64 72, !dbg !47545
++  %rv.local.23 = load i64, ptr %ld_.i.i, align 8, !dbg !47545, !tbaa !21247
+     #dbg_value(ptr %CBch, !21248, !DIExpression(), !47546)
+-    #dbg_value(!DIArgList(ptr %18, ptr %19), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47546)
+-    #dbg_value(i64 %20, !21252, !DIExpression(), !47546)
+-    #dbg_value(!DIArgList(ptr %22, i64 %23, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
+-    #dbg_value(i64 %23, !21254, !DIExpression(), !47546)
++    #dbg_value(!DIArgList(ptr %rv.local.18, ptr %rv.local.19), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47546)
++    #dbg_value(i64 %rv.local.20, !21252, !DIExpression(), !47546)
++    #dbg_value(!DIArgList(ptr %rv.local.22, i64 %rv.local.23, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
++    #dbg_value(i64 %rv.local.23, !21254, !DIExpression(), !47546)
+   invoke void @_ZN9strumpack11DenseMatrixIdEC2Ev(ptr noundef nonnull align 8 dereferenceable(40) %CBch)
+@@ -137,6 +137,6 @@
+ terminate.lpad.i.i:                               ; preds = %if.then12
+-  %24 = landingpad { ptr, i32 }
++  %rv.local.24 = landingpad { ptr, i32 }
+           catch ptr null, !dbg !47548
+-  %25 = extractvalue { ptr, i32 } %24, 0, !dbg !47548
+-  call void @__clang_call_terminate(ptr %25) #29, !dbg !47548
++  %rv.local.25 = extractvalue { ptr, i32 } %rv.local.24, 0, !dbg !47548
++  call void @__clang_call_terminate(ptr %rv.local.25) #29, !dbg !47548
+   unreachable, !dbg !47548
+@@ -144,6 +144,6 @@
+ _ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit: ; preds = %if.then12
+-  %sub.ptr.lhs.cast.i.i = ptrtoint ptr %18 to i64, !dbg !47549
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %19), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47540)
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %19), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47546)
+-  %sub.ptr.rhs.cast.i.i = ptrtoint ptr %19 to i64, !dbg !47549
++  %sub.ptr.lhs.cast.i.i = ptrtoint ptr %rv.local.18 to i64, !dbg !47549
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %rv.local.19), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47540)
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, ptr %rv.local.19), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47546)
++  %sub.ptr.rhs.cast.i.i = ptrtoint ptr %rv.local.19 to i64, !dbg !47549
+     #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i, i64 %sub.ptr.rhs.cast.i.i), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47540)
+@@ -157,5 +157,5 @@
+     #dbg_value(i64 %conv, !21251, !DIExpression(), !47546)
+-    #dbg_value(!DIArgList(ptr %22, i64 %23, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
+-    #dbg_value(!DIArgList(ptr %22, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
+-    #dbg_value(ptr %22, !21253, !DIExpression(), !47546)
++    #dbg_value(!DIArgList(ptr %rv.local.22, i64 %rv.local.23, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
++    #dbg_value(!DIArgList(ptr %rv.local.22, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47546)
++    #dbg_value(ptr %rv.local.22, !21253, !DIExpression(), !47546)
+   store ptr getelementptr inbounds nuw inrange(-16, 56) (i8, ptr @_ZTVN9strumpack18DenseMatrixWrapperIdEE, i64 16), ptr %CBch, align 8, !dbg !47551, !tbaa !18168, !DIAssignID !47552
+@@ -163,4 +163,4 @@
+   %data_.i6.i = getelementptr inbounds nuw i8, ptr %CBch, i64 8, !dbg !47553
+-  store ptr %22, ptr %data_.i6.i, align 8, !dbg !47554, !tbaa !21245, !DIAssignID !47555
+-    #dbg_assign(ptr %22, !47433, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47555, ptr %data_.i6.i, !DIExpression(), !47450)
++  store ptr %rv.local.22, ptr %data_.i6.i, align 8, !dbg !47554, !tbaa !21245, !DIAssignID !47555
++    #dbg_assign(ptr %rv.local.22, !47433, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47555, ptr %data_.i6.i, !DIExpression(), !47450)
+   %rows_.i.i = getelementptr inbounds nuw i8, ptr %CBch, i64 16, !dbg !47556
+@@ -169,5 +169,5 @@
+   %cols_.i.i = getelementptr inbounds nuw i8, ptr %CBch, i64 24, !dbg !47559
+-  store i64 %20, ptr %cols_.i.i, align 8, !dbg !47560, !tbaa !21075, !DIAssignID !47561
+-    #dbg_assign(i64 %20, !47433, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47561, ptr %cols_.i.i, !DIExpression(), !47450)
+-  %.sroa.speculated.i.i = call i64 @llvm.umax.i64(i64 %23, i64 1), !dbg !47562
++  store i64 %rv.local.20, ptr %cols_.i.i, align 8, !dbg !47560, !tbaa !21075, !DIAssignID !47561
++    #dbg_assign(i64 %rv.local.20, !47433, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47561, ptr %cols_.i.i, !DIExpression(), !47450)
++  %.sroa.speculated.i.i = call i64 @llvm.umax.i64(i64 %rv.local.23, i64 1), !dbg !47562
+   %ld_.i7.i = getelementptr inbounds nuw i8, ptr %CBch, i64 32, !dbg !47563
+@@ -178,4 +178,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47570)
+-  %26 = load ptr, ptr %lchild_, align 8, !dbg !47572, !tbaa !20604
+-  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %26, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch, ptr noundef nonnull %this)
++  %rv.local.26 = load ptr, ptr %lchild_, align 8, !dbg !47572, !tbaa !20604
++  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.26, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch, ptr noundef nonnull %this)
+           to label %invoke.cont unwind label %lpad, !dbg !47573
+@@ -193,3 +193,3 @@
+ lpad:                                             ; preds = %_ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit
+-  %27 = landingpad { ptr, i32 }
++  %rv.local.27 = landingpad { ptr, i32 }
+           cleanup, !dbg !47583
+@@ -213,6 +213,6 @@
+   %add = add nsw i32 %etree_level, 1, !dbg !47599
+-  %vtable = load ptr, ptr %2, align 8, !dbg !47600, !tbaa !18168
++  %vtable = load ptr, ptr %rv.local.2, align 8, !dbg !47600, !tbaa !18168
+   %vfn = getelementptr inbounds nuw i8, ptr %vtable, i64 72, !dbg !47600
+-  %28 = load ptr, ptr %vfn, align 8, !dbg !47600
+-  tail call void %28(ptr noundef nonnull align 8 dereferenceable(64) %2, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull %add.ptr, i32 noundef signext %add, i32 noundef signext %task_depth), !dbg !47600
++  %rv.local.28 = load ptr, ptr %vfn, align 8, !dbg !47600
++  tail call void %rv.local.28(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.2, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull %add.ptr, i32 noundef signext %add, i32 noundef signext %task_depth), !dbg !47600
+   call void @llvm.lifetime.start.p0(i64 40, ptr nonnull %CBch25) #17, !dbg !47601
+@@ -221,15 +221,15 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47606)
+-  %29 = load ptr, ptr %lchild_, align 8, !dbg !47608, !tbaa !20604
+-    #dbg_value(ptr %29, !21209, !DIExpression(), !47609)
+-  %upd_.i77 = getelementptr inbounds nuw i8, ptr %29, i64 24, !dbg !47611
++  %rv.local.29 = load ptr, ptr %lchild_, align 8, !dbg !47608, !tbaa !20604
++    #dbg_value(ptr %rv.local.29, !21209, !DIExpression(), !47609)
++  %upd_.i77 = getelementptr inbounds nuw i8, ptr %rv.local.29, i64 24, !dbg !47611
+     #dbg_value(ptr %upd_.i77, !18865, !DIExpression(), !47612)
+-  %_M_finish.i.i78 = getelementptr inbounds nuw i8, ptr %29, i64 32, !dbg !47614
+-  %30 = load ptr, ptr %_M_finish.i.i78, align 8, !dbg !47614, !tbaa !18872
+-  %31 = load ptr, ptr %upd_.i77, align 8, !dbg !47615, !tbaa !18224
++  %_M_finish.i.i78 = getelementptr inbounds nuw i8, ptr %rv.local.29, i64 32, !dbg !47614
++  %rv.local.30 = load ptr, ptr %_M_finish.i.i78, align 8, !dbg !47614, !tbaa !18872
++  %rv.local.31 = load ptr, ptr %upd_.i77, align 8, !dbg !47615, !tbaa !18224
+     #dbg_value(ptr %b, !21065, !DIExpression(), !47616)
+   %cols_.i84 = getelementptr inbounds nuw i8, ptr %b, i64 24, !dbg !47618
+-  %32 = load i64, ptr %cols_.i84, align 8, !dbg !47618, !tbaa !21075
++  %rv.local.32 = load i64, ptr %cols_.i84, align 8, !dbg !47618, !tbaa !21075
+     #dbg_value(ptr %CBch25, !21222, !DIExpression(), !47619)
+-    #dbg_value(!DIArgList(ptr %30, ptr %31), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47619)
+-    #dbg_value(i64 %32, !21226, !DIExpression(), !47619)
++    #dbg_value(!DIArgList(ptr %rv.local.30, ptr %rv.local.31), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47619)
++    #dbg_value(i64 %rv.local.32, !21226, !DIExpression(), !47619)
+     #dbg_value(ptr %work, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47619)
+@@ -241,10 +241,10 @@
+   %data_.i.i85 = getelementptr inbounds nuw i8, ptr %work, i64 48, !dbg !47623
+-  %33 = load ptr, ptr %data_.i.i85, align 8, !dbg !47623, !tbaa !21245
++  %rv.local.33 = load ptr, ptr %data_.i.i85, align 8, !dbg !47623, !tbaa !21245
+   %ld_.i.i86 = getelementptr inbounds nuw i8, ptr %work, i64 72, !dbg !47624
+-  %34 = load i64, ptr %ld_.i.i86, align 8, !dbg !47624, !tbaa !21247
++  %rv.local.34 = load i64, ptr %ld_.i.i86, align 8, !dbg !47624, !tbaa !21247
+     #dbg_value(ptr %CBch25, !21248, !DIExpression(), !47625)
+-    #dbg_value(!DIArgList(ptr %30, ptr %31), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47625)
+-    #dbg_value(i64 %32, !21252, !DIExpression(), !47625)
+-    #dbg_value(!DIArgList(ptr %33, i64 %34, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
+-    #dbg_value(i64 %34, !21254, !DIExpression(), !47625)
++    #dbg_value(!DIArgList(ptr %rv.local.30, ptr %rv.local.31), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47625)
++    #dbg_value(i64 %rv.local.32, !21252, !DIExpression(), !47625)
++    #dbg_value(!DIArgList(ptr %rv.local.33, i64 %rv.local.34, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
++    #dbg_value(i64 %rv.local.34, !21254, !DIExpression(), !47625)
+   invoke void @_ZN9strumpack11DenseMatrixIdEC2Ev(ptr noundef nonnull align 8 dereferenceable(40) %CBch25)
+@@ -253,6 +253,6 @@
+ terminate.lpad.i.i87:                             ; preds = %if.then22
+-  %35 = landingpad { ptr, i32 }
++  %rv.local.35 = landingpad { ptr, i32 }
+           catch ptr null, !dbg !47627
+-  %36 = extractvalue { ptr, i32 } %35, 0, !dbg !47627
+-  call void @__clang_call_terminate(ptr %36) #29, !dbg !47627
++  %rv.local.36 = extractvalue { ptr, i32 } %rv.local.35, 0, !dbg !47627
++  call void @__clang_call_terminate(ptr %rv.local.36) #29, !dbg !47627
+   unreachable, !dbg !47627
+@@ -260,6 +260,6 @@
+ _ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit93: ; preds = %if.then22
+-  %sub.ptr.lhs.cast.i.i79 = ptrtoint ptr %30 to i64, !dbg !47628
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i79, ptr %31), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47619)
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i79, ptr %31), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47625)
+-  %sub.ptr.rhs.cast.i.i80 = ptrtoint ptr %31 to i64, !dbg !47628
++  %sub.ptr.lhs.cast.i.i79 = ptrtoint ptr %rv.local.30 to i64, !dbg !47628
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i79, ptr %rv.local.31), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47619)
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i79, ptr %rv.local.31), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47625)
++  %sub.ptr.rhs.cast.i.i80 = ptrtoint ptr %rv.local.31 to i64, !dbg !47628
+     #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i79, i64 %sub.ptr.rhs.cast.i.i80), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47619)
+@@ -273,5 +273,5 @@
+     #dbg_value(i64 %conv29, !21251, !DIExpression(), !47625)
+-    #dbg_value(!DIArgList(ptr %33, i64 %34, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
+-    #dbg_value(!DIArgList(ptr %33, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
+-    #dbg_value(ptr %33, !21253, !DIExpression(), !47625)
++    #dbg_value(!DIArgList(ptr %rv.local.33, i64 %rv.local.34, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
++    #dbg_value(!DIArgList(ptr %rv.local.33, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47625)
++    #dbg_value(ptr %rv.local.33, !21253, !DIExpression(), !47625)
+   store ptr getelementptr inbounds nuw inrange(-16, 56) (i8, ptr @_ZTVN9strumpack18DenseMatrixWrapperIdEE, i64 16), ptr %CBch25, align 8, !dbg !47630, !tbaa !18168, !DIAssignID !47631
+@@ -279,4 +279,4 @@
+   %data_.i6.i88 = getelementptr inbounds nuw i8, ptr %CBch25, i64 8, !dbg !47632
+-  store ptr %33, ptr %data_.i6.i88, align 8, !dbg !47633, !tbaa !21245, !DIAssignID !47634
+-    #dbg_assign(ptr %33, !47438, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47634, ptr %data_.i6.i88, !DIExpression(), !47452)
++  store ptr %rv.local.33, ptr %data_.i6.i88, align 8, !dbg !47633, !tbaa !21245, !DIAssignID !47634
++    #dbg_assign(ptr %rv.local.33, !47438, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47634, ptr %data_.i6.i88, !DIExpression(), !47452)
+   %rows_.i.i89 = getelementptr inbounds nuw i8, ptr %CBch25, i64 16, !dbg !47635
+@@ -285,5 +285,5 @@
+   %cols_.i.i90 = getelementptr inbounds nuw i8, ptr %CBch25, i64 24, !dbg !47638
+-  store i64 %32, ptr %cols_.i.i90, align 8, !dbg !47639, !tbaa !21075, !DIAssignID !47640
+-    #dbg_assign(i64 %32, !47438, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47640, ptr %cols_.i.i90, !DIExpression(), !47452)
+-  %.sroa.speculated.i.i91 = call i64 @llvm.umax.i64(i64 %34, i64 1), !dbg !47641
++  store i64 %rv.local.32, ptr %cols_.i.i90, align 8, !dbg !47639, !tbaa !21075, !DIAssignID !47640
++    #dbg_assign(i64 %rv.local.32, !47438, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47640, ptr %cols_.i.i90, !DIExpression(), !47452)
++  %.sroa.speculated.i.i91 = call i64 @llvm.umax.i64(i64 %rv.local.34, i64 1), !dbg !47641
+   %ld_.i7.i92 = getelementptr inbounds nuw i8, ptr %CBch25, i64 32, !dbg !47642
+@@ -294,4 +294,4 @@
+     #dbg_value(ptr %lchild_, !21833, !DIExpression(), !47649)
+-  %37 = load ptr, ptr %lchild_, align 8, !dbg !47651, !tbaa !20604
+-  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %37, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch25, ptr noundef nonnull %this)
++  %rv.local.37 = load ptr, ptr %lchild_, align 8, !dbg !47651, !tbaa !20604
++  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.37, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch25, ptr noundef nonnull %this)
+           to label %invoke.cont35 unwind label %lpad34, !dbg !47652
+@@ -309,3 +309,3 @@
+ lpad34:                                           ; preds = %_ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit93
+-  %38 = landingpad { ptr, i32 }
++  %rv.local.38 = landingpad { ptr, i32 }
+           cleanup, !dbg !47662
+@@ -325,4 +325,4 @@
+     #dbg_value(ptr %rchild_37, !21833, !DIExpression(), !47675)
+-  %39 = load ptr, ptr %rchild_37, align 8, !dbg !47677, !tbaa !20604
+-  %cmp.i96.not = icmp eq ptr %39, null, !dbg !47678
++  %rv.local.39 = load ptr, ptr %rchild_37, align 8, !dbg !47677, !tbaa !20604
++  %cmp.i96.not = icmp eq ptr %rv.local.39, null, !dbg !47678
+   br i1 %cmp.i96.not, label %if.end58, label %if.then39, !dbg !47670
+@@ -335,6 +335,6 @@
+   %add43 = add nsw i32 %etree_level, 1, !dbg !47686
+-  %vtable44 = load ptr, ptr %39, align 8, !dbg !47687, !tbaa !18168
++  %vtable44 = load ptr, ptr %rv.local.39, align 8, !dbg !47687, !tbaa !18168
+   %vfn45 = getelementptr inbounds nuw i8, ptr %vtable44, i64 72, !dbg !47687
+-  %40 = load ptr, ptr %vfn45, align 8, !dbg !47687
+-  call void %40(ptr noundef nonnull align 8 dereferenceable(64) %39, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull %add.ptr42, i32 noundef signext %add43, i32 noundef signext %task_depth), !dbg !47687
++  %rv.local.40 = load ptr, ptr %vfn45, align 8, !dbg !47687
++  call void %rv.local.40(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.39, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull %add.ptr42, i32 noundef signext %add43, i32 noundef signext %task_depth), !dbg !47687
+   call void @llvm.lifetime.start.p0(i64 40, ptr nonnull %CBch46) #17, !dbg !47688
+@@ -343,15 +343,15 @@
+     #dbg_value(ptr %rchild_37, !21833, !DIExpression(), !47693)
+-  %41 = load ptr, ptr %rchild_37, align 8, !dbg !47695, !tbaa !20604
+-    #dbg_value(ptr %41, !21209, !DIExpression(), !47696)
+-  %upd_.i97 = getelementptr inbounds nuw i8, ptr %41, i64 24, !dbg !47698
++  %rv.local.41 = load ptr, ptr %rchild_37, align 8, !dbg !47695, !tbaa !20604
++    #dbg_value(ptr %rv.local.41, !21209, !DIExpression(), !47696)
++  %upd_.i97 = getelementptr inbounds nuw i8, ptr %rv.local.41, i64 24, !dbg !47698
+     #dbg_value(ptr %upd_.i97, !18865, !DIExpression(), !47699)
+-  %_M_finish.i.i98 = getelementptr inbounds nuw i8, ptr %41, i64 32, !dbg !47701
+-  %42 = load ptr, ptr %_M_finish.i.i98, align 8, !dbg !47701, !tbaa !18872
+-  %43 = load ptr, ptr %upd_.i97, align 8, !dbg !47702, !tbaa !18224
++  %_M_finish.i.i98 = getelementptr inbounds nuw i8, ptr %rv.local.41, i64 32, !dbg !47701
++  %rv.local.42 = load ptr, ptr %_M_finish.i.i98, align 8, !dbg !47701, !tbaa !18872
++  %rv.local.43 = load ptr, ptr %upd_.i97, align 8, !dbg !47702, !tbaa !18224
+     #dbg_value(ptr %b, !21065, !DIExpression(), !47703)
+   %cols_.i104 = getelementptr inbounds nuw i8, ptr %b, i64 24, !dbg !47705
+-  %44 = load i64, ptr %cols_.i104, align 8, !dbg !47705, !tbaa !21075
++  %rv.local.44 = load i64, ptr %cols_.i104, align 8, !dbg !47705, !tbaa !21075
+     #dbg_value(ptr %CBch46, !21222, !DIExpression(), !47706)
+-    #dbg_value(!DIArgList(ptr %42, ptr %43), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47706)
+-    #dbg_value(i64 %44, !21226, !DIExpression(), !47706)
++    #dbg_value(!DIArgList(ptr %rv.local.42, ptr %rv.local.43), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47706)
++    #dbg_value(i64 %rv.local.44, !21226, !DIExpression(), !47706)
+     #dbg_value(ptr %work, !21227, !DIExpression(DW_OP_plus_uconst, 40, DW_OP_stack_value), !47706)
+@@ -363,10 +363,10 @@
+   %data_.i.i105 = getelementptr inbounds nuw i8, ptr %work, i64 48, !dbg !47710
+-  %45 = load ptr, ptr %data_.i.i105, align 8, !dbg !47710, !tbaa !21245
++  %rv.local.45 = load ptr, ptr %data_.i.i105, align 8, !dbg !47710, !tbaa !21245
+   %ld_.i.i106 = getelementptr inbounds nuw i8, ptr %work, i64 72, !dbg !47711
+-  %46 = load i64, ptr %ld_.i.i106, align 8, !dbg !47711, !tbaa !21247
++  %rv.local.46 = load i64, ptr %ld_.i.i106, align 8, !dbg !47711, !tbaa !21247
+     #dbg_value(ptr %CBch46, !21248, !DIExpression(), !47712)
+-    #dbg_value(!DIArgList(ptr %42, ptr %43), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47712)
+-    #dbg_value(i64 %44, !21252, !DIExpression(), !47712)
+-    #dbg_value(!DIArgList(ptr %45, i64 %46, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
+-    #dbg_value(i64 %46, !21254, !DIExpression(), !47712)
++    #dbg_value(!DIArgList(ptr %rv.local.42, ptr %rv.local.43), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47712)
++    #dbg_value(i64 %rv.local.44, !21252, !DIExpression(), !47712)
++    #dbg_value(!DIArgList(ptr %rv.local.45, i64 %rv.local.46, i64 0, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 3, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
++    #dbg_value(i64 %rv.local.46, !21254, !DIExpression(), !47712)
+   invoke void @_ZN9strumpack11DenseMatrixIdEC2Ev(ptr noundef nonnull align 8 dereferenceable(40) %CBch46)
+@@ -375,6 +375,6 @@
+ terminate.lpad.i.i107:                            ; preds = %if.then39
+-  %47 = landingpad { ptr, i32 }
++  %rv.local.47 = landingpad { ptr, i32 }
+           catch ptr null, !dbg !47714
+-  %48 = extractvalue { ptr, i32 } %47, 0, !dbg !47714
+-  call void @__clang_call_terminate(ptr %48) #29, !dbg !47714
++  %rv.local.48 = extractvalue { ptr, i32 } %rv.local.47, 0, !dbg !47714
++  call void @__clang_call_terminate(ptr %rv.local.48) #29, !dbg !47714
+   unreachable, !dbg !47714
+@@ -382,6 +382,6 @@
+ _ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit113: ; preds = %if.then39
+-  %sub.ptr.lhs.cast.i.i99 = ptrtoint ptr %42 to i64, !dbg !47715
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i99, ptr %43), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47706)
+-    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i99, ptr %43), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47712)
+-  %sub.ptr.rhs.cast.i.i100 = ptrtoint ptr %43 to i64, !dbg !47715
++  %sub.ptr.lhs.cast.i.i99 = ptrtoint ptr %rv.local.42 to i64, !dbg !47715
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i99, ptr %rv.local.43), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47706)
++    #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i99, ptr %rv.local.43), !21251, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47712)
++  %sub.ptr.rhs.cast.i.i100 = ptrtoint ptr %rv.local.43 to i64, !dbg !47715
+     #dbg_value(!DIArgList(i64 %sub.ptr.lhs.cast.i.i99, i64 %sub.ptr.rhs.cast.i.i100), !21225, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_minus, DW_OP_constu, 2, DW_OP_shr, DW_OP_LLVM_convert, 64, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_unsigned, DW_OP_LLVM_convert, 32, DW_ATE_signed, DW_OP_LLVM_convert, 64, DW_ATE_signed, DW_OP_stack_value), !47706)
+@@ -395,5 +395,5 @@
+     #dbg_value(i64 %conv50, !21251, !DIExpression(), !47712)
+-    #dbg_value(!DIArgList(ptr %45, i64 %46, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
+-    #dbg_value(!DIArgList(ptr %45, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
+-    #dbg_value(ptr %45, !21253, !DIExpression(), !47712)
++    #dbg_value(!DIArgList(ptr %rv.local.45, i64 %rv.local.46, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_LLVM_arg, 2, DW_OP_mul, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
++    #dbg_value(!DIArgList(ptr %rv.local.45, i64 0), !21253, !DIExpression(DW_OP_LLVM_arg, 0, DW_OP_LLVM_arg, 1, DW_OP_constu, 8, DW_OP_mul, DW_OP_plus, DW_OP_stack_value), !47712)
++    #dbg_value(ptr %rv.local.45, !21253, !DIExpression(), !47712)
+   store ptr getelementptr inbounds nuw inrange(-16, 56) (i8, ptr @_ZTVN9strumpack18DenseMatrixWrapperIdEE, i64 16), ptr %CBch46, align 8, !dbg !47717, !tbaa !18168, !DIAssignID !47718
+@@ -401,4 +401,4 @@
+   %data_.i6.i108 = getelementptr inbounds nuw i8, ptr %CBch46, i64 8, !dbg !47719
+-  store ptr %45, ptr %data_.i6.i108, align 8, !dbg !47720, !tbaa !21245, !DIAssignID !47721
+-    #dbg_assign(ptr %45, !47442, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47721, ptr %data_.i6.i108, !DIExpression(), !47454)
++  store ptr %rv.local.45, ptr %data_.i6.i108, align 8, !dbg !47720, !tbaa !21245, !DIAssignID !47721
++    #dbg_assign(ptr %rv.local.45, !47442, !DIExpression(DW_OP_LLVM_fragment, 64, 64), !47721, ptr %data_.i6.i108, !DIExpression(), !47454)
+   %rows_.i.i109 = getelementptr inbounds nuw i8, ptr %CBch46, i64 16, !dbg !47722
+@@ -407,5 +407,5 @@
+   %cols_.i.i110 = getelementptr inbounds nuw i8, ptr %CBch46, i64 24, !dbg !47725
+-  store i64 %44, ptr %cols_.i.i110, align 8, !dbg !47726, !tbaa !21075, !DIAssignID !47727
+-    #dbg_assign(i64 %44, !47442, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47727, ptr %cols_.i.i110, !DIExpression(), !47454)
+-  %.sroa.speculated.i.i111 = call i64 @llvm.umax.i64(i64 %46, i64 1), !dbg !47728
++  store i64 %rv.local.44, ptr %cols_.i.i110, align 8, !dbg !47726, !tbaa !21075, !DIAssignID !47727
++    #dbg_assign(i64 %rv.local.44, !47442, !DIExpression(DW_OP_LLVM_fragment, 192, 64), !47727, ptr %cols_.i.i110, !DIExpression(), !47454)
++  %.sroa.speculated.i.i111 = call i64 @llvm.umax.i64(i64 %rv.local.46, i64 1), !dbg !47728
+   %ld_.i7.i112 = getelementptr inbounds nuw i8, ptr %CBch46, i64 32, !dbg !47729
+@@ -416,4 +416,4 @@
+     #dbg_value(ptr %rchild_37, !21833, !DIExpression(), !47736)
+-  %49 = load ptr, ptr %rchild_37, align 8, !dbg !47738, !tbaa !20604
+-  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %49, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch46, ptr noundef nonnull %this)
++  %rv.local.49 = load ptr, ptr %rchild_37, align 8, !dbg !47738, !tbaa !20604
++  invoke void @_ZNK9strumpack5FrontIdiE12extend_add_bERNS_11DenseMatrixIdEES4_RKS3_PKS1_(ptr noundef nonnull align 8 dereferenceable(64) %rv.local.49, ptr noundef nonnull align 8 dereferenceable(40) %b, ptr noundef nonnull align 8 dereferenceable(40) %bupd, ptr noundef nonnull align 8 dereferenceable(40) %CBch46, ptr noundef nonnull %this)
+           to label %invoke.cont56 unwind label %lpad55, !dbg !47739
+@@ -431,3 +431,3 @@
+ lpad55:                                           ; preds = %_ZN9strumpack18DenseMatrixWrapperIdEC2EmmRNS_11DenseMatrixIdEEmm.exit113
+-  %50 = landingpad { ptr, i32 }
++  %rv.local.50 = landingpad { ptr, i32 }
+           cleanup, !dbg !47749
+@@ -446,3 +446,3 @@
+ eh.resume:                                        ; preds = %lpad55, %lpad34, %lpad
+-  %.pn = phi { ptr, i32 } [ %27, %lpad ], [ %50, %lpad55 ], [ %38, %lpad34 ]
++  %.pn = phi { ptr, i32 } [ %rv.local.27, %lpad ], [ %rv.local.50, %lpad55 ], [ %rv.local.38, %lpad34 ]
+   resume { ptr, i32 } %.pn, !dbg !47581

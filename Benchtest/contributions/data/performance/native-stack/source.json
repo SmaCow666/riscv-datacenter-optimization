@@ -1,0 +1,14 @@
+{
+  "board": "Milk-V Jupiter",
+  "date": "2026-12-22",
+  "archive_sha256": "0ef716d6f04b0b6241b9e8f6a787bd190abaa5fd17a752b6e445f48cf8db91e2",
+  "stage": "heat",
+  "family": "app",
+  "warmup_round": -1,
+  "measured_rounds": [
+    0,
+    1,
+    2
+  ],
+  "block_count": 24
+}

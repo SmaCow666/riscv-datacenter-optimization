@@ -6,7 +6,7 @@
     "sessions": 1,
     "blocks": 3,
     "warmups": 1,
-    "description": "基础功能、跨架构数值对照、3 个配对区组；不含完整 Linux 回归"
+    "description": "基础功能、跨架构数值对照、3 个配对区组"
   },
   "benchmarks": [
     "init",

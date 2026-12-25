@@ -147,6 +147,22 @@ RISCV_GCC=gcc bash qemu/guest/build.sh
 
 原始结果记录当时的版本、环境与命令。
 
-## 增量优化与测试
+## RVV 前向与后向求解
 
-新增 RVV 前向三角求解与矩形更新融合、尺寸扩展及 STRUMPACK 调用点，补充 OpenBLAS 正确性修补与 LLVM OpenMP 评审回归。构建和定向测试见 [贡献 Benchtest](Benchtest/contributions/README.md)。同一验证入口可在 x86 或 RISC-V Linux 上复核原生业务、系统仿真和局部形状重放记录。
+STRUMPACK 在前向求解时用刚算出的分量更新矩形块。后向求解时，RVV 按列更新整个右端向量，写回后再解上三角系统。OpenMP 任务分支在用到线程号时调用 `__kmpc_global_thread_num`。
+
+Milk-V Jupiter 原生 Linux，VLEN 256 位，64×64 热传导网格，100 步，2 个 OpenMP 线程，1 个 BLAS 线程。每个区组依次运行 8 种配置，每种预热 1 次、计时 3 次。下表比较业务基线与前后向联合求解、末行向量化和按需取号的组合。
+
+| 计时项 | 业务基线 | 优化后 | 24 个区组的配对降幅中位数 |
+|---|---:|---:|---:|
+| 完整进程 | 906.78 ms | 694.79 ms | 23.41% |
+| KSP 建立与求解 | 676.68 ms | 465.36 ms | 31.38% |
+| 其中 99 次复用求解 | 628.24 ms | 419.22 ms | 33.32% |
+
+以 `batch + combined` 为起点，完整进程从 876.46 ms 降至 694.79 ms，配对降幅为 20.57%。[逐次计时](Benchtest/contributions/data/performance/native-stack/runs.csv) · [各项对照和 95% 区间](Benchtest/contributions/data/performance/native-stack/comparisons.csv)
+
+```bash
+python3 -B Benchtest/contributions/verify.py --case native-stack
+```
+
+[构建与数值测试](Benchtest/contributions/README.md) · [OpenBLAS 和 OpenMP 补丁](源码与构建脚本/patches/contributions/) · [上游提交记录](Benchtest/contributions/upstream.json)

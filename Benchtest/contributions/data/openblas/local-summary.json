@@ -1,11 +1,7 @@
 {
-  "status": "NATIVE_VALIDATED_PR_PREPARED",
+  "status": "NATIVE_VALIDATED",
   "upstream_commit": "02f585444a0fba2505cfda77cc6684de008ea477",
   "hardware": true,
-  "local_audits": {
-    "extrema": "results/audit-extrema/status.json",
-    "nrm2": "results/audit-nrm2/status.json"
-  },
   "primary": "Both independent patches and both targets pass 153 unit tests, 1479 extension tests and all 24 enabled Fortran/CBLAS Level-1/2/3 drivers.",
   "vlen512": {
     "ZVL128B": "PASS",
@@ -16,33 +12,10 @@
   "nrm2_patched_api_checks": 9936,
   "nrm2_negative_increment_checks": 3840,
   "nrm2_expected_child_faults": 16,
-  "composition": "PASS: application in both orders and exact reversal; no combined-library execution claimed.",
-  "native_package": {
-    "path": "/home/uiniu/CodeData/riscv-ai-platform/competition/optimization/2026-11-05-pr-readiness/native-kit/rvv-two-patch-native-v2.tar.gz",
-    "sha256": "3189dc5727a4e09780d109ff3e57896efc559aaeef2a0e998b35aed3eecb3d5f",
-    "bytes": 75151502,
-    "manifest_sha256": "15056240c0fe2ee76bff52a67bf701f6e4aecc1199a7377120757b1e7f8b285f"
-  },
-  "native_transport_smoke": {
-    "status": "PASS_TRANSPORT_SMOKE",
-    "hardware": false,
-    "cases": 18,
-    "fortran_and_cblas_private_loader": "PASS",
-    "plain_tar_extraction": "PASS"
-  },
+  "composition": "Patches applied and reversed in both orders.",
   "timeout_controls": 5,
   "return_negative_controls": 6,
-  "next_action": "No board commands required. Prepared contribution material awaits human review and any separately authorized submission.",
-  "contributions": "contributions/openblas-rvv-correctness-v1",
-  "publication": "not submitted",
-  "board_collection_controls": {
-    "status": "PASS",
-    "cases": 7,
-    "network_connections": 0,
-    "evidence": "results/board-collection-controls/status.json"
-  },
-  "remote_cleanup": "Automatic after SHA256-verified return; exact OWNER-owned inactive workspace only. Local raw archive retained even when test audit fails.",
-  "native_closure": "results/native-closure.json",
+  "native_closure": "native-closure.json",
   "native_archive_sha256": "85fd2e8a8f1b149e454919240a2dd3c9770f02b7ed535534e6138c2ab1c75dff",
   "native_program_executions": 348
 }

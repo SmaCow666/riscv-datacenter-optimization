@@ -263,6 +263,5 @@
       }
     }
   },
-  "external_writes": false,
   "premerge_coverage": "ci-coverage.json"
 }

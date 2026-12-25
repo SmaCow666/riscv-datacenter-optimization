@@ -1,0 +1,29 @@
+--- a/src/sparse/fronts/FrontDense.cpp
++++ b/src/sparse/fronts/FrontDense.cpp
+@@ -29,6 +29,9 @@
+ 
+ #include "FrontDense.hpp"
+ #include "front-update.h"
++extern "C" int rectangle_then_solve
++(std::size_t, std::size_t, const double*, std::size_t, const double*,
++ std::size_t, const double*, double*);
+ #include <type_traits>
+ #if defined(STRUMPACK_USE_MPI)
+ #include "ExtendAdd.hpp"
+@@ -323,6 +326,16 @@
+     if (dim_sep()) {
+       DenseMW_t yloc(dim_sep(), y.cols(), y, this->sep_begin_, 0);
+       if (y.cols() == 1) {
++#if !defined(STRUMPACK_COUNT_FLOPS)
++        if constexpr (std::is_same_v<scalar_t, double> &&
++                      std::is_same_v<integer_t, int>) {
++          if (dim_upd() &&
++              rectangle_then_solve(dim_sep(), dim_upd(), F11_.data(),
++                                   F11_.ld(), F12_.data(), F12_.ld(),
++                                   yupd.data(), yloc.data()))
++            return;
++        }
++#endif
+         if (dim_upd())
+           gemv(Trans::N, scalar_t(-1.), F12_, yupd,
+                scalar_t(1.), yloc, task_depth);

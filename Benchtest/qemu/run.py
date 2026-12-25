@@ -362,7 +362,7 @@ def main():
                         'programs': [program for program in manifest['programs'] if program['name'] in guest_programs]}
     else:
         test_program = {'path': str(Path(__file__).resolve()), 'sha256': sha256(__file__),
-                        'compile_command': 'Not applicable; Python 3 standard-library runner'}
+                        'compile_command': 'Python 3 standard library'}
     environment = {'started_at': datetime.now(timezone.utc).isoformat(), 'host': dict(platform.uname()._asdict()),
                    'python': sys.version, 'affinity': sorted(os.sched_getaffinity(0)) if hasattr(os, 'sched_getaffinity') else None,
                    'binaries': {label: {'path': str(path), 'sha256': sha256(path), 'elf_machine': elf_machine(path),

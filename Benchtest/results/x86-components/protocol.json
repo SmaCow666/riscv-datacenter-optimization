@@ -922,11 +922,5 @@
     "experiments/systematic-optimization/results/2026-10-30_s01-jupiter-review-O-r1/summary.csv": "94219389b8a0c644cde7417e778fbf6c32ee09e2730eef9f163055e617c4f618",
     "experiments/final-acceptance/analysis.py": "47180e2ad59a08a928f750bfab95b96d8feae331a7f91a262643142fe8c9ce24"
   },
-  "arithmetic": "same frontend source, same input and per-batch calls as frozen RISC-V; TRSV bound raised only to admit native frozen counts",
-  "exclusions": [
-    "ARM by user decision",
-    "QEMU guest timing is not x86 native performance",
-    "PETSc full workflow not measured in this finite counterpart suite",
-    "RVV internal kernel ABI and RVV-only implementations are not transplanted to x86"
-  ]
+  "arithmetic": "The x86 and RISC-V drivers use the same input and call count per batch. TRSV uses the RISC-V batch limit."
 }

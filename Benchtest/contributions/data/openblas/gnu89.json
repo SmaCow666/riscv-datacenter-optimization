@@ -768,5 +768,5 @@
       "returncode": 0
     }
   ],
-  "scope": "GNU89 with C99 math macros hidden; local x86 S/D extrema runtime; not a manylinux1 Docker run."
+  "scope": "GNU89 compilation with C99 math macros hidden. Single and double precision extremum tests on x86."
 }

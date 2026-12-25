@@ -1,12 +1,4 @@
-"""Paired descriptive analysis: median + MAD, paired bootstrap, two-order directions.
-
-Same estimator as the system-line acceptance (experiments/final-acceptance/analysis.py,
-sha256 47180e2ad59a08a928f750bfab95b96d8feae331a7f91a262643142fe8c9ce24), extended so the
-same-arm calibration block is optional. No minimum-benefit gate and no noise-derived rejection.
-
-One "process" is one slot of the frozen order. Three formal rounds are reduced to the slot
-median before pairing, so three rounds never count as three independent processes.
-"""
+"""QEMU startup timing by run order, with paired bootstrap intervals."""
 import math
 import random
 import statistics

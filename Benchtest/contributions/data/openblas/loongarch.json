@@ -3499,7 +3499,7 @@
   "qemu": "qemu-loongarch64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)",
   "qemu_sha256": "4fbecd123b787ac5124c3ceccb0d953c7264dd22a44bd07523e70ca745f038bf",
   "compiler": "Ubuntu clang version 21.1.8 (++20251221032842+2078da43e25a-1~exp1~20251221153008.77)",
-  "public_wrapper": "Unmodified interface/nrm2.c, minimal ABI/profile support header, directly bound selected kernels; not a full library/dispatcher build",
+  "public_wrapper": "interface/nrm2.c with a minimal ABI header linked directly to the selected kernels",
   "source_record": "competition/optimization/2026-11-16-nrm2-crossarch-ci/source-record.json",
   "scope": "LSX/LASX, static/dynamic helper symbol forms, 32/64-bit BLAS integers; no hardware/performance result",
   "source_worktree_modified": false

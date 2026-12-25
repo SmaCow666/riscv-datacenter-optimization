@@ -1,4 +1,4 @@
-"""Paired descriptive analysis: no minimum benefit or noise-derived gain gate."""
+"""Paired medians and bootstrap intervals for component and application timings."""
 import math
 import random
 import statistics

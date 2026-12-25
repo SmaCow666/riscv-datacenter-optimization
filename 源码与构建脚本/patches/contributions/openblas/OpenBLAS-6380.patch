@@ -1,0 +1,54 @@
+--- a/kernel/riscv64/iamax_vector.c
++++ b/kernel/riscv64/iamax_vector.c
+@@ -150,4 +150,4 @@
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT);
+-                unsigned int idx = 0, inc_v = gvl * inc_x;
++                BLASLONG stride_x = inc_x * sizeof(FLOAT);
++                BLASLONG idx = 0, inc_v = gvl * inc_x;
+ 
+--- a/kernel/riscv64/iamin_vector.c
++++ b/kernel/riscv64/iamin_vector.c
+@@ -154,4 +154,4 @@
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT);
+-                unsigned int idx = 0, inc_v = gvl * inc_x;
++                BLASLONG stride_x = inc_x * sizeof(FLOAT);
++                BLASLONG idx = 0, inc_v = gvl * inc_x;
+ 
+--- a/kernel/riscv64/imax_vector.c
++++ b/kernel/riscv64/imax_vector.c
+@@ -150,4 +150,4 @@
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT);
+-                unsigned int idx = 0, inc_v = gvl * inc_x;
++                BLASLONG stride_x = inc_x * sizeof(FLOAT);
++                BLASLONG idx = 0, inc_v = gvl * inc_x;
+ 
+--- a/kernel/riscv64/imin_vector.c
++++ b/kernel/riscv64/imin_vector.c
+@@ -150,4 +150,4 @@
+                 gvl = VSETVL(n);
+-                unsigned int stride_x = inc_x * sizeof(FLOAT);
+-                unsigned int idx = 0, inc_v = gvl * inc_x;
++                BLASLONG stride_x = inc_x * sizeof(FLOAT);
++                BLASLONG idx = 0, inc_v = gvl * inc_x;
+ 
+--- a/kernel/riscv64/izamax_vector.c
++++ b/kernel/riscv64/izamax_vector.c
+@@ -117,4 +117,4 @@
+         gvl = VSETVL(n);
+-        unsigned int stride_x = inc_x * 2 * sizeof(FLOAT);
+-        unsigned int idx = 0, inc_v = gvl * inc_x * 2;
++        BLASLONG stride_x = inc_x * 2 * sizeof(FLOAT);
++        BLASLONG idx = 0, inc_v = gvl * inc_x * 2;
+ 
+--- a/kernel/riscv64/izamin_vector.c
++++ b/kernel/riscv64/izamin_vector.c
+@@ -117,4 +117,4 @@
+         gvl = VSETVL(n);
+-        unsigned int stride_x = inc_x * 2 * sizeof(FLOAT);
+-        unsigned int idx = 0, inc_v = gvl * inc_x * 2;
++        BLASLONG stride_x = inc_x * 2 * sizeof(FLOAT);
++        BLASLONG idx = 0, inc_v = gvl * inc_x * 2;
+ 

@@ -37,7 +37,7 @@
         "D": 30720.01285
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "ksp_ns": {
       "metric": "ksp_ns",
@@ -75,7 +75,7 @@
         "D": 24226.3618
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "reuse_ns": {
       "metric": "reuse_ns",
@@ -113,7 +113,7 @@
         "D": 20705.3235
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "child_cpu_ns": {
       "metric": "child_cpu_ns",
@@ -151,7 +151,7 @@
         "D": 57696.236
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_boot_wall_ns": {
       "metric": "host_boot_wall_ns",
@@ -189,7 +189,7 @@
         "D": 42487.045578
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_boot_cpu_ns": {
       "metric": "host_boot_cpu_ns",
@@ -227,7 +227,7 @@
         "D": 58560.0
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_region_wall_ns": {
       "metric": "host_region_wall_ns",
@@ -265,7 +265,7 @@
         "D": 154943.076813
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_region_cpu_ns": {
       "metric": "host_region_cpu_ns",
@@ -303,7 +303,7 @@
         "D": 290900.0
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_slot_cpu_ns": {
       "metric": "host_slot_cpu_ns",
@@ -341,7 +341,7 @@
         "D": 348717.0779995
       },
       "arm_median_unit": "ms",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     },
     "host_rss_peak_kb": {
       "metric": "host_rss_peak_kb",
@@ -379,7 +379,7 @@
         "D": 359582.0
       },
       "arm_median_unit": "kB",
-      "note": "ratio and additive delta come from the same 8 blocks; neither is derived from history. additive_delta = A * g_guest * g_qemu for independent proportional gains, so it is not an overlap indicator on its own"
+      "note": "Eight paired blocks. Independent proportional gains give additive_delta = A * g_guest * g_qemu."
     }
   },
   "effect_modification": {

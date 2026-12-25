@@ -1,0 +1,41 @@
+diff --git a/openmp/runtime/src/kmp_lock.cpp b/openmp/runtime/src/kmp_lock.cpp
+index fd1300352..c0bc2d99b 100644
+--- a/openmp/runtime/src/kmp_lock.cpp
++++ b/openmp/runtime/src/kmp_lock.cpp
+@@ -675,8 +675,11 @@ int __kmp_test_ticket_lock(kmp_ticket_lock_t *lck, kmp_int32 gtid) {
+   kmp_uint32 my_ticket = std::atomic_load_explicit(&lck->lk.next_ticket,
+                                                    std::memory_order_relaxed);
+ 
++  // Acquire the previous owner's protected writes from the release on
++  // now_serving in unlock. The acquire CAS on next_ticket below does not
++  // synchronize with that release on a different atomic.
+   if (std::atomic_load_explicit(&lck->lk.now_serving,
+-                                std::memory_order_relaxed) == my_ticket) {
++                                std::memory_order_acquire) == my_ticket) {
+     kmp_uint32 next_ticket = my_ticket + 1;
+     if (std::atomic_compare_exchange_strong_explicit(
+             &lck->lk.next_ticket, &my_ticket, next_ticket,
+diff --git a/openmp/runtime/test/lock/omp_test_lock.c b/openmp/runtime/test/lock/omp_test_lock.c
+index c51205527..0faf76761 100644
+--- a/openmp/runtime/test/lock/omp_test_lock.c
++++ b/openmp/runtime/test/lock/omp_test_lock.c
+@@ -1,6 +1,8 @@
+ // RUN: %libomp-compile-and-run
+ // RUN: env KMP_LOCK_KIND=tas %libomp-run
+ // RUN: env KMP_LOCK_KIND=futex %libomp-run
++// RUN: env KMP_LOCK_KIND=ticket %libomp-run
++// RUN: env KMP_LOCK_KIND=ticket KMP_CONSISTENCY_CHECK=all %libomp-run
+ #include <stdio.h>
+ #include "omp_testsuite.h"
+ 
+diff --git a/openmp/runtime/test/lock/omp_test_nest_lock.c b/openmp/runtime/test/lock/omp_test_nest_lock.c
+index 2fa6fd27b..f0a19a416 100644
+--- a/openmp/runtime/test/lock/omp_test_nest_lock.c
++++ b/openmp/runtime/test/lock/omp_test_nest_lock.c
+@@ -1,4 +1,6 @@
+ // RUN: %libomp-compile-and-run
++// RUN: env KMP_LOCK_KIND=ticket %libomp-run
++// RUN: env KMP_LOCK_KIND=ticket KMP_CONSISTENCY_CHECK=all %libomp-run
+ #include <stdio.h>
+ #include "omp_testsuite.h"
+ 
